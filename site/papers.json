@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T17:30:58Z",
+ "updated": "2026-11-28T16:15:05Z",
  "papers": [
   {
    "id": "2611.34346",
@@ -6120,100 +6120,6 @@
      {
       "term": "CLAP embeddings",
       "meaning": "A machine learning representation that captures what a sound is, learned from pairing audio with text descriptions"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.18597",
-   "title": "PhysicsSliders: Learning Physical Controls for Audio Foley Generation",
-   "authors": [
-    "Peiwei Chang",
-    "Yongqiang Chen",
-    "Yuelan Cheng",
-    "Liting Gao",
-    "Yishun Lu",
-    "Li Zhang",
-    "Mark D. Plumbley",
-    "Philip J. B. Jackson",
-    "Wenwu Wang"
-   ],
-   "published": "2026-10-13",
-   "category": "cs.SD",
-   "topics": [
-    "gen",
-    "syn"
-   ],
-   "summary": "Physical properties provide intuitive controls for sounds made by interacting objects. The challenge is to make a generative model respond predictably to these controls, both individually and in combination. We present \\method\\ (PXS), trained on simulated contact sounds with 15 material, geometry and contact parameters. Two separately trained variants accept direct parameter inputs or numerical captions. PXS controls hardness, size, speed and damping, supports room descriptions and produces spectrally distinct outputs at fixed targets. When controlling damping and size together, specifying thickness improves frequency accuracy and joint target delivery. Measurements from real recordings define effective-damping targets, which simulator inversion maps to generation inputs without real-audio fine-tuning. Across 18 impact classes from five real-audio datasets, PXS-Physical follows these targets with mean grouped Spearman correlation $ρ=0.976$ and class-median error 0.094 dex (a factor of 1.24).",
-   "url": "https://arxiv.org/abs/2610.18597",
-   "pdf": "https://arxiv.org/pdf/2610.18597",
-   "explain": {
-    "tldr": "A generative model that creates realistic impact sounds by letting you control physical properties like material hardness, object size, and how much the sound decays.",
-    "plain": "Making sound effects for things like footsteps or objects hitting surfaces is tedious. This work trains a model on simulated impact sounds with different materials, shapes, and contact conditions. You can then control the output by adjusting physical parameters—like how hard or soft something is, how big it is, or how quickly the sound fades—and the model generates appropriate audio. The model stays accurate even when you adjust multiple controls together, and it can match target sounds from real recordings without needing to retrain on actual audio.",
-    "why": "For sound designers and producers, this means faster, more intuitive foley creation: instead of recording or hunting through libraries, you dial in the physical properties you want and get usable sounds. It bridges the gap between how we think about sound physically and how we generate it digitally.",
-    "terms": [
-     {
-      "term": "foley",
-      "meaning": "sound effects created to match on-screen action, like footsteps or objects colliding"
-     },
-     {
-      "term": "generative model",
-      "meaning": "an AI system trained to create new content (in this case, audio) based on learned patterns"
-     },
-     {
-      "term": "damping",
-      "meaning": "how quickly vibrations or sound energy fade away over time"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.17821",
-   "title": "FLOMSS: Generative Music Source Separation by Flow Matching",
-   "authors": [
-    "Shuyang Cui",
-    "Zhi Zhong",
-    "Keisuke Toyama",
-    "Koichi Saito",
-    "Qiyu Wu",
-    "Yukara Ikemiya",
-    "Junghyun Koo",
-    "Kin Wai Cheuk",
-    "Woosung Choi",
-    "Giorgio Fabbro",
-    "Wei-Hsiang Liao",
-    "Shusuke Takahashi",
-    "Yuki Mitsufuji"
-   ],
-   "published": "2026-10-13",
-   "category": "cs.SD",
-   "topics": [
-    "gen",
-    "sep",
-    "syn",
-    "rep"
-   ],
-   "summary": "Music source separation (MSS) has been conventionally addressed by discriminative methods. Recently, flow matching has emerged as a strong generative paradigm for modeling complex data distributions, with successful applications across diverse domains. These advances motivate us to systematically investigate flow matching for MSS in a four-source (Vocals, Bass, Drums, Other) setting in full-band stereo. Specifically, we investigate prediction targets, flow paths, single-source versus multi-source modeling, and mixture consistency constraints. Beyond the signal-level metrics commonly used for MSS, such as signal-to-distortion ratio, we further evaluate MSS methods using embedding-based metrics, as well as a listening test, providing a comprehensive benchmark. On MUSDB18-HQ, our proposed model exhibits competitive performance in both objective and subjective tests, highlighting the potential of flow matching for generative MSS. Demo: https://ik4sumii.github.io/FLOMSS/",
-   "url": "https://arxiv.org/abs/2610.17821",
-   "pdf": "https://arxiv.org/pdf/2610.17821",
-   "explain": {
-    "tldr": "A new generative method for separating music into vocals, bass, drums, and other instruments using flow matching.",
-    "plain": "Music source separation splits a mixed song into individual instrument tracks. Traditionally, this used discriminative methods (trained to classify/separate directly). This paper applies flow matching, a newer generative technique that learns to model complex data distributions, to this problem. They tested various design choices and found their approach performs competitively with existing methods on a standard benchmark, evaluated through both technical metrics and listening tests.",
-    "why": "Better source separation tools help musicians remix, produce, and remix existing music more flexibly. This work shows that generative approaches—a different paradigm from traditional methods—can work well for this task, potentially opening new directions for improving separation quality.",
-    "terms": [
-     {
-      "term": "flow matching",
-      "meaning": "A generative technique that learns to transform random noise into realistic data by following learned paths, similar to diffusion models but potentially more flexible"
-     },
-     {
-      "term": "generative method",
-      "meaning": "An approach that learns to create or generate new data (like separated instruments) rather than just classify or discriminate between existing categories"
-     },
-     {
-      "term": "embedding-based metrics",
-      "meaning": "Evaluation methods that compare how similar separated tracks are to references using learned representations, rather than just raw audio measurements"
      }
     ],
     "model": "anthropic/claude-haiku-4.5"
