@@ -1,6 +1,117 @@
 {
- "updated": "2026-11-29T16:21:03Z",
+ "updated": "2026-11-30T20:20:31Z",
  "papers": [
+  {
+   "id": "2611.37719",
+   "title": "MusicSTAR: Structure-Aware Temporal Attention Routing for Song Generation from a Single Long Caption",
+   "authors": [
+    "Fan Wang",
+    "Yutang Feng",
+    "Jiatao Chen",
+    "Shun Lei",
+    "Jiehui Luo",
+    "Mingyu Zhao",
+    "Dapeng Wu",
+    "Zijian Lin",
+    "Jinchao Zhang",
+    "Zhiyong Wu"
+   ],
+   "published": "2026-11-27",
+   "category": "cs.SD",
+   "topics": [
+    "gen"
+   ],
+   "summary": "Controllable song generation requires specifying not only a song's overall characteristics, but also how they evolve over time. A single long caption offers a natural way to express this evolution by organizing global characteristics and ordered section-level descriptions into one structured temporal specification. Yet such a description does not by itself ensure reliable temporal control: during autoregressive generation, the model can access conditions from different sections, leading to temporal condition misrouting. Motivated by this observation, we propose MusicSTAR, a structure-aware framework for temporal attention routing from a single long caption. MusicSTAR factorizes section-level conditions and dynamically routes attention to the relevant section while preserving access to acoustic history, with a temporal scheduler adaptively controlling transitions between successive conditions without explicit timestamps or durations. We further introduce local-to-global preference optimization, progressing from section-level controllability to whole-song musicality. Experiments show that MusicSTAR substantially improves fine-grained temporal instruction following while maintaining strong overall song quality, demonstrating that effective temporal control depends not only on what is specified, but also on how that information is accessed during generation.",
+   "url": "https://arxiv.org/abs/2611.37719",
+   "pdf": "https://arxiv.org/pdf/2611.37719"
+  },
+  {
+   "id": "2611.37668",
+   "title": "SongSculpt: Plan-Conditioned Fine-Grained Song Generation via Structured Temporal Planning",
+   "authors": [
+    "Fan Wang",
+    "Yutang Feng",
+    "Shun Lei",
+    "Jiatao Chen",
+    "Mingyu Zhao",
+    "Dapeng Wu",
+    "Zijian Lin",
+    "Jinchao Zhang",
+    "Zhiyong Wu"
+   ],
+   "published": "2026-11-27",
+   "category": "cs.SD",
+   "topics": [
+    "gen"
+   ],
+   "summary": "Recent advances in large language models have substantially improved long-form song generation. However, existing systems predominantly adopt a \\emph{prompt-conditioned} paradigm, where heterogeneous musical control signals across different temporal granularities remain entangled within free-form prompts. Although recent methods improve controllability through temporal or section-level prompting, user intentions are still represented as unstructured textual descriptions, making fine-grained musical decisions difficult to explicitly organize, inspect, and revise before generation. To address this limitation, we propose SongSculpt, a plan-conditioned framework for controllable long-form song generation. Instead of directly conditioning autoregressive generation on free-form prompts, SongSculpt first transforms user instructions into a Structured Temporal Plan, which explicitly disentangles heterogeneous control signals into structured global attributes and temporally evolving segment-level plans before generation. The resulting plan is jointly grounded into autoregressive generation through segment-wise plan grounding, track-factorized realization, and boundary-aware transition modeling, while SAMP-DPO performs segment-aware multi-granularity preference optimization aligned with the hierarchical planning structure. Experiments demonstrate that SongSculpt consistently outperforms state-of-the-art open-source song generation models in both objective evaluations and human preference studies. More importantly, our results suggest that explicitly separating musical planning from musical realization establishes plan-conditioned generation as a more effective conditioning paradigm for fine-grained controllable generation.",
+   "url": "https://arxiv.org/abs/2611.37668",
+   "pdf": "https://arxiv.org/pdf/2611.37668"
+  },
+  {
+   "id": "2611.37483",
+   "title": "MuQ-LC: Long-Context Music Representation Adaptation for Guzheng Playing Technique Detection",
+   "authors": [
+    "Youwei Feng",
+    "Haoxuan Liu",
+    "Yinquan Chen"
+   ],
+   "published": "2026-11-27",
+   "category": "cs.SD",
+   "topics": [
+    "gen",
+    "mir",
+    "hci",
+    "rep"
+   ],
+   "summary": "Instrument playing technique detection requires both recognition of fine-grained acoustic activity and localization of individual performance gestures. In guzheng music, techniques exhibit heterogeneous temporal characteristics and may overlap or extend beyond note boundaries. Although pretrained music encoders support technique recognition, the contribution of downstream context length and its interaction with event localization remain important questions. This study introduces MuQ-LC, a framework that adapts a pretrained MuQ encoder for continuous multi-label technique recognition, extends its contextual input using concatenated short- segment representations, and aggregates overlapping predictions in logit space. A separately optimized, class-agnostic technique-onset head subsequently localizes events while retaining the established activity predictions. On the Guzheng Tech99 official split, increasing the encoder context from 3 to 18 seconds and introducing over- lapping inference improves test frame macro-F1 from 82.89% to 88.11%, with consistent improvements across three continuation- training seeds. Decoupled onset learning raises event macro-F1from 79.18% to 81.06% relative to a note-onset baseline while pre- serving the activity predictions. The resulting system scores 3.61 percentage points above the strongest published MERTech frame macro-F1 and 4.96 points above its full-system event macro-F1. Layer-wise adaptation experiments, an eight-length context sweep, and candidate-level diagnostics characterize the respective contributions of representation adaptation, temporal context, and onset learning.",
+   "url": "https://arxiv.org/abs/2611.37483",
+   "pdf": "https://arxiv.org/pdf/2611.37483"
+  },
+  {
+   "id": "2611.36699",
+   "title": "GenAV-1.5M: Scaling In-the-Wild Audio-Visual Data for Generation",
+   "authors": [
+    "Saksham Singh Kushwaha",
+    "Preet Mukeshkumar Sojitra",
+    "Ahnaf Adib",
+    "Weiguo Pian",
+    "Harsh Singh",
+    "Zijun Cui",
+    "Jia Li",
+    "Sarthak Kumar Maharana",
+    "Lujing Xie",
+    "Shijian Deng",
+    "Kai Wang",
+    "Latifur Khan",
+    "Wei Xiong",
+    "Yapeng Tian"
+   ],
+   "published": "2026-11-26",
+   "category": "cs.CV",
+   "topics": [
+    "gen"
+   ],
+   "summary": "Recent advances in audio-visual generation have demonstrated impressive capabilities, yet large-scale, high-quality training data with reliable audio-visual correspondence remains scarce and largely inaccessible. We introduce GenAV-1.5M, an in-the-wild dataset of 1.54 million audio-visual clips spanning 182 sound-source categories, with rich joint captions. Curating such data at scale is challenging, as audible events may lack visible sources, while speech and music can obscure meaningful audio-visual correspondence. To address these challenges, we develop a scalable, cost-effective pipeline combining zero-shot unimodal filtering, selective audio suppression, and joint audio-visual correspondence verification using open-source models. We evaluate GenAV-1.5M across video-to-audio, audio-to-video, and joint audio-visual generation. Models trained on our dataset achieve substantial improvements in generation quality, reducing Fr'echet Audio Distance from 13.85 to 7.88 for video-to-audio generation and Fr'echet Video Distance from 251.08 to 50.11 and 114.10 to 70.52 for audio-to-video and joint generation, respectively, relative to established baselines on GenAV-Test. Additional evaluations demonstrate strong performance on external benchmarks, while scaling studies and human assessments further validate the dataset's usefulness. We will release GenAV-1.5M and our curation pipeline to advance research in audio-visual generation.",
+   "url": "https://arxiv.org/abs/2611.36699",
+   "pdf": "https://arxiv.org/pdf/2611.36699"
+  },
+  {
+   "id": "2611.36319",
+   "title": "Grammar-Weighted Futures: Modeling Human Expectation with Open Goals",
+   "authors": [
+    "Xiaoxuan Wang",
+    "Vincent K. M. Cheung"
+   ],
+   "published": "2026-11-26",
+   "category": "cs.CL",
+   "topics": [
+    "gen"
+   ],
+   "summary": "Behavioral and neural evidence suggests that human expectations in language and music are not driven by surface statistics alone: readers and listeners also anticipate how open goals will be completed, as a subject awaits its verb and a chord progression awaits its return to the home chord. We present Grammar-Weighted Futures, a model in which such anticipation constrains the probability of the next event. A fixed surface sequence model, which predicts events well without exposing open goals, samples continuations; a probabilistic grammar, which represents open goals explicitly but predicts events poorly, scores how well each continuation completes the goals of the observed prefix; and these scores reweight the surface prediction of the next event. Tested against listeners' surprise ratings for chord progressions with Transformer, LSTM and variable-order surface models, our proposed grammar weighting improves the prediction of held-out ratings with all three. In language, an exploratory implementation improves the prediction of word-predictability ratings over GPT-2 alone. These results indicate that expectations about how open goals will be completed shape human expectation in abstract cognitive domains such as language and music beyond surface statistics.",
+   "url": "https://arxiv.org/abs/2611.36319",
+   "pdf": "https://arxiv.org/pdf/2611.36319"
+  },
   {
    "id": "2611.34346",
    "title": "Music Similarity Estimation from Jukebox Embeddings",
@@ -5542,127 +5653,6 @@
      {
       "term": "concordance",
       "meaning": "A metric that measures whether a loss function correctly ranks different parameter choices by how close they get to a target sound."
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.22535",
-   "title": "D-Composer: Language Modeling for Simultaneous Drum Transcription and Sound Event Decomposition",
-   "authors": [
-    "Patrick O'Reilly",
-    "Saumya Pailwan",
-    "Annie Chu",
-    "Jason Smith",
-    "Bryan Pardo"
-   ],
-   "published": "2026-10-15",
-   "category": "cs.SD",
-   "topics": [
-    "sep",
-    "mir",
-    "syn",
-    "rep"
-   ],
-   "summary": "Drum beats are often conceptualized and produced as arrangements of repeated single-drum sound events or one-shots. Drum Analysis-by-Synthesis (AbS) models combine this structural assumption with reconstruction-based training to perform MIR tasks such as drum transcription, drum source separation, and one-shot extraction, offering a flexible alternative to more traditional task-specific supervision. However, leading AbS approaches struggle to generalize to a broad range of drum timbres (e.g., electronic drum kits), rely on high-quality paired audio-transcription training data, and do not model intra-class timbral variation within a single arrangement (e.g., multiple kick sounds). To overcome these limitations, we propose D-Composer, an autoregressive language modeling framework that decomposes drum recordings into labeled sound events and their onset times. In drum transcription and one-shot extraction tasks, D-Composer performs comparably to or better than a state-of-the-art AbS system and task-specific baselines while generalizing to a broader range of drum timbres. Our results demonstrate that when equipped with abundant synthetic data and compact acoustic token representations, language modeling provides a simple recipe for unifying transcription and sound event decomposition.",
-   "url": "https://arxiv.org/abs/2610.22535",
-   "pdf": "https://arxiv.org/pdf/2610.22535",
-   "explain": {
-    "tldr": "A language model that transcribes drums and separates individual drum sounds from recordings.",
-    "plain": "Drum beats are made from individual drum hits (kick, snare, etc.). This paper presents D-Composer, which listens to a drum recording and figures out what drum sounds happened and when they occurred. Unlike previous systems that struggle with different drum kit styles or need lots of paired training examples, D-Composer works better across electronic and acoustic drums, learns from synthetic data, and can handle when the same drum (like a kick) sounds different throughout a song.",
-    "why": "For musicians and producers, this could improve tools for drum editing, remixing, and extracting individual drum sounds from recordings—useful for sample-based production or fixing timing issues in drum tracks.",
-    "terms": [
-     {
-      "term": "transcription",
-      "meaning": "converting audio into a written representation—here, identifying which drums played and when"
-     },
-     {
-      "term": "autoregressive language modeling",
-      "meaning": "a machine learning approach that predicts the next item in a sequence one step at a time, like how autocomplete works"
-     },
-     {
-      "term": "acoustic token representations",
-      "meaning": "compact digital summaries of sound characteristics that the model uses instead of raw audio"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.21588",
-   "title": "Hear, Localize, and Reason: Spatially Aware Scene Understanding for Audio-Visual LLMs",
-   "authors": [
-    "Kim Sung-Bin",
-    "Lee Jung-Mok",
-    "Jinwoo Jung",
-    "Oh Hyun-Bin",
-    "Hyeonggon Ryu",
-    "David Harwath",
-    "Tae-Hyun Oh"
-   ],
-   "published": "2026-10-15",
-   "category": "cs.CV",
-   "topics": [
-    "spa",
-    "rep"
-   ],
-   "summary": "Audio-visual large language models (AV-LLMs) have made strong progress in multimodal understanding, yet most treat audio as monaural semantic content, limiting their ability to reason about where sounds originate and how they relate to the visual scene. Recent spatial audio-visual studies address parts of this problem, but often focus on specific abilities, such as spatial correspondence or direction and distance reasoning. In this work, we introduce HLR-AVSceneQA, a comprehensive benchmark with a hear-localize-reason hierarchy that evaluates whether models can recognize what is heard, localize sound sources in egocentric and allocentric views, and use these localized sources to reason about how they relate to the visual scene. We further introduce HLR-LLM, which augments a strong audio-visual foundation model with a binaural spatial audio branch alongside its monaural semantic audio pathway. We train HLR-LLM with a curriculum that incorporates final-stage chain-of-thought supervision for multi-step spatial reasoning. Experiments show that existing AV-LLMs remain limited in spatial grounding and relational reasoning, while HLR-LLM substantially improves spatial audio-visual scene understanding without compromising semantic audio-visual perception.",
-   "url": "https://arxiv.org/abs/2610.21588",
-   "pdf": "https://arxiv.org/pdf/2610.21588",
-   "explain": {
-    "tldr": "A new AI model and benchmark that helps systems understand where sounds come from in videos and reason about spatial relationships.",
-    "plain": "Current AI systems that process both audio and video treat sound as just semantic content—they know what's being said or what sound it is, but not where it's coming from. This paper introduces a benchmark test (HLR-AVSceneQA) that checks whether models can do three things: recognize sounds, locate where they originate in a scene, and explain how those sounds relate to what's visible. They also built HLR-LLM, an improved model that processes spatial audio information (like stereo cues that tell you direction) alongside regular audio, trained with step-by-step reasoning guidance. Their results show existing systems struggle with spatial understanding, while their approach significantly improves it.",
-    "why": "For musicians and producers, this matters because it could enable better tools for spatial audio production, immersive music experiences, and AI systems that truly understand the relationship between sound placement and visual content—useful for scoring, sound design, and interactive media.",
-    "terms": [
-     {
-      "term": "binaural spatial audio",
-      "meaning": "Audio recorded or processed using two channels (like stereo) in a way that preserves directional cues—the differences in timing and volume between left and right that tell your brain where a sound is coming from"
-     },
-     {
-      "term": "egocentric and allocentric views",
-      "meaning": "Egocentric is from a first-person perspective (what you see from your position); allocentric is from an external viewpoint (like a camera looking at the whole scene)"
-     },
-     {
-      "term": "chain-of-thought supervision",
-      "meaning": "Training an AI by showing it not just the final answer, but the step-by-step reasoning process needed to get there"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.21467",
-   "title": "DuET: Note-Frame Dual Encoding for Piano Performance-to-Score Transcription",
-   "authors": [
-    "Wei Zeng",
-    "Ye Wang"
-   ],
-   "published": "2026-10-15",
-   "category": "cs.SD",
-   "topics": [
-    "mir",
-    "rep"
-   ],
-   "summary": "Transcribing expressive piano performances into scores requires interpreting individual note timings within an underlying metrical structure. However, score attributes are associated with notes, whereas beats may occur without coincident note onsets. We introduce DuET, a Dual-Encoder Transformer that jointly learns note-level performance MIDI-to-score (PM2S) transcription and frame-level beat and downbeat tracking. Bidirectional cross-attention connects note and frame encoders, while an autoregressive decoder alternates between their representations to predict structured score attributes. We further introduce TimeRoPE and Time-Pitch Rotary Positional Encoding (TPRoPE) to establish a shared performance-time reference and explicitly encode relative temporal and pitch relationships. Evaluations on ASAP, a classical piano dataset, and our curated Gangqinpu dataset, which spans multiple genres with a focus on popular piano music, demonstrate improvements in score timing and notated duration. Compared with the strongest baseline on each dataset, DuET reduces MUSTER mean error from 6.56% to 3.64% on Gangqinpu and from 11.30% to 11.22% on ASAP. Ablations support the benefits of frame-level context, time-based positional encoding, and decoder-history masking. Code, weights, and demos are available at https://github.com/wei-zeng98/DuET.",
-   "url": "https://arxiv.org/abs/2610.21467",
-   "pdf": "https://arxiv.org/pdf/2610.21467",
-   "explain": {
-    "tldr": "A system that converts expressive piano recordings into written sheet music by tracking both individual notes and the underlying beat structure.",
-    "plain": "When a pianist plays, they don't always hit notes exactly on the beat—they add expression through timing variations. Converting this into sheet music requires understanding both *when* each note happens and *where* it fits in the musical meter. DuET uses two connected neural networks: one that focuses on individual notes and another that tracks the beat grid. They communicate with each other to produce accurate sheet music with correct note timings and durations. Tests on classical and popular piano music show it's more accurate than previous methods.",
-    "why": "This matters because automatic transcription of piano performances could help musicians quickly convert recordings into readable scores, speeding up the process of documenting or sharing performances. It's particularly useful for popular music and expressive playing styles where timing varies from the strict beat.",
-    "terms": [
-     {
-      "term": "MIDI-to-score (PM2S) transcription",
-      "meaning": "Converting a digital recording of a performance (MIDI data) into written musical notation"
-     },
-     {
-      "term": "Autoregressive decoder",
-      "meaning": "A system that generates output one piece at a time, where each new piece depends on all the previous pieces it generated"
-     },
-     {
-      "term": "Rotary Positional Encoding",
-      "meaning": "A technique for telling a neural network about the order and spacing of events in time or pitch"
      }
     ],
     "model": "anthropic/claude-haiku-4.5"
