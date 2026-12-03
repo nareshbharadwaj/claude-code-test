@@ -1,6 +1,437 @@
 {
- "updated": "2026-11-30T20:20:31Z",
+ "updated": "2026-12-03T09:10:09Z",
  "papers": [
+  {
+   "id": "2612.04163",
+   "title": "FrankenAMT: A deformed transformer-classifier for symbolic beat tracking",
+   "authors": [
+    "Marin Jezidžić",
+    "Matej Mihelčić"
+   ],
+   "published": "2026-12-02",
+   "category": "cs.SD",
+   "topics": [
+    "gen",
+    "mir"
+   ],
+   "summary": "Beat and downbeat trackers for symbolic music are usually trained with beat labels, mostly on piano performances. We test whether a music generator trained without beat labels, the Anticipatory Music Transformer, can serve as the basis of such a tracker. We take its state after the eighth block at every note and distill that part of the generator (158 M parameters) into a model of 24.4 M parameters, trained without beat labels to reproduce the state. We train a classifier on top of the hidden states of the distilled model using beat labels on the same dataset that was used to train PM2S and M2BERT. Output of every model used for beat-tracking in this work is decoded with post-processing of PM2S. We evaluate the proposed framework on 24 datasets: 8 with piano and 16 with guitar, melody lines, strings, choir, ensembles, drums and transcribed audio. The FrankenAMT with the SVM classifier reaches a mean beat F-measure of 72.5 and a mean downbeat F-measure of 65.2 over 24 benchmark datasets outperforming competing approaches. The PM2S reaches 65.0 and 45.5, whereas M2BERT, fine-tuned from its released checkpoint, reaches 64.2 and 58.1. The proposed tracker outperforms PM2S on 5 out of 8 piano datasets for beats and on 7 out of 8 datasets for downbeats. It surpasses M2BERT on 5 out of 8 and 5 out of 8 datasets respectively. The presented tracker also shows superior generalization ability compared to PM2S and M2BERT approaches, outperforming them on all 16 non-piano datasets, although its classifier was trained with piano labels only.",
+   "url": "https://arxiv.org/abs/2612.04163",
+   "pdf": "https://arxiv.org/pdf/2612.04163"
+  },
+  {
+   "id": "2612.03887",
+   "title": "BL3SS: Binaural Localization Beyond Geometric Limitations and Room Reverberation",
+   "authors": [
+    "Hongju Jeong",
+    "Jung-Woo Choi"
+   ],
+   "published": "2026-12-02",
+   "category": "eess.AS",
+   "topics": [
+    "syn",
+    "spa"
+   ],
+   "summary": "Binaural localization aims to estimate sound source positions using only two acoustic sensors, providing a computationally efficient surrogate for human spatial hearing. However, human-level localization in complex auditory scenes has yet to be achieved, particularly in reverberant environments with multiple simultaneously active sources. Since a binaural setup places two microphones along a single axis, geometric ambiguities such as front-back and elevation errors occur. Furthermore, localizing multiple overlapping sources remains challenging, as single-axis interchannel cues lack the spatial diversity required to discriminate concurrent sources. Resolving these structural ambiguities and multi-source interactions in diverse acoustic environments has largely been unaddressed in prior works. To overcome these challenges, we introduce BL3SS (Binaural Localization for 3D Spatial Sounds), a novel framework designed for multi-source binaural localization. BL3SS reduces geometric ambiguities at the encoder level by combining a monaural encoder that captures channel-specific spectral cues with an interaural fusion encoder that dynamically models interaural relationships. Furthermore, we integrate the resulting spatial features into an object-centric framework to localize multiple sound sources simultaneously. Rigorous evaluations demonstrate that BL3SS successfully reduces directional ambiguities, exhibits strong robustness against room reverberation, and achieves superior multi-source localization performance that generalizes effectively to real-world environments.",
+   "url": "https://arxiv.org/abs/2612.03887",
+   "pdf": "https://arxiv.org/pdf/2612.03887"
+  },
+  {
+   "id": "2612.03694",
+   "title": "AcouSplat: Feed-Forward Acoustic Gaussian Fields for Novel-View Binaural Synthesis",
+   "authors": [
+    "Hakan Çapuk",
+    "Andrew Bond",
+    "Oğuz Kağan Hitit",
+    "Gizem Çeliker",
+    "Erkut Erdem",
+    "Aykut Erdem"
+   ],
+   "published": "2026-12-02",
+   "category": "cs.SD",
+   "topics": [
+    "gen",
+    "syn",
+    "spa",
+    "rep"
+   ],
+   "summary": "Novel-view acoustic synthesis (NVAS) generates binaural audio at unseen listener poses from sparse observations. Existing explicit acoustic representations often require scene-specific optimization, while the contribution of scene geometry to acoustic synthesis remains poorly understood. We introduce AcouSplat, a novel framework that constructs visually grounded acoustic Gaussian fields in a feed-forward manner without optimizing the Gaussian representation separately for each scene. Depth-anchored primitives encode learned acoustic attributes and are queried through splatting-style compositing and spatial aggregation to produce listener-conditioned scene features. These features guide a transfer-function decoder that transforms observed audio into the target binaural signal. By varying geometric conditioning while maintaining a shared decoder and synthesis pipeline, we systematically investigate the contribution of explicit scene geometry. Experiments on SoundSpaces-NVAS, Replay-NVAS, and RWAVS demonstrate strong performance against state-of-the-art NVAS baselines, achieving leading results in magnitude reconstruction and binaural level accuracy. Controlled evaluations reveal consistent gains from scene-aligned Gaussian fields on synthetic environments, additional improvements on real-world recordings, and the conditions under which simpler geometric conditioning remains competitive. Our results show the effectiveness of feed-forward Gaussians for novel-view acoustic synthesis and provide insight into the role of explicit geometry in spatial audio modeling. Project page: cyberiada.github.io/AcouSplat/",
+   "url": "https://arxiv.org/abs/2612.03694",
+   "pdf": "https://arxiv.org/pdf/2612.03694"
+  },
+  {
+   "id": "2612.03517",
+   "title": "Synthetic Reference Audio: Generated Sound as an Intermediate Step to Real Library Recordings in Film Sound Design",
+   "authors": [
+    "Christoph Johannes Weber",
+    "Ludwig Degenhardt",
+    "Rodolfo Anes Silveira",
+    "Andreas Butz",
+    "Sylvia Rothe"
+   ],
+   "published": "2026-12-02",
+   "category": "cs.SD",
+   "topics": [
+    "gen"
+   ],
+   "summary": "AI-generated audio has become very feasible in film sound design, but it affects the sound designers' sense of authorship. We interviewed five professionals and built three concepts they envisioned into a Pro Tools plugin. Thirteen professionals then used this in their own environments for a total of almost 24 hours. When the system only marked where sound was needed (spotting), perceived authorship, psychological ownership, expressiveness, and authentic pride did not differ significantly from unaided work. When it supplied the sound (recommendation, generation), authorship, ownership, and pride fell with large effects, and real recordings fared no better than generated sound, but were preferred. We therefore developed synthetic reference audio (SRA), a method that uses generated sound only for retrieving a matching library recording. Four of five participants rated this an improvement and all expected the sound design to remain their own. Our plugin, services, and index are all open source.",
+   "url": "https://arxiv.org/abs/2612.03517",
+   "pdf": "https://arxiv.org/pdf/2612.03517"
+  },
+  {
+   "id": "2612.03408",
+   "title": "NativeFOA: Representation, Editing, and Benchmarking for Spatial Audio",
+   "authors": [
+    "Zining Liang",
+    "Junjie Shi",
+    "Runbang Wang",
+    "Shlomo Dubnov",
+    "Xuzhou Ye",
+    "Qiuqiang Kong"
+   ],
+   "published": "2026-12-02",
+   "category": "eess.AS",
+   "topics": [
+    "spa",
+    "rep"
+   ],
+   "summary": "Spatial audio editing for immersive media requires jointly controlling semantic content and sound-field geometry while preserving the surrounding acoustic scene. This task introduces three critical requirements: multi-channel representations that retain spatial cues essential for source localization, editing models that modify instructed targets without altering non-target components, and evaluation protocols that go beyond overall audio quality and instruction adherence to measure target grounding, spatial accuracy, and surrounding soundscape preservation. To address these challenges, we introduce NativeFOA, a unified framework operating directly in the first-order Ambisonics (FOA) domain. For representation, NativeFOA-VAE introduces a novel spatial reconstruction objective that improves acoustic fidelity and spatial consistency. Building on this latent representation, NativeFOA-Editor leverages conditional flow matching to perform source trajectory modification, source removal, and source replacement while keeping the non-target sound field intact. To evaluate spatial editing systematically, we establish NativeFOA-Bench to jointly assess target spatial accuracy, audio fidelity, and non-target preservation. Experiments demonstrate that NativeFOA achieves state-of-the-art performance across all tasks, with accurate target control and faithful non-target preservation. Demo and code are provided at: https://nativefoa.github.io/.",
+   "url": "https://arxiv.org/abs/2612.03408",
+   "pdf": "https://arxiv.org/pdf/2612.03408"
+  },
+  {
+   "id": "2612.02041",
+   "title": "Auris: Indoor Sound Source Localization by Learning What the Floor Plan Leaves Out",
+   "authors": [
+    "Danyil Butkovskyi",
+    "Harshvardhan Takawale",
+    "Nirupam Roy"
+   ],
+   "published": "2026-12-01",
+   "category": "cs.SD",
+   "topics": [
+    "syn"
+   ],
+   "summary": "Classical array processing for indoor sound source localization relies on near free-field propagation, a dominant direct path, and an array aperture on the order of the wavelength. Indoors, reverberation and multipath break the first two assumptions, and the compact arrays of robots and wearables break the third. Most buildings, however, have a floor plan, which makes it possible to simulate the channel from a candidate source to the receiver instead of estimating it from the recordings alone. Floor plans omit furniture, partitions, and other obstacles, so simulating the plan as drawn can consistently favor a wrong location. We present Auris, which uses the floor plan as a prior rather than as ground truth: it represents the missing geometry with Gaussian primitives and optimizes them jointly with the source position to explain all recordings. Through acoustic reciprocity, a fixed set of receiver-side wave simulations scores every candidate position at once, without knowing the emitted signal. A penalty on added geometry keeps wrong source hypotheses from matching the recordings by inventing structure around them. We evaluate Auris in simulation and on real recordings from Meta Aria smart glasses. On simulated floors where the plan alone is misled, Auris gets within 1 m of the source by a median of stop 5, versus stop 8 or later for the other methods, with a mean error near 2.4 m, versus over 4 m for array-processing baselines. On one real walk it finishes 1.0 m from the source, while the plan alone points 10.4 m away. Since physics is applied at inference time, a new building needs only its floor plan and no training data.",
+   "url": "https://arxiv.org/abs/2612.02041",
+   "pdf": "https://arxiv.org/pdf/2612.02041"
+  },
+  {
+   "id": "2612.01638",
+   "title": "MiguMusic V1.0: Full-Song Generation and Rearrangement via Dual-Codebook Modeling and Cascaded Acoustic Refinement",
+   "authors": [
+    "Zongcai Du",
+    "Guilin Deng",
+    "Siyu Yang",
+    "Xin Gao",
+    "Fubo Han",
+    "Zhan Zhang",
+    "Binzhe Fu",
+    "Yunhao Wang",
+    "Donglin Xie",
+    "Yan Lu",
+    "Kaichang Cheng",
+    "Linke Li",
+    "Li Zhang",
+    "Qiang Fu",
+    "Hong Zhu"
+   ],
+   "published": "2026-12-01",
+   "category": "cs.SD",
+   "topics": [
+    "gen",
+    "syn",
+    "spa",
+    "rep"
+   ],
+   "summary": "Full-song generation from lyrics and style descriptions requires audio tokens that are predictable over long sequences yet retain enough acoustic detail for high-fidelity stereo synthesis. To meet both requirements, we introduce the Dual-Objective Music Tokenizer (DoMT), a dual-codebook codec jointly trained for next-token prediction and flow-matching reconstruction. DoMT represents musical content in a semantic stream and complementary acoustic detail in an aligned residual stream. Building on this alignment, a shared causal language model predicts both streams in parallel. We render the generated streams with two cascaded diffusion transformers. The first performs cross-domain reconstruction, using both discrete token streams to condition a flow from noise to a continuous stereo audio latent. The second performs in-domain refinement, starting from the noise-perturbed reconstruction and applying a learned flow within the same latent space to improve timbre, transients, and spatial detail. Feedback on rendered songs supports both preference optimization and iterative rearrangement. We combine scores from SongBench, CMI-RM, and AudioBox into a composite reward and use the resulting candidate rankings for offline direct preference optimization. For rearrangement, a music creation harness plans and renders candidate arrangements, then evaluates prompt adherence and musical quality separately. The harness uses this feedback to identify passages for revision, applies a masked chain of thought in ABC notation to guide the edits, and renders the revised arrangement for another round of evaluation. User selections, ratings, and edits inform subsequent updates to the workflow. On the Artificial Analysis music generation leaderboard, our model ranks close to Mureka V9.5.",
+   "url": "https://arxiv.org/abs/2612.01638",
+   "pdf": "https://arxiv.org/pdf/2612.01638"
+  },
+  {
+   "id": "2612.01613",
+   "title": "Mureka-Synth: Unified Zero-Shot Synthesis of Singing Voices and Instruments",
+   "authors": [
+    "Yijin Xing",
+    "Jianyi Chen",
+    "Changhao Jiang",
+    "Heyang Xue",
+    "Fuqiang Jiang",
+    "Hangyu Liu",
+    "Yi Peng",
+    "Bo Zhu",
+    "Jiuxin Lin",
+    "Weiya You",
+    "Tianfan Xu",
+    "Yixiao Zhang",
+    "Haolin Chen",
+    "Dehu Li",
+    "Yu Han",
+    "Weilin Zhou",
+    "Jing Dai",
+    "Yu-Hua Chen",
+    "Hanyu Chen",
+    "Tong Feng",
+    "Xi Cheng",
+    "Qi Cui",
+    "Yinliang Qiu",
+    "Jianyu Chen",
+    "Jiahao Liu",
+    "Chao Yang",
+    "Zhenyuan Guo",
+    "Liuwei Wei",
+    "Shuai Yuan",
+    "Chien-Hung Liu",
+    "Max W. Y. Lam",
+    "Guibin Chen",
+    "Yahui Zhou"
+   ],
+   "published": "2026-12-01",
+   "category": "cs.SD",
+   "topics": [
+    "gen",
+    "mir",
+    "syn",
+    "hci"
+   ],
+   "summary": "Score-driven neural synthesizers for singing voices and solo instruments have evolved as separate pipelines. Unifying both in one zero-shot model requires exact score adherence and expressive timbre cloning from short references. We present Mureka-Synth, a 1B-parameter Diffusion Transformer (DiT) trained with conditional flow matching over continuous variational autoencoder (VAE) latents under discrete MIDI notes or continuous fundamental frequency (F0) contours. Sharing one latent space and F0 interface across singing, speech, and instruments enables playing an instrument into singing without MIDI authoring, humming into an instrument track, speech-to-singing, and voice conversion. SingerDINO preserves cross-register identity via multi-slot self-distillation, Joint Latent Fine-Tuning co-adapts the VAE and DiT with equal-weighted flow-matching and entropy gradients, and residual-orthogonal distribution matching with dual critics distills 20-step sampling into two-step Mureka-Synth (Distilled). On 92 bilingual zero-shot songs (24 listeners), Mureka-Synth reaches 4.05 timbre similarity, 4.21 audio quality, and 4.14 overall listening mean opinion score (MOS) against SoulX-Singer (3.17, 3.54, and 3.45) and non-zero-shot ACE Studio (4.02 audio quality and 3.97 overall), with 5.51% English word error rate and 1.74% Mandarin syllable error rate. On 60 unseen monophonic instrument clips (13 listeners), it achieves 4.39, 4.35, and 4.29 MOS against TokenSynth (3.23, 3.52, and 3.47), with 100.0% timbre consistency. Mureka-Synth (Distilled) cuts single-GPU real-time factor by 11.9x (to 0.0282, and 0.0097 on 30 s clips) while raising SingMOS from 4.2431 to 4.3152. Human panels cover Mandarin and English singing and monophonic instruments, whereas Japanese singing, speech-to-singing, two-pass controls, and Mureka-Synth (Distilled) are evaluated objectively.",
+   "url": "https://arxiv.org/abs/2612.01613",
+   "pdf": "https://arxiv.org/pdf/2612.01613"
+  },
+  {
+   "id": "2612.01513",
+   "title": "STRAdi: Real-Time Violin Transcription for Score Following",
+   "authors": [
+    "Sein Lee",
+    "Jiyun Park",
+    "Juhan Nam"
+   ],
+   "published": "2026-12-01",
+   "category": "cs.SD",
+   "topics": [
+    "mir"
+   ],
+   "summary": "Automatic music transcription and score following have been extensively studied for piano, but violin remains underexplored. Weak onsets, continuous pitch variation from vibrato and portamento, limited training data, and frequent silences in ensemble settings make both tasks particularly challenging. Moreover, existing violin transcription models have mainly focused on offline processing, which limits their use in real-time applications. To address this gap, we propose STRAdi, a fully causal violin transcription model designed for streaming inference, and pair it with a symbolic tracker for real-time score following. Despite strict causality, STRAdi remains competitive with its offline non-causal counterpart. The resulting transcribe-and-track pipeline improves tracking robustness over audio-based baselines. In particular, the pipeline is more robust to violin-silent passages than audio-based trackers.",
+   "url": "https://arxiv.org/abs/2612.01513",
+   "pdf": "https://arxiv.org/pdf/2612.01513"
+  },
+  {
+   "id": "2612.01279",
+   "title": "SGCT: Spherical GCN-Transformer for Acoustic Source Counting on Time series of Steered Response Functions",
+   "authors": [
+    "Bilal Onur Eskili",
+    "Huseyin Hacihabiboglu"
+   ],
+   "published": "2026-12-01",
+   "category": "cs.SD",
+   "topics": [
+    "syn",
+    "spa"
+   ],
+   "summary": "Estimating the number of concurrent sound sources is a fundamental step for spatial audio processing, yet it remains challenging in highly reverberant environments. While recent deep learning methods utilize spherical microphone arrays, they predominantly rely on magnitude-only spatial power maps, discarding the phase information of the incident sound field. We propose SGCT (Spherical GCN-Transformer), an end-to-end architecture that estimates source counts directly from complex-valued Steered Response Functional (SRF) maps. The model projects the SRF onto a HEALPix-discretized sphere, using a Graph Convolutional Network (GCN) to capture spatial geometry and a Transformer encoder to model temporal dynamics across frames. Experimental results on simulated reverberant scenes demonstrate that retaining phase information and leveraging spherical graph convolutions yields a macro F1 score of 0.919, significantly outperforming classical estimators and magnitude-only baselines, particularly for high source counts.",
+   "url": "https://arxiv.org/abs/2612.01279",
+   "pdf": "https://arxiv.org/pdf/2612.01279"
+  },
+  {
+   "id": "2612.00553",
+   "title": "Aria-Structure: Methods for Structural Reasoning in Music",
+   "authors": [
+    "Dario Soatto",
+    "Alexander Spangher",
+    "Matthew Caren",
+    "Judy Fan",
+    "Diyi Yang"
+   ],
+   "published": "2026-11-30",
+   "category": "cs.SD",
+   "topics": [
+    "gen",
+    "hci"
+   ],
+   "summary": "We introduce Aria-Structure, a multi-turn musical system that allows users to interact with music models in a chat-like format: users supply a prompt (on a piano), the model generates completions, and then, the users can interrupt with secondary, follow-up themes. The system flexibly interweaves these into larger musical structures. As such, Aria-Structure enables both (1) co-creation of music structures as well as (2) structure-infilling from human musical ideas. Aria-Structure is built off of Aria, a state-of-the-art, autoregressive music model; Aria, however, was not trained to handle complex multi-turn interactions or interruptions. Motivated by recent post-training and inference-time techniques in language modeling, we compare three different mechanisms for building this system: (1) a context-surgery baseline, whereby the system deterministically completes the interruption for a set amount of time before switching back to continuing earlier prompts. (2) a linear interpolation approach, where the system uses an inference-time technique (called Classifier-Free Guidance) to flexibly transition between interjections based on planned schedules. (3) a model fine-tuned on a recipe of mined interruption data. We find through preference-pair evaluations that fine-tuned transition models are preferred (win-rate 75%, vs. 40% for the base model). Aria-Structure points toward more naturalistic interaction with creative systems. Going forward, we intend to support larger-scale structural reasoning -- moving from single-turn interactions to multi-turn sequences -- so that artists can experiment with, ideate on, and create more complex musical structures.",
+   "url": "https://arxiv.org/abs/2612.00553",
+   "pdf": "https://arxiv.org/pdf/2612.00553"
+  },
+  {
+   "id": "2612.00250",
+   "title": "Evaluating Synthetic Datasets for Sound Event Localization Models",
+   "authors": [
+    "Christopher Ick",
+    "Yi Wu",
+    "Magdalena Fuentes",
+    "Brian McFee"
+   ],
+   "published": "2026-11-30",
+   "category": "eess.AS",
+   "topics": [
+    "spa"
+   ],
+   "summary": "Localization for acoustic sound events in 3D space remains an outstanding challenge for data-driven models. Despite the promising advances in deep neural network systems for understanding spatial audio, the lack of high quality annotated spatial audio data is a constant bottleneck in training these models. Recent literature suggests using simulations to augment limited spatial audio datasets, showing strong generalization to real-world evaluation. However, the limits and conditions for these generalization terms are relatively unexplored. In this paper, we evaluate synthetic spatial audio data for training localization models across various constrained settings. We demonstrate a model's ability to generalize to real-world data when trained on synthetic data at a variety of simulation conditions. We show model performance as a function of depth of simulation, spatial density, and how performance can vary based on room geometry. Through these studies, we offer practical insights on both synthetic training data, as well as practical considerations for creating high-quality training datasets for localization models.",
+   "url": "https://arxiv.org/abs/2612.00250",
+   "pdf": "https://arxiv.org/pdf/2612.00250"
+  },
+  {
+   "id": "2611.41621",
+   "title": "ProactiveAudioBench: Evaluating Condition-Driven Responses in Audio Streams",
+   "authors": [
+    "Meng Gao",
+    "Yunfei Chu",
+    "Yifan Yang",
+    "Hui Wang",
+    "Wenxiang Guo",
+    "Qi Chen",
+    "Zihan Liu",
+    "Ling Wang",
+    "Yinsong Yan",
+    "Wen Huang",
+    "Xize Cheng",
+    "Yuxuan Wang",
+    "Jin Xu",
+    "Yujiu Yang"
+   ],
+   "published": "2026-11-30",
+   "category": "cs.SD",
+   "topics": [
+    "hci"
+   ],
+   "summary": "As multimodal models advance from offline understanding to real-time interaction, audio assistants must continuously monitor user-specified targets and respond proactively when the requested conditions are met. Existing evaluations, however, do not systematically cover the diverse listening targets and notification requirements across sound, speech, and music. We introduce ProactiveAudioBench, comprising four task families and 22 subtasks across these three domains, including pronunciation correction, tool calling, musical section tracking, and matching against reference audio. These tasks combine diverse listening targets with rules specifying notifications at the first, every, or $N$th qualifying occurrence, while also testing whether models remain silent when conditions are unmet. The benchmark contains 1,999 listening requests with reference notification times and responses, curated through automated checks and two-stage human review. Our evaluation framework supports both simulated and native streaming and jointly assesses notification timing and response content. Experiments across 23 model-interface configurations show that high event coverage does not ensure reliable execution of listening requests, as models struggle to avoid both omissions and extra outputs. Further diagnostics reveal limitations in event counting and temporal grounding even without autonomous notification timing, suggesting that reliable listening requires improvements in both rule execution and the underlying audio capabilities.",
+   "url": "https://arxiv.org/abs/2611.41621",
+   "pdf": "https://arxiv.org/pdf/2611.41621"
+  },
+  {
+   "id": "2611.40630",
+   "title": "V2SA-Bench: A Source-Aware Benchmark for Video-to-Spatial Audio Generation",
+   "authors": [
+    "Saksham Singh Kushwaha",
+    "Kazuki Shimada",
+    "Koichi Saito",
+    "Takashi Shibuya",
+    "Yapeng Tian",
+    "Yuki Mitsufuji"
+   ],
+   "published": "2026-11-30",
+   "category": "cs.SD",
+   "topics": [
+    "gen",
+    "spa"
+   ],
+   "summary": "Rapid growth in augmented and virtual reality applications has increased the focus on video-to-spatial audio generation, which conveys immersive cues about objects and their positions in space. However, evaluation efforts remain mono-centric and operate at the global-scene level rather than on individual sources. We introduce V2SA-Bench, a source-aware benchmark for video-to-spatial audio models, built on a human-annotated dataset of 1,274 videos across perspective and 360° videos, focusing on stereo and binaural audio and extending to first-order ambisonics. We define five evaluation dimensions, i.e., semantics, temporal, spatial, acoustics, and perceptual quality, with 12 fine-grained, reference-free, source-aware metrics that we show align well with human judgment. Across 13 baselines, we find that models are strongly center-biased, that spatial alignment is the largest bottleneck, and that performance drops from single to multiple sources. We further find that verifying source presence is essential and that higher perceptual quality does not imply better audio-visual alignment. We hope V2SA-Bench and its interpretable, source-aware metrics offer actionable directions for improving spatial audio generation. We will release our code and benchmark to facilitate future research.",
+   "url": "https://arxiv.org/abs/2611.40630",
+   "pdf": "https://arxiv.org/pdf/2611.40630"
+  },
+  {
+   "id": "2611.39970",
+   "title": "The Beyond Transcription Challenge: End-to-End Long Clinical Audio Summarization",
+   "authors": [
+    "Jiyun Chun",
+    "Samuele Cornell",
+    "Syed-Amad Hussain",
+    "Leibny Paola Garcia Perera",
+    "Ahmed Hassoon",
+    "Markus Müller",
+    "Thomas Schaaf",
+    "Andrew Perrault"
+   ],
+   "published": "2026-11-29",
+   "category": "eess.AS",
+   "topics": [
+    "gen",
+    "mir"
+   ],
+   "summary": "Recent open large audio language models perform well on short audio but struggle with long, multi-speaker conversations. Clinical documentation is a useful setting for evaluating this ability: in doctor-patient conversations, symptoms, medical history, examination findings, clinical assessments, and treatment plans are distributed across the conversation. In this setting, end-to-end models that generate SOAP notes directly from audio often add unsupported information or omit relevant details, and cascaded ASR-then-summarization pipelines are commonly reported to outperform them. We introduce the Beyond Transcription Challenge (BeTraC) to address this gap. Participating systems must generate SOAP notes directly from long doctor-patient conversation audio without intermediate transcription. BeTraC includes a Lightweight Track for a single end-to-end model with at most 6 billion parameters and a Heavyweight Track that allows multi-model systems, tools, and agent-based architectures with at most 36 billion parameters in total. Training data, in the form of synthetic doctor-patient conversation audio and SOAP pairs (Synth-DoPaCo), was provided to the teams. Official rankings used Open Medical Concept F1 on held-out Synth-DoPaCo, while post-competition evaluation assessed Faithfulness, Coverage, Structure, and Conciseness with an LLM judge and tested generalization to recorded OSCE interviews. Results showed strong transfer from synthetic to real data under both metrics. The two metrics agreed closely for high-scoring systems but diverged for low-scoring ones, exposing systematic blind spots in the automated metric.",
+   "url": "https://arxiv.org/abs/2611.39970",
+   "pdf": "https://arxiv.org/pdf/2611.39970"
+  },
+  {
+   "id": "2611.38813",
+   "title": "VoicePalette: Song-Context Singer Embeddings for Line-Level Singer Diarization",
+   "authors": [
+    "Allen Ng"
+   ],
+   "published": "2026-11-28",
+   "category": "cs.SD",
+   "topics": [
+    "sep",
+    "rep"
+   ],
+   "summary": "Line-level singer diarization assigns each lyric line of a song to the member who sings it. The strongest published pipeline embeds each line separately with a singing-adapted ECAPA2 encoder and only then reasons over the song, with a sticky Viterbi pass over line order and linking of a group's songs. VoicePalette moves song context into the model: a light attention head, initialized to reproduce the per-line voiceprints exactly, re-embeds every line in the light of the whole song, on top of a fine-tuned ReDimNet-M encoder and an input that averages the lead and all-vocal stems; a partition is chosen among k-means candidates by its own objective. VoicePalette is a single model of one encoder and one head, evaluated once as pre-registered within a budget of six test looks. On 168 songs of 13 artists unseen in training it improves B-cubed F1 from 0.522 to 0.555 over that pipeline (+0.033, 95% CI [+0.022, +0.044], p < 0.001, significant after correction for all six looks) and accuracy from 54.2% to 58.8%; on the verified held-out songs B-cubed F1 rises from 0.544 to 0.601. It matches an ensemble of five song-context heads on B-cubed F1 and exceeds it in accuracy. On ColorCoded-SD and IdolSongsJp the gains (+0.021, +0.015) are within noise. We also report thirteen ablations that tie or lose and an oracle analysis: the right partition is among the candidates for 72.8% of development lines but is chosen for 63.9%, and lines sung far from the singer's usual register remain the main error.",
+   "url": "https://arxiv.org/abs/2611.38813",
+   "pdf": "https://arxiv.org/pdf/2611.38813"
+  },
+  {
+   "id": "2611.38673",
+   "title": "RPM and Torque Estimation from Audio: Recovering Engine Operating Parameters from Harmonic Structure and Rotational Dynamics",
+   "authors": [
+    "Robin Doerfler",
+    "Beat Rossmy"
+   ],
+   "published": "2026-11-28",
+   "category": "cs.SD",
+   "topics": [
+    "syn"
+   ],
+   "summary": "Engine Order Enhancement in Active Sound Design and data-driven engine synthesis rely on speed and torque, which recordings without telemetry lack. We recover both: speed with a front end that computes harmonic order energy on a logarithmic speed grid and a decoder, motivated by the drivetrain equation, that charges changes of the relative rate of speed change. As absolute torque is not identifiable from audio alone, we estimate a load intensity between the engine's drag floor and full-load ceiling from order levels and harmonic-to-noise ratio, rescalable to the expected torque range. On three engines, loudness, the usual load proxy, explains 0.18 to 0.52 of the torque variance (R$^2$), an inertial model 0.23 to 0.68, and order band levels with speed 0.86 to 0.95. Our front end and decoder find the speed more often than four pitch trackers given the harmonic order; the load intensity (0 to 1) has a mean absolute error of 0.09 to 0.12, with the torque sign right on 90 to 95 % of frames.",
+   "url": "https://arxiv.org/abs/2611.38673",
+   "pdf": "https://arxiv.org/pdf/2611.38673"
+  },
+  {
+   "id": "2611.38645",
+   "title": "ActListen: Acoustic World Models for 3D LiDAR Sound-Source Segmentation",
+   "authors": [
+    "Haozhuang Chi",
+    "Soumyaratna Debnath",
+    "Haoyu Li",
+    "Taorui Wang",
+    "Chen Lv",
+    "Addison Lin Wang"
+   ],
+   "published": "2026-11-28",
+   "category": "cs.CV",
+   "topics": [
+    "spa",
+    "rep"
+   ],
+   "summary": "Sound source grounding connects acoustic observations to the physical objects producing them. LiDAR provides precise 3D geometry, wide spatial coverage, and illumination-independent sensing, yet its potential for sound source grounding remains largely unexplored. To address this gap, we introduce AudLiSeg, the first benchmark for audio-prompted LiDAR segmentation, comprising 4,800 indoor observations across 52 HM3D scenes and 1,700 outdoor observations on KITTI/SemanticKITTI, with four-channel spatial audio, multi-pose sensing, and point-level active-source annotations. Consequently, we propose ActListen, an active framework for identifying and segmenting sounding objects without RGB input. At its core, ActListen employs Acoustic Hypothesis Grounding module to construct candidate object masks, emission hypotheses, and initial acoustic states. Building on these hypotheses, Closed-Loop Predictive Listening leverages a geometry-conditioned acoustic world model that combines physical sound propagation with learned representations to predict acoustic observations, select informative listening positions, and update source beliefs from acquired recordings. The final segmentation is produced on the original LiDAR point cloud without additional scans. We evaluate ActListen on AudLiSeg against adapted sound source localization and multimodal grounding baselines. Using five listening positions, ActListen achieves an average mIoU of 45.46% on the unseen AudLiSeg-Indoor test set, corresponding to a 9.75% relative improvement over random pose selection. On the Outdoor set, ActListen achieves 31.76% mIoU. The project page is available at https://empactlab.github.io/ActListen/.",
+   "url": "https://arxiv.org/abs/2611.38645",
+   "pdf": "https://arxiv.org/pdf/2611.38645"
+  },
+  {
+   "id": "2611.38394",
+   "title": "Text-to-Music Models for Chiptune Video Game Music Generation",
+   "authors": [
+    "Igor Mattos dos Santos Varejão",
+    "Felipe Ferreira Marra",
+    "João Carlos Santana Silveira",
+    "Lucas Nascimento Ferreira"
+   ],
+   "published": "2026-11-28",
+   "category": "cs.SD",
+   "topics": [
+    "gen",
+    "mir",
+    "syn",
+    "rep"
+   ],
+   "summary": "Modern text-to-music (T2M) models can generate music across different genres, but few have been explored for video game music. In this paper, we investigate autoregressive T2M models for Nintendo Entertainment System (NES) music, as the NES provides a standardized video game music space where all pieces are composed for four synthesizers. NES music is accessible in multiple representations: audio signal, MIDI, and synth machine code (NLM). Thus, we propose three transformer models with a shared architecture: an audio model and two symbolic models for MIDI and NLM. To support our audio model, we first evaluate EnCodec and DAC as neural audio codecs for NES music. While DAC outperforms EnCodec, both codecs perform worse on NES music than on general non-chiptune music (MTG-Jamendo). Using DAC as the neural codec for the audio model, we compare our three models against a MusicGen baseline. Results show that all of them outperform the baseline, and that the symbolic models outperform the audio-based one, even when it is pre-trained on MTG-Jamendo, suggesting that state-of-the-art neural codecs struggle to reconstruct chiptune video game music.",
+   "url": "https://arxiv.org/abs/2611.38394",
+   "pdf": "https://arxiv.org/pdf/2611.38394"
+  },
+  {
+   "id": "2611.38263",
+   "title": "When Good Harmony Is Not Enough: Preserving Human Intention in Explainable Music Generation",
+   "authors": [
+    "Josef Pavlíček",
+    "Petra Pavlíčková",
+    "Irena Štrausová"
+   ],
+   "published": "2026-11-27",
+   "category": "cs.SD",
+   "topics": [
+    "gen"
+   ],
+   "summary": "Although automatic harmonization can produce musically plausible chord progressions, technical correctness does not necessarily ensure that the resulting music reflects human expectations. This study investigates whether explicit guidance toward harmonic stability improves perceived quality within the HARMONIX framework. Six melodic excerpts were rendered with three harmonizations: the original human-annotated reference (HUMAN), the corrected Explainable Melody Harmonizer (BASELINE), and a guided version applying a fixed chord-change penalty of 0.15 (GUIDED). In a randomized, browser-based listening experiment, 57 participants evaluated naturalness, melodic fit, and agreement with their preference for harmonic activity, yielding 1,026 complete variant evaluations. The BASELINE and HUMAN conditions received similar mean ratings, whereas GUIDED was rated consistently lower across all three dimensions. Paired comparisons at participant level, with Holm correction, confirmed the differences between GUIDED and BASELINE. The findings suggest that reducing harmonic changes through a uniform penalty does not necessarily improve the listening experience. They highlight the need for context-sensitive guidance and for distinguishing measurable structural properties from musical intention, which cannot be observed directly.",
+   "url": "https://arxiv.org/abs/2611.38263",
+   "pdf": "https://arxiv.org/pdf/2611.38263"
+  },
   {
    "id": "2611.37719",
    "title": "MusicSTAR: Structure-Aware Temporal Attention Routing for Song Generation from a Single Long Caption",
@@ -111,6 +542,26 @@
    "summary": "Behavioral and neural evidence suggests that human expectations in language and music are not driven by surface statistics alone: readers and listeners also anticipate how open goals will be completed, as a subject awaits its verb and a chord progression awaits its return to the home chord. We present Grammar-Weighted Futures, a model in which such anticipation constrains the probability of the next event. A fixed surface sequence model, which predicts events well without exposing open goals, samples continuations; a probabilistic grammar, which represents open goals explicitly but predicts events poorly, scores how well each continuation completes the goals of the observed prefix; and these scores reweight the surface prediction of the next event. Tested against listeners' surprise ratings for chord progressions with Transformer, LSTM and variable-order surface models, our proposed grammar weighting improves the prediction of held-out ratings with all three. In language, an exploratory implementation improves the prediction of word-predictability ratings over GPT-2 alone. These results indicate that expectations about how open goals will be completed shape human expectation in abstract cognitive domains such as language and music beyond surface statistics.",
    "url": "https://arxiv.org/abs/2611.36319",
    "pdf": "https://arxiv.org/pdf/2611.36319"
+  },
+  {
+   "id": "2611.38049",
+   "title": "Real-Time Hybrid Performance-MIDI-to-Score Transcription with Offline-to-Online Knowledge Distillation",
+   "authors": [
+    "Lynn Ye",
+    "Roger Dannenberg",
+    "Chris Donahue"
+   ],
+   "published": "2026-11-25",
+   "category": "cs.SD",
+   "topics": [
+    "gen",
+    "mir",
+    "hci",
+    "rep"
+   ],
+   "summary": "Turning a piano performance into conventional music notation requires recovering score structure from expressive performance timing. Here, we study performance-MIDI-to-score (PM2S) transcription, in which note pitches and timings captured by a digital instrument are converted into a musical score. Existing PM2S systems rely on the complete performance, precluding real-time applications such as live score visualization and interactive composition. We formulate strictly causal, event-synchronous PM2S and introduce an online model that updates the score after every note with zero lookahead and 1.75 ms average latency on consumer hardware. We further propose note-aligned knowledge distillation from an offline teacher, reducing the online model's average transcription error from 13.49% to 12.65% under standard PM2S evaluation, approaching the teacher's 11.39%. Their shared score representation enables a hybrid system that combines immediate online predictions with periodic offline refinement, achieving the best of both worlds.",
+   "url": "https://arxiv.org/abs/2611.38049",
+   "pdf": "https://arxiv.org/pdf/2611.38049"
   },
   {
    "id": "2611.34346",
@@ -5344,315 +5795,6 @@
      {
       "term": "false positives",
       "meaning": "Incorrect matches—when the fingerprinting system says two different audio clips are the same when they actually aren't."
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.25371",
-   "title": "Whistle and Wrong Lyrics: Synthetic Queries Are Not Enough for Real-World Query-by-Melody",
-   "authors": [
-    "Luigi Rivolta"
-   ],
-   "published": "2026-10-18",
-   "category": "cs.SD",
-   "topics": [
-    "gen",
-    "syn"
-   ],
-   "summary": "People look up a song by humming it, but also by whistling it or singing it with the wrong words. Published query-by-humming systems and benchmarks focus on hums and sung queries, and no public dataset pairs whistles or wrong-lyrics singing with song recordings. We study both query types with a melody-only retrieval system: a key-normalized pitch track embedded by a 5.2M-parameter contour encoder, with a spectral-peak tracker for whistles. First, a physics-grounded generator renders synthetic whistles and nonsense-syllable singing from the vocal melodies of 11,083 songs. Training on them raises top-1 retrieval of held-out synthetic queries against an 11,050-song gallery from 0.180 to 0.251 for whistles and from 0.193 to 0.264 for wrong-lyrics singing, but the gain does not transfer: on the MLEnd test performers the best synthetic-only model gets 210 of 339 real whistles right at top-1, against 214 for the baseline. Second, a closed-set fine-tune on real MLEnd whistles with performer-disjoint splits raises whistle-to-hum top-1 from 0.631 (95% CI 0.581-0.681) to 0.673 (0.622-0.723), on known songs only. Third, two further generations of synthetic queries also fail to transfer: melody-conditioned whistles and la-la singing from a commercial neural music model leave real-whistle top-1 at 0.631, and an open-source pipeline (YingMusic-Singer-Plus singing with partly wrong, mumbled or nonsense lyrics, a DDSP whistle synthesizer, and a melody-error model fitted on real performers) gives at best 0.619 (paired difference -0.012, 95% CI -0.038 to +0.015). Across physics-based, commercial neural and open-source neural synthetic data, nothing transferred to real whistles, which points to collecting real queries as the missing step. Code is public; models and data will be released.",
-   "url": "https://arxiv.org/abs/2610.25371",
-   "pdf": "https://arxiv.org/pdf/2610.25371",
-   "explain": {
-    "tldr": "Synthetic whistles and wrong-lyrics singing don't help train systems to recognize real whistles or wrong-lyrics queries.",
-    "plain": "Musicians search for songs by humming, whistling, or singing with wrong words. Researchers built a system to find songs from these queries using pitch tracking and neural networks. They tried training it on artificially generated whistles and wrong-lyrics singing, but found this synthetic data didn't improve performance on real whistles and wrong-lyrics from actual people—suggesting real recordings are needed instead.",
-    "why": "If you want music apps that recognize whistles or imperfect singing as search queries, this work shows that synthetic training data alone won't work. It highlights the practical gap between lab-generated audio and how people actually hum, whistle, and sing.",
-    "terms": [
-     {
-      "term": "pitch track",
-      "meaning": "a sequence of musical notes extracted from audio, showing the melody without timbre or harmony"
-     },
-     {
-      "term": "contour encoder",
-      "meaning": "a neural network that converts the shape of a melody into a compact numerical representation for comparison"
-     },
-     {
-      "term": "spectral-peak tracker",
-      "meaning": "a tool that finds the dominant frequencies in audio, useful for isolating a whistle's pure tone from background noise"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.25344",
-   "title": "TOMORI: A Tool-Orchestrated Mixing Operator for REAPER Interaction",
-   "authors": [
-    "Yining Wang",
-    "Tianjiao Li"
-   ],
-   "published": "2026-10-18",
-   "category": "cs.SD",
-   "topics": [
-    "gen"
-   ],
-   "summary": "Code-based agents can operate creative software, but mixing requests often describe an intended sound without specifying the edits needed to achieve it. We present TOMORI, a code-based mixing-agent harness for native digital audio workstation (DAW) control. Custom plugins provide REAPER project inspection, optional audio measurement, and execution of model-generated Lua code. All observations return as text; delivery includes an editable project and rendered audio. TOMORI-BENCH pairs 110 human-reviewed reference edits with three instruction forms and evaluates native DAW execution end to end through operation structure, parameter precision, and rendered-audio outcomes. Across 990 cases from three primary models, explicit instructions yield high reference agreement, while abstract requests reduce project agreement and audio improvement. Paired ablations show that the full workflow improves explicit execution over a single submission. Prompted audio measurement succeeds in all 28 selected abstract cases but yields no clear overall improvement on the reference-based metrics and increases tool calls. These results expose the gap between executable DAW control and precise realization of perceptual mixing goals.",
-   "url": "https://arxiv.org/abs/2610.25344",
-   "pdf": "https://arxiv.org/pdf/2610.25344",
-   "explain": {
-    "tldr": "A system that lets AI agents control REAPER to execute mixing tasks by writing code, tested on real mixing requests.",
-    "plain": "Mixing engineers often describe the sound they want without knowing exactly which knobs to turn. This paper presents TOMORI, a tool that lets AI models control REAPER (a popular DAW) by writing code to make mixing changes. The system can inspect projects, measure audio, and run the AI's instructions. They tested it on 110 real mixing tasks in different ways: when given specific instructions (like \"boost the bass\"), the AI did well; when given vague requests (like \"make it sound better\"), it struggled more. Adding audio measurement didn't clearly help overall.",
-    "why": "This matters because it shows both the promise and limits of AI-assisted mixing. If you're curious about AI in music production, this reveals why AI can follow explicit technical steps but still struggles to understand what \"better\" means—a key challenge for future mixing tools.",
-    "terms": [
-     {
-      "term": "DAW (Digital Audio Workstation)",
-      "meaning": "Software for recording, editing, and mixing music, like REAPER, Pro Tools, or Logic"
-     },
-     {
-      "term": "Lua code",
-      "meaning": "A programming language that REAPER uses to automate tasks and control its mixing tools"
-     },
-     {
-      "term": "reference agreement",
-      "meaning": "How closely the AI's edits matched the human expert's preferred way of solving the same mixing problem"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.26929",
-   "title": "ShlokaDhara: A Multi-Speaker Sanskrit Speech Corpus for Learning Meter-Aware Prosody in Text-to-Recitation",
-   "authors": [
-    "Harshal Kausadikar",
-    "Onkar Kishor Susladkar",
-    "Prathmesh Santosh Choudhari",
-    "Vedangi Deepak Deshpande",
-    "Ismini Lourentzou",
-    "Sparsh Mittal"
-   ],
-   "published": "2026-10-17",
-   "category": "eess.AS",
-   "topics": [
-    "gen",
-    "syn"
-   ],
-   "summary": "Sanskrit verse recitation is governed by $\\textit{Chandas}$, a strict prosodic framework defined by rhythmic $\\textit{Laghu}$ (light) and $\\textit{Guru}$ (heavy) syllables. Because existing Sanskrit speech datasets prioritize ASR or conversational TTS, they lack the metrical fidelity required for authentic verse synthesis. We introduce $\\textbf{$\\textit{ShlokaDhara}$}$, a 43-hour, multi-speaker Sanskrit speech corpus capturing diverse meters, recitation styles, and melodic variations. We specifically focus on $\\textit{Text-to-Recite}$, a synthesis task explicitly requiring both prosodic accuracy and metrical correctness. Benchmarking state-of-the-art TTS architectures via an automated UTMOS (neural MOS) predictor demonstrates that XTTS-v2 achieves the highest perceptual quality. We further validate the XTTS-v2 generated samples using two paradigms: subjective assessments by 16 Sanskrit experts and novel empirical metrics, specifically, syllable-level $\\textit{Laghu-Guru}$ duration analysis to objectively quantify structural metrical awareness. Ultimately, this work establishes a robust dataset and evaluation benchmark for prosody-aware computational Sanskrit recitation. Generated Samples: https://shlokadhara.vercel.app/",
-   "url": "https://arxiv.org/abs/2610.26929",
-   "pdf": "https://arxiv.org/pdf/2610.26929",
-   "explain": {
-    "tldr": "A Sanskrit speech dataset and benchmark for synthesizing verse recitation with correct rhythmic meter.",
-    "plain": "Sanskrit poetry follows strict rules about which syllables should be short or long—like a metrical pattern. Existing speech datasets for Sanskrit don't capture this properly, so computer-generated recitations sound wrong. This paper introduces a 43-hour collection of recorded Sanskrit verse in different styles and meters, then tests whether modern text-to-speech systems can generate recitations that respect these rhythmic rules. They found that one system (XTTS-v2) worked best, and they created new ways to measure whether generated recitations actually follow the correct meter patterns.",
-    "why": "If you're interested in how music and language interact, this shows how computational tools could eventually help preserve and teach Sanskrit recitation traditions. It also demonstrates methods for evaluating whether AI-generated speech respects cultural and linguistic structure—ideas that could apply to other musical or poetic traditions.",
-    "terms": [
-     {
-      "term": "Chandas",
-      "meaning": "The Sanskrit system of metrical rules that governs how syllables in verse should be timed—which ones are short (light) or long (heavy)."
-     },
-     {
-      "term": "Text-to-Recite",
-      "meaning": "A speech synthesis task focused specifically on generating verse recitation rather than natural conversation, requiring both correct pronunciation and correct meter."
-     },
-     {
-      "term": "UTMOS (neural MOS predictor)",
-      "meaning": "An automated system that estimates how natural or good-quality a generated speech sample sounds, without needing human listeners each time."
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.24522",
-   "title": "MOMO: Human Motion from Moving Sounds",
-   "authors": [
-    "Deli Cai",
-    "Shuyang Xu",
-    "Zhiyang Dou",
-    "Zitong Lan",
-    "Mingmin Zhao",
-    "Changxing Ding",
-    "Taku Komura"
-   ],
-   "published": "2026-10-17",
-   "category": "cs.CV",
-   "topics": [
-    "gen",
-    "spa",
-    "rep"
-   ],
-   "summary": "Human responses to sound depend not only on its semantic content, but also on the evolving spatial relationship between source and listener, conveyed through spatial audio and its temporal dynamics. Modeling human reactions to such dynamic spatial audio is important for character animation, human behavior analysis, and robotics. As of yet, existing audio-driven motion generation methods primarily focus on non-spatial or static acoustic conditions, leaving this important problem largely underexplored. To bridge this gap, we formulate the novel task of dynamic spatial-audio-driven human motion generation and introduce two motion-captured datasets. We introduce the Dynamic Spatial Audio and Motion dataset (DySAM) as the first dataset and benchmark for this task, providing synchronized binaural audio, 3D human motions, and moving sound source trajectories. Given the importance of dynamic spatial cues of sound sources, we further provide the Dynamic Spatial Audio Localization dataset (DySAL), an auxiliary binaural localization dataset that pairs diverse acoustic events with head poses and moving source trajectories to support spatial audio perception. For benchmarking, we propose MOMO for human Motion generation from Moving Sounds, a diffusion-based framework guided by three coupled principles: localization, understanding, and generation. MOMO performs localization by estimating head-centric spatial direction cues of the moving source directly from raw binaural audio, avoiding reliance on ground-truth source coordinates. It performs understanding by extracting frame-wise audio-content representations, and performs generation by conditioning motion diffusion on both semantic features and dynamic spatial cues. Experiments show that MOMO outperforms existing baselines in motion fidelity, audio-motion alignment, and physical plausibility.",
-   "url": "https://arxiv.org/abs/2610.24522",
-   "pdf": "https://arxiv.org/pdf/2610.24522",
-   "explain": {
-    "tldr": "Generate realistic human motion from moving sound sources using spatial audio cues and machine learning.",
-    "plain": "When you hear a sound moving around you—like someone walking past—your body naturally responds by turning your head or shifting your posture. This paper tackles generating realistic human animations that react to moving sound sources, not just static audio. The researchers created two new datasets with synchronized recordings of spatial audio (binaural sound), human motion capture, and tracked sound source positions. Their method, called MOMO, learns to understand where a sound is coming from based on how it reaches both ears, what the sound means, and then generates believable body movements that match the audio's spatial dynamics.",
-    "why": "This matters for music producers and sound designers working on interactive media, games, or VR experiences where characters need to realistically react to spatial audio. It could also help musicians understand how listeners naturally respond to spatial sound design in immersive performances or installations.",
-    "terms": [
-     {
-      "term": "binaural audio",
-      "meaning": "Sound recorded or mixed to simulate how both your ears hear a source, creating a sense of direction and space"
-     },
-     {
-      "term": "diffusion-based framework",
-      "meaning": "A machine learning approach that generates motion by gradually refining random noise into realistic movement, guided by audio information"
-     },
-     {
-      "term": "motion capture",
-      "meaning": "Recording the positions and movements of a real person's body to create digital 3D animation data"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.24031",
-   "title": "SynerGest: Temporal-Spatial Synergistic Gesture Generation for Dyadic Conversations",
-   "authors": [
-    "Chengxiang Guo",
-    "Jian Wang",
-    "Lanmiao Liu",
-    "Zhan Tang",
-    "Junhua Fei",
-    "Xiao Li"
-   ],
-   "published": "2026-10-16",
-   "category": "cs.CV",
-   "topics": [
-    "gen",
-    "spa",
-    "hci",
-    "rep"
-   ],
-   "summary": "Co-speech gesture generation in dyadic conversations for creating immersive virtual avatars remains highly challenging. Existing models often struggle to balance kinematic stability with rhythmic responsiveness and suffer from semantic entanglement, leading to either generic mean-pose regression or unnatural micro-jitters. To address these challenges, we propose SynerGest, a high-fidelity dyadic gesture generation framework grounded in Contrastive Flow Matching (CFM). Specifically, our CFM objective explicitly penalizes mismatched semantic pairs during training, discouraging spatial shortcuts and over-smoothed predictions while improving conditional semantic alignment. Furthermore, to overcome architectural bottlenecks, we introduce the Impulse-Trend Synergistic Attention (ITSA) module. Grounded in the key insight of decoupling \"what moves\" from \"when it moves,\" ITSA models sharp, speech-driven rhythmic impulses separately from continuous kinematic trends, supporting precise audio-motion synchronization and global structural stability. Extensive qualitative and quantitative evaluations on two public datasets demonstrate that SynerGest achieves state-of-the-art performance, delivering contextually responsive and kinematically fluid dyadic interactions.",
-   "url": "https://arxiv.org/abs/2610.24031",
-   "pdf": "https://arxiv.org/pdf/2610.24031",
-   "explain": {
-    "tldr": "A system that generates realistic hand and body gestures for virtual avatars during two-person conversations.",
-    "plain": "When creating virtual avatars that talk to each other, making their gestures look natural is hard—they either move too smoothly and lose rhythm, or jitter unnaturally. This paper proposes SynerGest, which uses a technique called Contrastive Flow Matching to learn which gestures match which speech, and a special attention module that separately handles the timing of movements (when to move) versus the smooth motion itself (how to move). Tests on real conversation datasets show it produces gestures that feel more natural and stay synchronized with speech.",
-    "why": "If you're interested in music videos, virtual performances, or interactive music systems with animated characters, this work shows how to make avatars gesture convincingly during dialogue—useful for creating more engaging and realistic musical or conversational experiences.",
-    "terms": [
-     {
-      "term": "Contrastive Flow Matching",
-      "meaning": "A training method that learns by comparing correct and incorrect pairings, helping the model understand which gestures belong with which speech"
-     },
-     {
-      "term": "Kinematic stability",
-      "meaning": "Smooth, natural-looking motion without jittering or unnatural jerks"
-     },
-     {
-      "term": "Dyadic",
-      "meaning": "Involving two people or entities interacting with each other"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.23063",
-   "title": "Known Music, Unknown Response: Leakage-Audited Dynamic Arousal Forecasting With Scheduled Future Music",
-   "authors": [
-    "Bin Wen",
-    "Dai-Qiao Zhang",
-    "Tien-Ping Tan"
-   ],
-   "published": "2026-10-16",
-   "category": "cs.SD",
-   "topics": [
-    "rep"
-   ],
-   "summary": "Dynamic music emotion recognition usually estimates concurrent or lag-aligned labels from audio that has already been observed. We instead forecast the change in consensus arousal when the upcoming music is scheduled but all later affect labels remain hidden. Evaluation holds out complete songs, encodes each eligible 4-s chunk independently, predicts arousal innovation, and compares the correct future with displaced segments from the same song. On PMEmo and a 1,494-song DEAM evaluation pool excluded from engineering development, a complete past/future MuQ representation raises concordance correlation coefficient (CCC) by 0.389--0.507 over recent affect and remains 0.268--0.382 above a calibrated nonlinear state model. A future-only trajectory contains no past or current audio and still exceeds that state model by 0.150--0.249. The earliest legal future chunk, which ends 5.5--11 s before the target, also remains informative. Correct placement exceeds an overlapping 5-s shift by 0.100--0.209 and the acoustic-nearest eligible same-song segment by 0.078--0.105, with positive song-cluster lower bounds. These results show that both scheduled content and its within-song position carry forecast information under the stated observation rules. The study provides a leakage-controlled reference for known-future music forecasting without treating predictive substitutions as causal interventions.",
-   "url": "https://arxiv.org/abs/2610.23063",
-   "pdf": "https://arxiv.org/pdf/2610.23063",
-   "explain": {
-    "tldr": "Predicting how arousal will change when upcoming music plays, using only the scheduled music and its position in the song.",
-    "plain": "Usually, music emotion systems guess how you feel based on audio you've already heard. This paper does something different: it predicts how your arousal (energy/excitement level) will change when new music is about to play, but you haven't heard it yet. They tested this by hiding future emotional labels and seeing if the system could forecast arousal shifts just from knowing what music comes next and where it sits in the song. They found that knowing the upcoming music and its position in the track gives real predictive power—better than just tracking past emotional patterns.",
-    "why": "This matters because it suggests music's emotional impact isn't just about what you're hearing now, but also about what you know is coming. For producers and composers, it hints that song structure and sequencing choices have measurable effects on listener emotion, independent of moment-to-moment audio features.",
-    "terms": [
-     {
-      "term": "arousal",
-      "meaning": "the energy or intensity dimension of emotion—how excited or calm you feel"
-     },
-     {
-      "term": "concordance correlation coefficient (CCC)",
-      "meaning": "a statistical measure of how well predictions match actual values, ranging from -1 to 1"
-     },
-     {
-      "term": "leakage",
-      "meaning": "when a machine learning model accidentally uses information it shouldn't have access to, making results look better than they really are"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.22989",
-   "title": "MUB: An Identity-Masked Benchmark for Music Understanding in Multimodal Language Models",
-   "authors": [
-    "Kun Liu",
-    "Lyra Tao"
-   ],
-   "published": "2026-10-16",
-   "category": "cs.SD",
-   "topics": [
-    "syn"
-   ],
-   "summary": "Evaluating musical perception in multimodal language models requires separating audio evidence from answers recoverable through metadata or external tools. We present the Music Understanding Benchmark (MUB), a locally assembled collection of 500 identity-masked recordings with existing annotations for tempo, key, time signature, and structural intervals. The collection covers all 24 major/minor key combinations, tempos of 47--180 beats per minute, and 4,676 annotated intervals. Original titles, artists, and platform identifiers are excluded from evaluation inputs. Relative to recent music question-answering and temporal-grounding work, MUB emphasizes scalar tempo prediction and full-recording interval outputs, together with a documented metadata-masking protocol. Saved baseline predictions yield 53.6\\% tempo accuracy for a simple DSP estimator and 98.4\\% time-signature accuracy for a constant 4/4 predictor. We identify important limitations, including an asymmetric legacy key metric, unverified independent annotation agreement, extreme metre imbalance, and unresolved recording-level rights clearance. No contemporary multimodal language model comparison has yet been completed. MUB is therefore an evaluation resource and protocol under validation, rather than a completed demonstration of model capabilities.",
-   "url": "https://arxiv.org/abs/2610.22989",
-   "pdf": "https://arxiv.org/pdf/2610.22989",
-   "explain": {
-    "tldr": "A test dataset for evaluating whether AI music models can understand tempo, key, and structure from audio alone.",
-    "plain": "When testing whether AI models understand music, it's hard to know if they're actually listening to the audio or just looking up song titles online. This paper introduces MUB, a collection of 500 recordings where artist names and titles are hidden, along with human-verified information about tempo, musical key, time signature, and where sections start and end. They tested some basic music-analysis tools as a starting point—one could guess the time signature correctly 98% of the time by just assuming 4/4 for everything. The authors acknowledge the dataset still has issues to work out before it's ready for serious model testing.",
-    "why": "As AI tools become more common in music production and analysis, musicians need reliable ways to check if these models actually understand music or are just pattern-matching metadata. This benchmark helps ensure AI music tools are genuinely listening to what you create.",
-    "terms": [
-     {
-      "term": "multimodal language models",
-      "meaning": "AI systems trained on multiple types of information (like text and audio) that can answer questions about them"
-     },
-     {
-      "term": "metadata-masking",
-      "meaning": "hiding identifying information like song titles and artist names so evaluation depends only on the audio itself"
-     },
-     {
-      "term": "DSP estimator",
-      "meaning": "a simple computer algorithm that analyzes audio signals directly, without using machine learning"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.22962",
-   "title": "Rethinking Magnitude Compression in Spectral Losses for DDSP Parameter Estimation",
-   "authors": [
-    "Byunghoo Park",
-    "Jayeon Yi",
-    "Minje Kim"
-   ],
-   "published": "2026-10-16",
-   "category": "cs.SD",
-   "topics": [
-    "syn"
-   ],
-   "summary": "Spectral losses for differentiable digital signal processing (DDSP) commonly compress magnitudes, for example by using log-magnitude terms. Such compression mimics human perception, but whether it helps the optimization is less clear, and is usually found only by comparing trained models. In this work, we show that whether compression helps depends on the system's informative region: the region of its dynamic range that carries the information pointing toward the target. To indicate where this region lies without having to train, we introduce concordance, which measures how well a loss orders candidate parameter settings by their distance from the target. We then compare uncompressed, compressed, and combined losses by fitting a modal plate reverb and a subtractive synthesizer model to target sounds. A third system, selected for its low-energy informative region, tests the relationship in the opposite direction. In every system, the loss that matches the informative region performs best: the uncompressed one where the region lies at high energies, and the compressed one where it lies low. Surprisingly, the common combination of both log-magnitude and linear-magnitude terms performs best in none of the systems. Code and audio examples are available at https://github.com/superstem000/compression-analysis",
-   "url": "https://arxiv.org/abs/2610.22962",
-   "pdf": "https://arxiv.org/pdf/2610.22962",
-   "explain": {
-    "tldr": "Magnitude compression in spectral losses helps DDSP parameter estimation only when the important signal information is in low-energy regions.",
-    "plain": "When training neural networks to estimate synthesizer or effects parameters from audio, researchers typically compress the audio spectrum using logarithms to match human hearing. This paper questions whether that's always best. They introduce a measurement called 'concordance' to predict where the important information lives in a sound's dynamic range without training. Testing on three different systems, they found that compressed losses work best when important details are quiet, while uncompressed losses work better when important details are loud. Surprisingly, using both compressed and uncompressed losses together—a common practice—didn't outperform either alone.",
-    "why": "If you're building tools that automatically estimate synthesizer settings or effects parameters from audio, this research suggests you should think carefully about whether to compress your loss function based on your specific sound. It could lead to faster, more accurate parameter estimation for music production tools.",
-    "terms": [
-     {
-      "term": "DDSP",
-      "meaning": "Differentiable Digital Signal Processing—a framework that lets neural networks learn to control audio synthesis and effects by treating them as trainable components."
-     },
-     {
-      "term": "spectral loss",
-      "meaning": "A measurement of how different two sounds are by comparing their frequency content, used to guide training."
-     },
-     {
-      "term": "concordance",
-      "meaning": "A metric that measures whether a loss function correctly ranks different parameter choices by how close they get to a target sound."
      }
     ],
     "model": "anthropic/claude-haiku-4.5"
