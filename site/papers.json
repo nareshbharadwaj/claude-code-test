@@ -1,6 +1,79 @@
 {
- "updated": "2026-12-03T09:10:09Z",
+ "updated": "2026-12-04T16:02:39Z",
  "papers": [
+  {
+   "id": "2612.06005",
+   "title": "Perceptually-Driven Tuning of the Open Binaural Renderer",
+   "authors": [
+    "Katarzyna Sochaczewska",
+    "Tomasz Rudzki",
+    "Luca Resti",
+    "Jan Skoglund",
+    "Felicia Lim",
+    "Jani Huoponen",
+    "Gavin Kearney"
+   ],
+   "published": "2026-12-03",
+   "category": "eess.AS",
+   "topics": [
+    "spa"
+   ],
+   "summary": "This paper presents a methodology for extensive evaluation and tuning of the Open Binaural Renderer (OBR) library, developed for Eclipsa Audio, a spatial audio container based on the Immersive Audio Model and Format (IAMF) specification. This evaluation informs the iterative refinement of the renderer, leading to the creation of binaural filter profiles and improvements in spatial and timbral fidelity. The study focuses on channel-based audio content in a 7.1.4 loudspeaker layout. The study follows an extended three-stage evaluation. A pilot study gathered Overall Listening Experience (OLE) ratings and qualitative feedback, an intermediate study investigated the influence of Ambisonic order, and the main study examined Envelopment, Externalisation, Timbral Balance, Voice Quality and OLE. Listening test results are presented, comparing OBR with established rendering solutions, alongside a novel objective analysis framework based on entropy measures and interaural coherence to investigate perceptual differences. The framework combines Energy Entropy (EE), Spectral Entropy (SE), Spherical Acoustic Spatial Entropy (SASE) and Interaural Coherence (IC), revealing that SE consistently tracks Timbral Balance, IC distinguishes the OBR profiles from benchmark renderers, and SASE predicts OLE and Timbral Balance. As a result of the iterative refinement detailed in this work, OBR v2_Ambient performs at or above three commercial renderers.",
+   "url": "https://arxiv.org/abs/2612.06005",
+   "pdf": "https://arxiv.org/pdf/2612.06005"
+  },
+  {
+   "id": "2612.05860",
+   "title": "Investigating Necessity and Sufficiency of Multimodal Interaction in Music-QA LLMs via audioDIME",
+   "authors": [
+    "Flavio Ingenito",
+    "Luca Comanducci",
+    "Francesca Ronchini",
+    "Paolo Bestagini"
+   ],
+   "published": "2026-12-03",
+   "category": "eess.AS",
+   "topics": [],
+   "summary": "Audio LLMs have advanced music understanding, yet how they combine audio and text remains unclear, and standard attribution methods do not test whether attributed features are necessary or sufficient when perturbed. We adapt DIME to disentangle unimodal contributions from multimodal interactions in Qwen2.5-Omni-7B and AudioFlamingo3 on HumMusQA, and evaluate their necessity and sufficiency through masking. Across both models, audio's unimodal contribution is often sufficient but rarely necessary, whereas interaction features have substantially higher necessity and, under complete input, approach text contributions. These results suggest that audio primarily influences predictions through its interaction with the question rather than as an independent decision signal.",
+   "url": "https://arxiv.org/abs/2612.05860",
+   "pdf": "https://arxiv.org/pdf/2612.05860"
+  },
+  {
+   "id": "2612.05410",
+   "title": "Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech",
+   "authors": [
+    "Bagzhan Karl"
+   ],
+   "published": "2026-12-03",
+   "category": "cs.CL",
+   "topics": [
+    "mir",
+    "rep"
+   ],
+   "summary": "Most text-to-speech systems are trained on read speech and sound like it: even, clean and a little too perfect. People talking to each other pause, hesitate, speed up and change pitch, and these habits are learned most easily from conversation, which rarely comes with transcripts. We present Caesura, an English text-to-speech model built in two stages. First, a 515M speech language model is pretrained without any text on about 96k hours of conversational speech, as Mimi codec tokens. Second, the same model is taught to read: the script, a voice prompt and an optional turn of the other speaker are placed before the target speech in one sequence, and the model is fine-tuned on 7,053 hours of transcribed speech. New inputs start at zero, so fine-tuning begins exactly from the pretrained model. With equal reading budgets, starting from the pretrained model gives a validation loss 0.19 nats lower on the first codebook and 0.86 nats lower on the acoustic codebooks than starting from scratch, and predicted naturalness (UTMOS) 0.9 higher, although single takes are not read more accurately. We find that text normalisation, not phoneme input or model changes, fixes most reading errors on hard words; that the model reads with a tempo close to real speech and adds fillers on its own; and that the voice prompt is used strongly while the other speaker's turn is hardly used, so the reply does not yet take its manner from it. A manner level from calm to lively, with guidance at inference, sets how many fillers the model adds. On a 30-text comparison set, with the best of five takes chosen by a different recogniser than the scoring one and no manner level, Caesura reaches a word error rate of 0.016 (0.025 with a single take), against 0.014 and 0.002 for single takes of two commercial systems, at the same speaking rate. Code and weights are released under Apache-2.0.",
+   "url": "https://arxiv.org/abs/2612.05410",
+   "pdf": "https://arxiv.org/pdf/2612.05410"
+  },
+  {
+   "id": "2612.04530",
+   "title": "GASA: A Structured Alignment Benchmark for Text-to-Audio Generation",
+   "authors": [
+    "Yuan Zhang",
+    "Sripathi Sridhar",
+    "Amy K. Hoover",
+    "Swen E. Gaudl",
+    "Mark J. Nelson",
+    "Mark Cartwright"
+   ],
+   "published": "2026-12-02",
+   "category": "cs.SD",
+   "topics": [
+    "gen"
+   ],
+   "summary": "Text-to-audio generation has advanced faster than the methods used to evaluate it. Models are known to miss parts of a prompt, but prevailing measures judge a generated clip against its prompt as a whole and cannot show which parts are missed or where research should focus. We introduce the Generative Audio Structured Alignment (GASA) benchmark. GASA treats prompt fidelity as structured alignment, organizing the properties of a scene description into 25 fields and judging each field with a large audio-language model. Because such judges may answer from text-only priors without listening, we validate judge probes on real caption-audio pairs against a Gaussian-noise control, keeping for each field the probe whose accuracy depends most on the audio. Human raters answering the same probes on generated clips confirm that the judge detects 23 of the 25 fields in generated audio and set the ceiling each field score can attain. Using this validated judge, we evaluate 11 models on 2,500 generation prompts (100 per field). Scores vary far more across fields than across models, and every model leaves several fields near the control. Source identity is strongest, static acoustic properties weakest, and pitch and timbre are rendered more faithfully as changes than as static levels. GASA pinpoints where each model fails, giving researchers specific targets and a measure of progress toward models that realize every part of a prompt.",
+   "url": "https://arxiv.org/abs/2612.04530",
+   "pdf": "https://arxiv.org/pdf/2612.04530"
+  },
   {
    "id": "2612.04163",
    "title": "FrankenAMT: A deformed transformer-classifier for symbolic beat tracking",
@@ -5512,289 +5585,6 @@
      {
       "term": "polyphonic",
       "meaning": "Audio containing multiple simultaneous sounds or musical voices playing at the same time"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.27403",
-   "title": "Steering intonational tunes in text-to-speech synthesis",
-   "authors": [
-    "Juan Pablo Vigneaux",
-    "Jennifer Cole"
-   ],
-   "published": "2026-10-19",
-   "category": "cs.SD",
-   "topics": [
-    "gen",
-    "syn"
-   ],
-   "summary": "Text-to-speech systems built on residual vector quantization often generate audio in two stages: a transformer backbone emits the first level of each frame's token stack, and a smaller depth model generates the rest autoregressively. We ask which components of such a model are responsible for prosodic intonation, more precisely for generating the English nuclear tune (for instance, the falling pitch melody that distinguishes an assertion from a question's rising melody), and whether interventions on those components can be used to control intonation. Prompt-based control mostly fails; only a final question mark is a reliable lever. Interchange interventions in CSM and S2 locate the tune: the backbone's hidden state carries it to the waveform through the depth model, and the first level of the stack carries little or none of it. Steering the backbone state with a difference-of-means vector computed on new material generated with a final period or question mark moves the tune, but the push toward an assertion degrades the voice. Steering vectors computed instead from the backbone states associated with human imitations of theoretically-specified tunes, whose text carries no punctuation, and applied inside the generation loop, move most recordings to the other condition in both systems (even when fitted without the speaker being steered), at a small cost in predicted naturalness. These imitation-derived vectors are aligned with the one obtained from the two punctuated conditions far beyond a shuffled-label null, so the backbone state of a punctuated prompt already represents intonation. The steered recordings broadly become falling or rising, according to the intent, but the edge tone moves more coherently than the pitch accent, and the target tune cannot be selected precisely beyond this broad tendency.",
-   "url": "https://arxiv.org/abs/2610.27403",
-   "pdf": "https://arxiv.org/pdf/2610.27403",
-   "explain": {
-    "tldr": "Researchers identify and steer the pitch patterns (intonation) in AI speech synthesis by manipulating hidden neural states.",
-    "plain": "Text-to-speech systems generate speech in stages, but it's unclear which parts control intonation—the pitch patterns that make speech sound like a question versus a statement. The researchers found that the main neural network (backbone) carries intonation information to the final output, while punctuation marks alone don't reliably control it. By computing 'steering vectors' from recordings of human speakers imitating specific pitch patterns, they could push the synthesized speech toward rising or falling melodies, though the control isn't perfectly precise.",
-    "why": "This matters because musicians and producers using text-to-speech tools could gain finer control over the emotional tone and naturalness of synthesized vocals. Understanding how AI models handle intonation helps make synthetic speech sound more expressive and intentional.",
-    "terms": [
-     {
-      "term": "residual vector quantization",
-      "meaning": "A technique that breaks audio into discrete tokens (like a musical alphabet) in layers, allowing the model to generate speech step-by-step"
-     },
-     {
-      "term": "steering vector",
-      "meaning": "A mathematical direction computed from examples that, when applied to a neural network's internal states, nudges the output toward a desired characteristic"
-     },
-     {
-      "term": "nuclear tune",
-      "meaning": "The main pitch melody pattern at the end of a spoken phrase that conveys meaning (like rising pitch for questions)"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.27217",
-   "title": "pyFDN: A Python Toolbox for Feedback Delay Network Design, Analysis, and Optimization",
-   "authors": [
-    "Sebastian J. Schlecht",
-    "Facundo Franchino",
-    "Jeremy B. Bai"
-   ],
-   "published": "2026-10-19",
-   "category": "eess.AS",
-   "topics": [
-    "syn",
-    "rep"
-   ],
-   "summary": "Feedback delay networks (FDNs) provide a compact representation of recursive audio systems for artificial reverberation and decorrelation. Their practical use spans structured matrix design, acoustic decay shaping, numerical simulation, and modal analysis, increasingly combined with differentiable optimization. We present pyFDN, an open-source Python toolbox that brings these operations into a common workflow. The library combines numerical design and analysis routines with block-based time-domain processing and integration with FLAMO for frequency-domain differentiable processing. Explicit network builds and JSON presets connect design, optimization, rendering, and reuse. This paper describes the software architecture, representative capabilities, and reproducibility mechanisms of version 0.5.0, providing a reference for research and teaching that use the toolbox.",
-   "url": "https://arxiv.org/abs/2610.27217",
-   "pdf": "https://arxiv.org/pdf/2610.27217",
-   "explain": {
-    "tldr": "A Python tool for designing, analyzing, and optimizing feedback delay networks used in digital reverberation.",
-    "plain": "Feedback delay networks (FDNs) are a way to create artificial reverb and other effects by routing audio through interconnected delays. Researchers and producers have been using them in different ways—designing the network structure, shaping how sound decays, simulating it digitally, and now optimizing them automatically. This paper introduces pyFDN, a shared toolkit that puts all these operations together in one place, so musicians and researchers can design, test, tweak, and save their reverb designs more easily.",
-    "why": "If you make reverb plugins or study how reverb works, this toolbox could speed up your workflow by combining design, testing, and optimization in one system. It also makes research reproducible and easier to teach, since everyone uses the same tools.",
-    "terms": [
-     {
-      "term": "Feedback delay network (FDN)",
-      "meaning": "A digital audio system that creates reverb-like effects by feeding delayed copies of sound back into itself through a mixing matrix."
-     },
-     {
-      "term": "Differentiable optimization",
-      "meaning": "Automatically tuning parameters of a system by calculating how small changes affect the output, allowing computers to find better settings on their own."
-     },
-     {
-      "term": "Modal analysis",
-      "meaning": "Examining the natural resonant frequencies and decay patterns of a reverb system to understand how it colors sound."
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.27023",
-   "title": "Point2Acoustic: Efficient Room Acoustic Parameter Estimation from 3D Geometry and Material Properties",
-   "authors": [
-    "Xun Gao",
-    "Raksha Ramakrishna",
-    "Tommy Falk",
-    "Werner de Bruijn"
-   ],
-   "published": "2026-10-19",
-   "category": "eess.AS",
-   "topics": [
-    "syn",
-    "spa"
-   ],
-   "summary": "Scene-adaptive immersive audio rendering requires rapid estimation of acoustic parameters that reflect the surrounding environment. For repeated runtime scene updates, performing a detailed geometric-acoustic simulation for every update can be computationally costly. We present Point2Acoustic, a learning-based framework for direct estimation of six-band reverberation time ($RT_{60}$) and reverberant-to-direct ratio (RDR) from 3D scene geometry and acoustic material properties. Each scene is represented by a surface-sampled point cloud with spatial coordinates and frequency-dependent absorption and scattering coefficients, and encoded using PointNet or PointNet++. We train and evaluate the framework on a synthetic furnished-room dataset with varied geometry and acoustic materials, using geometric-acoustic simulation to obtain reference targets. Point2Acoustic achieves accurate multi-band prediction with millisecond-scale inference, and ablation results indicate that explicit global room descriptors and semantic surface labels provide no consistent benefit. The proposed formulation supports efficient scene-adaptive acoustic rendering in extended reality (XR).",
-   "url": "https://arxiv.org/abs/2610.27023",
-   "pdf": "https://arxiv.org/pdf/2610.27023",
-   "explain": {
-    "tldr": "A machine learning system that quickly predicts how rooms sound from their 3D shape and materials.",
-    "plain": "When you want immersive audio in virtual environments, you need to know how sound behaves in a space—things like how long echoes last and how much direct sound reaches you versus reflected sound. Calculating this precisely for every scene update is slow. This paper trains a neural network to predict these acoustic properties directly from a 3D model of a room and its materials, running in milliseconds instead of minutes. They tested it on synthetic rooms and found it makes accurate predictions across different frequencies.",
-    "why": "For musicians and producers working with spatial audio, VR, or interactive music, this means real-time acoustic simulation becomes practical. You could hear how your mix sounds in different virtual spaces instantly, without waiting for heavy computation.",
-    "terms": [
-     {
-      "term": "RT60 (reverberation time)",
-      "meaning": "How long it takes for sound to fade away in a room, measured in seconds. A longer RT60 means more echo."
-     },
-     {
-      "term": "Point cloud",
-      "meaning": "A 3D representation of a space as a collection of points with coordinates, like a digital point-based model of a room's surfaces."
-     },
-     {
-      "term": "PointNet",
-      "meaning": "A neural network architecture designed to process point clouds directly, learning patterns from spatial point data."
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.26684",
-   "title": "MuLaCover: Flexible Cover Song Generation via Symbolic Tonal Control",
-   "authors": [
-    "Lynn Yi",
-    "Zihan Xiong",
-    "Junjie Cao",
-    "Xiaolong Weng",
-    "Yingzhe Ma",
-    "Gus Xia",
-    "Jinliang Liu",
-    "Yuxin Xie",
-    "Xianwei Zhuang",
-    "Yuguo Yin",
-    "Qiao Jin",
-    "Gongxi Zhu",
-    "Jiayu Wang",
-    "Junjie Liang",
-    "Qin Yue",
-    "Ziyu Wang",
-    "Dading Chong",
-    "Meng Cao",
-    "Jiahuan Zhou",
-    "Dongchao Yang"
-   ],
-   "published": "2026-10-19",
-   "category": "cs.SD",
-   "topics": [
-    "gen",
-    "mir",
-    "syn",
-    "rep"
-   ],
-   "summary": "A cover song re-renders an existing piece, most commonly by preserving its tonal content -- melody and chord progression -- while reshaping other musical attributes. This suggests a natural formulation for generative cover synthesis with pretrained music language models: explicitly control tonal content, while specifying lyrics and style through text. Existing approaches condition on frame-level features, tightly coupling generation to the reference's timing and structure, and limiting flexibility such as tempo variation, structural rearrangement, or partial conditioning. To this end, we present MuLaCover, a cover generation model that conditions a pretrained text-to-song foundation model on an editable symbolic lead sheet. Our design enables alignment-free control: generated outputs preserve the tonal signature of the source without frame-level alignment, allowing flexible timing, structure, and segment-level generation. We further introduce a training curriculum with partially mismatched audio-symbolic pairs, improving diversity and robustness. We evaluate MuLaCover with objective metrics, standard subjective ratings, and in-depth expert interviews that provide fine-grained diagnostic insights. Experiments show that MuLaCover achieves state-of-the-art performance among open-source systems and is competitive with leading commercial models such as Suno-v5.5. Audio samples and code are available at our project page: https://mulalabs.ai/mulacover/",
-   "url": "https://arxiv.org/abs/2610.26684",
-   "pdf": "https://arxiv.org/pdf/2610.26684",
-   "explain": {
-    "tldr": "A system that generates cover songs by letting you control melody and chords while specifying lyrics and style through text.",
-    "plain": "Cover songs typically keep the original's melody and chord progression but change other elements like tempo or arrangement. This paper presents MuLaCover, which uses a pretrained AI music model to generate covers from an editable lead sheet—a simple notation of melody and chords. Unlike previous approaches that lock generation to the original's timing, MuLaCover lets you freely adjust tempo, rearrange sections, or generate only parts of a song. The system was trained with mismatched audio-symbol pairs to make it more flexible and diverse. Tests show it performs competitively with commercial tools like Suno.",
-    "why": "For musicians and producers, this means more creative control when generating cover versions—you can experiment with different tempos, structures, or partial re-recordings without being locked to the original's timing. It could speed up arranging or demoing cover ideas.",
-    "terms": [
-     {
-      "term": "symbolic lead sheet",
-      "meaning": "A simplified musical notation showing the melody line and chord symbols, without audio or timing details"
-     },
-     {
-      "term": "frame-level alignment",
-      "meaning": "Matching generation to specific time points in the original recording, which restricts flexibility"
-     },
-     {
-      "term": "pretrained foundation model",
-      "meaning": "An AI model trained on large amounts of music data beforehand, then adapted for specific tasks like cover generation"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.26258",
-   "title": "AudioScorer: Learning Question-Aware Token Relevance for Large Audio Language Models",
-   "authors": [
-    "Marwan Farag",
-    "Bin Yang"
-   ],
-   "published": "2026-10-19",
-   "category": "cs.SD",
-   "topics": [
-    "rep"
-   ],
-   "summary": "Large Audio Language Models (LALMs) reason over speech, environmental sounds, music, and other acoustic information. However, their audio encoders produce dense token sequences that make long-form audio costly to process. Existing audio pruning methods reduce this cost using heuristics such as attention, representation similarity, or temporal sampling, but do not explicitly learn which tokens are most useful for a given question. We propose AudioScorer, a lightweight model that scores audio tokens according to the user question. It is trained by distilling the ranking of audio tokens under the frozen LALM's answer-gradient saliency, together with downstream answer supervision. Compared with other pruning methods, AudioScorer achieves the best or tied-best result at 10% token retention on 7 of 10 semantic and acoustic tasks, including speech recognition, emotion recognition, and audio-scene classification.",
-   "url": "https://arxiv.org/abs/2610.26258",
-   "pdf": "https://arxiv.org/pdf/2610.26258",
-   "explain": {
-    "tldr": "A method that learns which parts of audio matter most for answering specific questions, reducing processing costs.",
-    "plain": "Large audio language models process audio by breaking it into many small pieces (tokens), which is expensive for long recordings. Most existing methods decide which pieces to keep using simple rules. AudioScorer instead learns what's actually relevant by training on what the model thinks matters for answering each specific question. They tested it on tasks like recognizing speech, emotions, and sounds, and found it works better than other methods while keeping only 10% of the audio tokens.",
-    "why": "For musicians and producers, this could make AI audio tools faster and more practical—whether you're using them for analysis, transcription, or sound design. It means these tools could work better on longer recordings or run on less powerful hardware.",
-    "terms": [
-     {
-      "term": "token",
-      "meaning": "a small chunk of audio data that a model processes; think of it like breaking a song into tiny pieces"
-     },
-     {
-      "term": "pruning",
-      "meaning": "removing unnecessary parts of data to make processing faster and cheaper"
-     },
-     {
-      "term": "saliency",
-      "meaning": "a measure of how important or noticeable something is to a model's decision"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.26253",
-   "title": "Structural Context from Audio and Lyric Evidence for Music Structure Analysis Using the New SheetSage-MSA Dataset",
-   "authors": [
-    "Hongbing Li",
-    "Yaolong Ju"
-   ],
-   "published": "2026-10-19",
-   "category": "cs.SD",
-   "topics": [
-    "mir",
-    "hci"
-   ],
-   "summary": "Music structure analysis (MSA) aims to identify functional labels and their boundaries in music. Despite recent progress, three challenges remain. First, fine-grained annotations for MSA are scarce. Second, existing systems often share one encoder between boundary detection and functional labeling despite their different information requirements. Third, most end-to-end systems are audio-only and ignore structural cues from lyrics. To address these issues, we construct SheetSage-MSA, an MSA dataset derived from SheetSage, containing 13,880 cleaned excerpt annotations from 9,010 songs and approximately 82.5 hours of annotated audio. We further propose SCALE (Structural Context from Audio and Lyric Evidence), which uses separate task-specific audio pathways to model local transitions and long-range structural context, and incorporates timestamped lyrics and lyrical recurrence to refine chorus predictions. On the HarmonixSet benchmark, SCALE outperforms the existing state-of-the-art SongFormer by 3.5 and 4.2 percentage points in HR.5F and HR3F, respectively, while improving ACC by 0.9 points. An interactive demo page containing the source code is also available at https://multimodal-music-research-lab.github.io/SCALE/.",
-   "url": "https://arxiv.org/abs/2610.26253",
-   "pdf": "https://arxiv.org/pdf/2610.26253",
-   "explain": {
-    "tldr": "New dataset and AI system that identifies song sections (verse, chorus, etc.) using both audio and lyrics.",
-    "plain": "Music structure analysis means automatically labeling different parts of a song—like verses and choruses—and finding where they start and end. Current systems struggle because good training data is limited, they use the same approach for two different tasks that need different information, and they ignore lyrics. This paper introduces a large dataset of 9,010 songs with detailed section labels, and proposes SCALE, a system that uses separate audio pathways for different structural tasks and adds lyric information to better recognize repeated sections like choruses.",
-    "why": "For musicians and producers, better automatic song structure analysis could help with music organization, remixing, or generating accompaniment. For music software makers, this work shows how combining audio and lyrics improves accuracy, which could improve features in DAWs or music analysis tools.",
-    "terms": [
-     {
-      "term": "Music structure analysis (MSA)",
-      "meaning": "Automatically identifying and labeling the functional sections of a song (like intro, verse, chorus, bridge) and where they occur."
-     },
-     {
-      "term": "Encoder",
-      "meaning": "A neural network component that converts raw input (like audio) into a useful internal representation the system can work with."
-     },
-     {
-      "term": "Lyrical recurrence",
-      "meaning": "When the same lyrics or similar lyrical patterns repeat in a song, which often signals repeated musical sections."
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.26112",
-   "title": "Applicability and Generalization of Audio Fingerprinting Methods to Speech",
-   "authors": [
-    "Kemal Altwlkany",
-    "Elmedin Selmanovic",
-    "Sead Delalić",
-    "Emanuel Lacic"
-   ],
-   "published": "2026-10-19",
-   "category": "cs.SD",
-   "topics": [
-    "syn",
-    "rep"
-   ],
-   "summary": "Audio fingerprinting methods identify audio based on its content, even when the content has been possibly corrupted. Despite their applicability and usage in the speech domain, research and advancements in audio fingerprinting traditionally focus on music and are almost exclusively evaluated on music. We provide insights into speech-oriented audio fingerprinting by benchmarking the best performing audio fingerprinting models on speech data while taking into consideration the effects of noise, reverberation, temporal changes, pitch modifications, and lossy compression. Our findings indicate that audio fingerprinting methods based on self-supervised learning outperform classical approaches on speech data, while the performance of these models on speech is inferior compared to the performance that they achieve on music. Results also include an analysis of false positives, showing that fingerprinting methods are more likely to match with an audio of the same speaker rather than an audio of the same text, when mismatches occur.",
-   "url": "https://arxiv.org/abs/2610.26112",
-   "pdf": "https://arxiv.org/pdf/2610.26112",
-   "explain": {
-    "tldr": "Audio fingerprinting methods work worse on speech than music, with self-supervised learning performing best.",
-    "plain": "Audio fingerprinting is a technique that identifies audio content even when it's been damaged or altered. Most research focuses on music, but fingerprinting is also used for speech. This paper tests leading fingerprinting methods on speech data while adding challenges like noise, echo, pitch shifts, and compression. They found that newer machine-learning-based methods outperform older techniques on speech, but still don't work as well as they do on music. Interestingly, when fingerprinting makes mistakes on speech, it tends to match the wrong audio if it's from the same speaker rather than the same words.",
-    "why": "If you're working with speech—podcasts, voice recordings, or vocal samples—understanding how fingerprinting performs on your material matters. This research shows the current limitations and suggests which methods might be more reliable for speech-based applications.",
-    "terms": [
-     {
-      "term": "audio fingerprinting",
-      "meaning": "A compact digital summary of audio content that lets you identify a recording even if it's been altered, compressed, or played through noisy conditions."
-     },
-     {
-      "term": "self-supervised learning",
-      "meaning": "A machine-learning approach where a model learns patterns from raw data without needing humans to label examples, often by predicting parts of the data from other parts."
-     },
-     {
-      "term": "false positives",
-      "meaning": "Incorrect matches—when the fingerprinting system says two different audio clips are the same when they actually aren't."
      }
     ],
     "model": "anthropic/claude-haiku-4.5"
