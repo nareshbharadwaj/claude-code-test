@@ -1,6 +1,138 @@
 {
- "updated": "2026-12-13T22:55:42Z",
+ "updated": "2026-12-15T03:46:59Z",
  "papers": [
+  {
+   "id": "2612.20261",
+   "title": "Embedding Propagation Physics in Neural Operators for Multi-Source Sound Localization Across Microphone Arrays",
+   "authors": [
+    "Mingchen Wang",
+    "Bo Zhang",
+    "Zhiyuan Fu",
+    "Shuo Zhang"
+   ],
+   "published": "2026-12-12",
+   "category": "cs.LG",
+   "topics": [
+    "syn",
+    "rep"
+   ],
+   "summary": "Learned direction-of-arrival (DOA) estimators are accurate in reverberant rooms, but most are trained for a single microphone array and must be retrained whenever the array changes. Yet the array geometry is known at inference time and gives the propagation delays in closed form. We ask: can known propagation physics make one learned localizer work on arrays it has never seen? We formulate multi-source DOA estimation as operator learning from the recording and the microphone coordinates to a direction field on the azimuth circle. The proposed Geometry-Kernel Neural Operator (GKNO) places the physics in a parameter-free steering kernel that phase-aligns every microphone pair to a query direction, and learns only how to aggregate the aligned features over pairs, time frames, and directions. The model accepts any number of microphones, is equivariant to array rotation, and can output directions at any angular resolution. We compare it with eight learned and six classical baselines on simulated reverberant scenes with one or two talkers, with the number of sources given. Evaluated on a 1° grid of directions, GKNO (0.91M parameters) achieves state-of-the-art performance, with a mean absolute error of 2.78° and a median error of 1.03°. It generalizes well to array geometries not seen in training and, without fine-tuning, to real recordings with one talker and with mixtures of two recorded talkers. Code: https://github.com/ShuoZHANG-BOT/GKNO",
+   "url": "https://arxiv.org/abs/2612.20261",
+   "pdf": "https://arxiv.org/pdf/2612.20261"
+  },
+  {
+   "id": "2612.19604",
+   "title": "MovingListenerBench: Spatial Audio Reasoning When the Source, the Listener, or Both Move",
+   "authors": [
+    "Zhengding Luo",
+    "Haowen Li",
+    "Haozhe Ma",
+    "Yanghao Zhou",
+    "Boxiang Wang",
+    "Yang Xiao",
+    "Wenwu Wang",
+    "Woon-Seng Gan"
+   ],
+   "published": "2026-12-12",
+   "category": "cs.SD",
+   "topics": [
+    "spa"
+   ],
+   "summary": "A listener's head rotation or translation changes the perceived direction or distance of a sound source even when the source itself stays fixed. Both listener motion and source motion therefore change what is heard. Existing spatial audio benchmarks primarily assess source localization and tracking, with limited coverage of the acoustic consequences of listener motion. We introduce MovingListenerBench to evaluate the spatial perception and reasoning of large audio-language models (LALMs) under listener and source motion. Its 6 task families and 22 subtypes include tracking a moving source, predicting the effects of successive listener movements, and selecting all motions consistent with a recording. We render each scene with and without room reflections in both binaural and first-order Ambisonic (FOA) formats. Pairing the same 2,150 questions with all four versions yields 8,600 question--audio pairs. Evaluating 19 models shows that strong localization does not ensure accurate reasoning about listener motion. On head rotation, no configuration other than Qwen3.8-Omni-Flash with reasoning exceeds its random baseline, and within the translation family one configuration judged distance with 91.43\\% accuracy while identifying the direction of the listener's step with 1.76\\%. A text-only diagnostic shows that the two groups fail at different stages: accurate spatial hearing and reliable motion reasoning are both required.",
+   "url": "https://arxiv.org/abs/2612.19604",
+   "pdf": "https://arxiv.org/pdf/2612.19604"
+  },
+  {
+   "id": "2612.18324",
+   "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+   "authors": [
+    "Tianle Liang",
+    "Chong Deng",
+    "Yifu Chen",
+    "Shengpeng Ji",
+    "Yijun Chen",
+    "Jingyu Lu",
+    "Qian Chen",
+    "Xiangang Li",
+    "Xiaoda Yang",
+    "Changhao Pan",
+    "Yangzhuo Li",
+    "Fan Zhuo",
+    "Zhou Zhao"
+   ],
+   "published": "2026-12-11",
+   "category": "cs.SD",
+   "topics": [
+    "gen",
+    "syn",
+    "hci",
+    "rep"
+   ],
+   "summary": "Large Audio Language Models (LALMs) must not only generate semantically correct responses but also produce natural, appropriate, and expressive speech. However, compared with specialized text-to-speech (TTS) models, current LALMs still lag in acoustic expressiveness. Transferring specialized TTS capabilities to LALMs is therefore an important direction for improving speech expressiveness. On-policy distillation (OPD) offers a promising approach to this transfer by leveraging teacher feedback on the student's outputs. However, conventional token-level OPD relies on compatible output representations between teacher and student models. Since LALMs and specialized TTS models often employ different speech tokenizers and codebook structures, directly matching their output distributions is challenging. We propose WaveRL, a reinforcement learning framework that uses waveforms as a common interface to distill expressive speech generation capabilities from specialized TTS models into LALMs without requiring shared speech vocabularies or explicit token alignment. Specifically, WaveRL decodes student-generated speech into waveforms and encodes them using a frozen TTS teacher. Given the response text and target expressive conditions, the teacher computes the candidate speech's conditional log likelihood as an acoustic reward. We combine this reward with semantic rewards and speech quality constraints, and employ Group Relative Policy Optimization (GRPO) to optimize the student policy. Experiments on Fun-Audio-Chat-8B and StepAudio2-mini show relative improvements of 8.4\\% and 9.1\\% in VStyle Overall, and 5.6\\% and 4.4\\% in EchoMind VES, respectively, over their respective base models. VoiceBench results further show that WaveRL largely preserves general speech understanding and interaction capabilities while improving speech expressiveness.",
+   "url": "https://arxiv.org/abs/2612.18324",
+   "pdf": "https://arxiv.org/pdf/2612.18324"
+  },
+  {
+   "id": "2612.19189",
+   "title": "One Detector Can Catch Them All: Unified On-device AI Audio Detection",
+   "authors": [
+    "Stanley Wu",
+    "Jean-Philippe Monteuuis",
+    "Cong Chen",
+    "Jonathan Petit"
+   ],
+   "published": "2026-12-10",
+   "category": "cs.SD",
+   "topics": [
+    "gen",
+    "rep"
+   ],
+   "summary": "Today, AI audio can be used maliciously at low cost, from deepfake calls (voice), to streaming fraud, and even to fake emergency scenarios. In response, we need the ability to detect AI-generated audio content. However, adoption of AI audio detectors has been sparse largely due to three limitations: 1) existing detectors are specialized for certain types of AI audio (e.g., voice-only), which do not scale when end-users must employ one detector per use case; 2) detectors are vulnerable to audio transformations, like resampling and compression, that are commonly applied before audio reaches the end-user; and 3) more robust detectors require multiple GB of VRAM that device manufacturers are reluctant to give up for AI audio detection, forcing audio data to be sent to third party cloud services. In this paper, we argue that the 'ideal' design for AI audio detection should address all three limitations: a single, robust, on-device model, that is capable of simultaneously detecting all three kinds of AI audio. Our work presents the first step toward realizing a unified AI audio detector. In order to accomplish this, we conduct a large-scale measurement study by first collecting and aggregating 15 AI audio benchmarks across voice, music, and sound effect, including AI samples generated by over 230 unique AI audio generators. Our initial results show that unified AI audio detection is possible (AUROC > 0.91), however achieving low false positive rates sacrifices detection performance (30% TPR at 0.5% FPR). To improve existing detectors, we propose a lightweight, model-agnostic, and data-free training harness called Rubato that leverages previously unused signals (codec and sampling rate) in audio metadata as additional inputs. Experiments show that Rubato improves detection rate in low false positive regimes by over 13%.",
+   "url": "https://arxiv.org/abs/2612.19189",
+   "pdf": "https://arxiv.org/pdf/2612.19189"
+  },
+  {
+   "id": "2612.17710",
+   "title": "StemCue: Editor-Controlled Video-to-Audio Generation with Per-Stem Timelines for Film Post-Production",
+   "authors": [
+    "Jiu Feng",
+    "Eric Hoehn",
+    "Nikola Medic",
+    "Luca Corigliano",
+    "Mingyuan Zhou",
+    "Chao Pan"
+   ],
+   "published": "2026-12-10",
+   "category": "cs.SD",
+   "topics": [
+    "gen",
+    "sep",
+    "syn",
+    "hci"
+   ],
+   "summary": "Sound editors build cinematic sound from separate stems (background ambience, crowd, hard effects and Foley), and when each stem sounds is an editorial decision, not just a property of the picture. Video-to-audio (V2A) models render one baked track; even when fine-tuned on stems, they lack explicit control over each stem's timing. A clip offers one visual timing signal while its stems sound at different times, yet every stem receives the same picture and synchronization features and differs only by text. We present StemCue, which generates each requested stem as a separate output under a three-state frame-level timeline (active, silent or unspecified) that the editor draws on a track. It encodes each timeline to augment the shared synchronization features. The same model also supports requests without a timeline and uses its no-timeline prediction for timeline guidance to strengthen timing control. We train on professionally mixed film and series stems and establish a protocol measuring adherence to each stem's requested timeline and fidelity at both the stem and mix levels. Results show that StemCue improves timing and fidelity over a stem-fine-tuned baseline, even when the baseline receives exact intervals as timestamped text. Its timeline following remains robust even under perturbations. Beyond individual stems, summing its outputs yields mixes closer in distribution to the real mix than directly generated mixes. In a user study, raters prefer StemCue's stems to those generated without timelines.",
+   "url": "https://arxiv.org/abs/2612.17710",
+   "pdf": "https://arxiv.org/pdf/2612.17710"
+  },
+  {
+   "id": "2612.17671",
+   "title": "Benchmarking Neural Architectures and Conditioning Strategies for Virtual Analog Modeling of Guitar Overdrive Pedals",
+   "authors": [
+    "Francesco Ardan Dal Rí",
+    "Oliviero Massi",
+    "Riccardo Giampiccolo",
+    "Alberto Bernardini",
+    "Nicola Conci"
+   ],
+   "published": "2026-12-10",
+   "category": "cs.LG",
+   "topics": [
+    "syn"
+   ],
+   "summary": "Virtual Analog (VA) modeling aims to digitally reproduce the behavior of analog audio devices. Among these, an interesting use case is provided by guitar pedals, in particular overdrive pedals. They represent a particularly challenging application because of the strong nonlinear dynamics and user-adjustable controls that characterize them. While neural networks have demonstrated promising results for black-box VA modeling, the growing number of proposed architectures and conditioning strategies has made fair comparison increasingly difficult due to the lack of homogeneous datasets, experimental protocols, and evaluation metrics. This article presents a comprehensive benchmark of neural architectures and Feature-wise Linear Modulation (FiLM) conditioning mechanisms for the parametric modeling of guitar overdrive pedals using the Parametric OverDrive Dataset (pOD-set), the largest publicly available dataset specifically designed for this task. We evaluate five representative neural architectures in combination with three conditioning methods over all devices in the dataset, for a total of 405 models trained and evaluated under a unified protocol, enabling a systematic comparison in terms of parametric modeling accuracy, parameter count, and estimated computational cost. Results show that time-varying FiLM improves convolutional models, achieving the best waveform-domain reconstruction when combined with a gated convolutional architecture, while a state-space model with standard FiLM yields the lowest spectral errors. The proposed benchmark establishes a reproducible reference for conditioned neural VA modeling and provides practical insights into the trade-offs between architectural design, conditioning strategy, reconstruction accuracy, and computational complexity, paving the way toward the development of increasingly effective neural VA models.",
+   "url": "https://arxiv.org/abs/2612.17671",
+   "pdf": "https://arxiv.org/pdf/2612.17671"
+  },
   {
    "id": "2612.17263",
    "title": "Learning Acoustic Scene Decomposition",
@@ -3896,429 +4028,6 @@
      {
       "term": "diffuse rendering",
       "meaning": "Playing sound in a way that makes it seem to come from all around equally, rather than from a specific location"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.42095",
-   "title": "A General Theoretical Framework for Transformed Geometric Pattern Matching in Music",
-   "authors": [
-    "David Meredith"
-   ],
-   "published": "2026-10-30",
-   "category": "cs.SD",
-   "topics": [],
-   "summary": "In this paper, we present a framework of concepts, terminology and notation for geometric pattern matching, centred around the idea of a {\\em transformation class}. After formally defining the concept of a transformation class, we provide detailed definitions of a number of specific transformation classes that are particularly relevant to pattern matching and pattern discovery in music, which is the primary application domain within which the framework has been developed. We then provide formal definitions of the notions of {\\em match}, {\\em occurrence}, {\\em maximal match\\/} and {\\em maximal occurrence\\/} and prove some results relating to these concepts. We then define and explore in detail the idea of an {\\em occurrence set\\/} and the more general notion of a {\\em heterogeneous occurrence set}. Finally, we explore in detail the concept of {\\em transformational equivalence}, including a consideration of {\\em transformation groups}, along with the group-theoretic and transformational equivalence properties of selected transformation classes.",
-   "url": "https://arxiv.org/abs/2610.42095",
-   "pdf": "https://arxiv.org/pdf/2610.42095",
-   "explain": {
-    "tldr": "A formal framework for finding musical patterns that sound similar even when transformed (transposed, inverted, etc.).",
-    "plain": "When musicians look for patterns in music, they often find the same melodic or harmonic idea appearing in different forms—shifted to a different key, flipped upside down, or otherwise altered. This paper creates a precise mathematical language for describing these transformations and what it means for patterns to match across them. The authors define key concepts like what counts as a match, when matches are maximal (complete), and how to group patterns that are equivalent under transformation. This gives music researchers a formal toolkit for pattern discovery.",
-    "why": "Musicians and music analysts intuitively recognize transformed patterns all the time—a composer's motif reappearing in a new key, or a theme inverted. Having rigorous definitions helps music software and analysis tools find these patterns automatically and consistently, which matters for composition tools, musicology research, and music information retrieval systems.",
-    "terms": [
-     {
-      "term": "transformation class",
-      "meaning": "A set of specific ways a musical pattern can be altered (like transposition or inversion) that you want to treat as equivalent"
-     },
-     {
-      "term": "maximal match",
-      "meaning": "A pattern match that is as long or complete as possible—you can't extend it further without breaking the match"
-     },
-     {
-      "term": "transformational equivalence",
-      "meaning": "The idea that two patterns are essentially the same if one can be turned into the other through allowed transformations"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.41547",
-   "title": "Self-Localization of Distributed Microphone Arrays Using One Source and Acoustic Reflections",
-   "authors": [
-    "Thomas Guffroy",
-    "Jean-Daniel Pascal Prieto",
-    "Cédric Foy",
-    "Antoine Deleforge"
-   ],
-   "published": "2026-10-30",
-   "category": "cs.SD",
-   "topics": [
-    "spa"
-   ],
-   "summary": "We present a method to estimate the relative position and orientation of two non-coplanar microphone arrays using a room impulse response (RIR) from a single source. The approach exploits early acoustic reflections, retrieved by each array in the form of a 3D image-source point cloud, using a recently-proposed image-source localization technique. The task is then reduced to aligning the two unlabeled point clouds, which is made difficult by their inherent symmetries and by spurious, missing and noisy estimates. To this aim we introduce ARCTIC, a point-cloud registration algorithm that performs a ranked search over congruent triangles anchored on the true source. Simulated and real experiments show that ARCTIC strongly outperforms two baselines, achieving mean angular and radial self-localization errors below 5 and 10 cm across 36 real RIRs measured in 6 different rooms.",
-   "url": "https://arxiv.org/abs/2610.41547",
-   "pdf": "https://arxiv.org/pdf/2610.41547",
-   "explain": {
-    "tldr": "A method to figure out where two microphone arrays are positioned relative to each other using room reflections from a single sound source.",
-    "plain": "When you have two separate microphone arrays in a room, it's hard to know their exact positions and orientations relative to each other. This paper uses the reflections that bounce around the room—captured by both arrays—to solve that problem. They convert the reflections into point clouds and match them together using a new algorithm called ARCTIC. Tests in real rooms show the method can pinpoint array positions quite accurately.",
-    "why": "This matters for spatial audio recording and live sound setups where multiple microphone arrays need to work together. If you're capturing surround sound or doing immersive audio, knowing exactly where your mics are positioned helps you get the spatial information right without manual calibration.",
-    "terms": [
-     {
-      "term": "room impulse response (RIR)",
-      "meaning": "A recording of how sound bounces and reflects in a specific room, capturing all the early and late reflections that color the acoustics"
-     },
-     {
-      "term": "image-source point cloud",
-      "meaning": "A 3D map of virtual sound reflections in a room, showing where sound bounces came from based on the reflections detected by a microphone"
-     },
-     {
-      "term": "point-cloud registration",
-      "meaning": "The process of aligning two sets of 3D points in space to find how they match up or overlap"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.41512",
-   "title": "Parameter-Efficient Fine-Tuning of Transformer Encoders for Audio-Image-Symbolic Music Retrieval",
-   "authors": [
-    "Eliseo Fuentes-Martinez",
-    "Antonio Hidalgo-Centeno",
-    "Jorge Calvo-Zaragoza",
-    "Antonio Javier Gallego"
-   ],
-   "published": "2026-10-30",
-   "category": "cs.CV",
-   "topics": [
-    "rep"
-   ],
-   "summary": "Score-based multimodal music retrieval requires representations that are both discriminative within each modality and compatible across audio recordings, sheet music images, and symbolic scores. This paper investigates the effectiveness of parameter-efficient fine-tuning (PEFT) for adapting pretrained music encoders and examines whether modality-specific improvements translate into better multimodal representations. We compare full fine-tuning, LoRA, and QLoRA across nine pretrained audio, image, and symbolic score encoders on TriScore and the Musical Theme Dataset. Encoders are first evaluated and selected through supervised unimodal classification, using frozen-encoder linear probing as a reference. We then introduce a controlled 2x2 design crossing encoder adaptation with task-specific shared projection, comparing frozen and adapted representations before and after projection. LoRA or QLoRA is selected in 14 of 18 modality-target combinations, frequently matching or outperforming full fine-tuning while optimizing substantially fewer parameters. However, these unimodal gains do not transfer uniformly to multimodal classification. Adaptation and projection are complementary for composer classification on TriScore, largely redundant for TriScore instrument and the Musical Theme Dataset instrument and ensemble tasks, and partially interfering for composer classification on the Musical Theme Dataset. The final adapted-and-projected title representation on TriScore supports piece-level retrieval, reaching average Top-5 and Top-10 accuracies of 55.32 and 64.68, respectively. Cross-modal exclusion and neighborhood analyses further reveal strong modality-specific local structure in the projected spaces. Overall, PEFT provides an effective and computationally efficient alternative to full fine-tuning, but improved unimodal discrimination alone does not guarantee better multimodal organization.",
-   "url": "https://arxiv.org/abs/2610.41512",
-   "pdf": "https://arxiv.org/pdf/2610.41512",
-   "explain": {
-    "tldr": "Parameter-efficient fine-tuning improves individual music representations but doesn't always help when combining audio, sheet music, and symbolic scores.",
-    "plain": "Music retrieval systems need to understand recordings, sheet music images, and digital scores—ideally finding the same piece across all three formats. This paper tests efficient ways to adapt pretrained AI models for this task, comparing methods that update fewer parameters (LoRA, QLoRA) against updating everything. They found these efficient methods often work as well as full updates while using far less computation, but surprisingly, getting better at understanding one format individually doesn't automatically make the system better at matching across formats.",
-    "why": "For musicians and producers, this matters because better cross-modal retrieval could enable tools that find a piece whether you hum it, show a photo of sheet music, or upload a MIDI file. Understanding what works and what doesn't helps build more practical music search and organization systems.",
-    "terms": [
-     {
-      "term": "parameter-efficient fine-tuning (PEFT)",
-      "meaning": "Methods to adapt pretrained AI models by updating only a small fraction of their internal settings, saving computation and memory"
-     },
-     {
-      "term": "LoRA and QLoRA",
-      "meaning": "Specific parameter-efficient techniques that add small trainable layers rather than modifying the entire model"
-     },
-     {
-      "term": "multimodal representation",
-      "meaning": "A unified way of encoding information from different sources (audio, images, text) so they can be compared or matched"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.40759",
-   "title": "TAPE: Learning General Audio Effect Representations",
-   "authors": [
-    "Phillip Long",
-    "Yongyi Zang",
-    "Qihui Yang",
-    "Christodoulos Benetatos",
-    "Junfei Liu",
-    "Randal Leistikow",
-    "Julian McAuley",
-    "Perry R. Cook"
-   ],
-   "published": "2026-10-29",
-   "category": "cs.SD",
-   "topics": [
-    "syn",
-    "hci",
-    "rep"
-   ],
-   "summary": "Musicians and mixing engineers often can decipher the signal processing chain they hear on a reference recording, then adapt it to new material. We present TAPE (Transformations of Audio Parameter Embeddings), which estimates this processing from the processed reference audio alone. An encoder trained to identify processors in eight major effect families maps the reference to an embedding. A differentiable digital signal processing (DSP) chain decodes the embedding into editable parameters in one forward pass and applies them to a different unprocessed recording. Its modules are equalization, compression, waveshaping, a small residual network, and reverberation. TAPE achieves lower spectral error than DeepAFx-ST, the previous state of the art for single-step regression, and lower spectral error than per-example search over a chain approximating ST-ITO's, while running 275$\\times$ faster than that search. Because the decoder outputs DSP parameters, its chain can also run causally: a C++ implementation with the trained weights processed 128-sample buffers 1.8$\\times$ faster than real time, with no missed deadlines.",
-   "url": "https://arxiv.org/abs/2610.40759",
-   "pdf": "https://arxiv.org/pdf/2610.40759",
-   "explain": {
-    "tldr": "A system that listens to processed audio and figures out what effects were used, then applies them to new recordings.",
-    "plain": "When you hear a song with great effects, you might try to recreate that sound on your own music—but it's hard to know exactly what processors were used. TAPE solves this by analyzing a processed reference recording and estimating which effects (like EQ, compression, reverb) were applied and with what settings. It then applies those same settings to a different, unprocessed recording. The system works faster and more accurately than previous methods, and can even run in real-time on a computer during live recording.",
-    "why": "This could help producers and engineers speed up their workflow by automatically matching the sonic character of reference tracks. Instead of manually tweaking knobs to recreate a sound, you could let the system suggest the processing chain, then refine from there.",
-    "terms": [
-     {
-      "term": "embedding",
-      "meaning": "a compact numerical representation of audio that captures its key characteristics, learned by a neural network"
-     },
-     {
-      "term": "differentiable DSP chain",
-      "meaning": "a series of audio processors (EQ, compression, etc.) built so that a computer can automatically adjust their settings to match a target sound"
-     },
-     {
-      "term": "spectral error",
-      "meaning": "a measure of how different two sounds are, based on comparing their frequency content"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.40640",
-   "title": "SonoWorld4D: From One Video to a 4D Audio-Visual Scene via Diffusion Synchronization",
-   "authors": [
-    "Derong Jin",
-    "Xiyi Chen",
-    "Ming C. Lin",
-    "Ruohan Gao"
-   ],
-   "published": "2026-10-29",
-   "category": "cs.CV",
-   "topics": [
-    "gen",
-    "syn",
-    "spa",
-    "hci"
-   ],
-   "summary": "Recent progress in visual scene generation has extended beyond static 3D scenes toward the more challenging problem of generating dynamic 4D scenes from minimal input. However, sound, despite being intrinsically coupled with dynamic objects and events, remains largely unmodeled in prior work. We introduce Video-to-4DAVScene, a new task that turns a video into an explorable, time-varying 4D audio-visual scene, and present the SonoWorld4D framework for this task. Given a monocular video, our method generates a 360 static background, reconstructs explicit motion trajectories of dynamic, sound-emitting foreground objects, and synthesizes a physically-grounded sound field consistent across multiple sources through dual-space audio diffusion synchronization. The resulting 4D scene supports real-time novel-view visual and spatial audio rendering. Evaluation on real-world dynamic scenes and a user study demonstrates SonoWorld4D generates 4D audio-visual scenes with perceptually realistic, physically grounded spatial audio consistent with scene geometry and visual content.",
-   "url": "https://arxiv.org/abs/2610.40640",
-   "pdf": "https://arxiv.org/pdf/2610.40640",
-   "explain": {
-    "tldr": "A system that converts a single video into an interactive 4D scene with synchronized visuals and spatial sound from multiple sources.",
-    "plain": "When you watch a video, you see movement and hear sound, but they're usually treated separately. This paper tackles a new problem: taking just one video and turning it into something you can explore from different angles while hearing realistic spatial audio that matches what's happening visually. The system figures out what objects are moving and making sound, reconstructs their paths through the scene, and generates audio that sounds like it's coming from the right places in 3D space—all synchronized together. They tested it on real videos and found people perceived the resulting audio-visual scenes as realistic and physically believable.",
-    "why": "For musicians and producers, this suggests new possibilities for creating immersive soundscapes from video content, or understanding how to design sound that feels spatially coherent with visual movement. It could also inform how to think about audio-visual synchronization in interactive or VR music experiences.",
-    "terms": [
-     {
-      "term": "spatial audio",
-      "meaning": "sound that appears to come from specific locations in 3D space around the listener, rather than just left and right stereo"
-     },
-     {
-      "term": "diffusion synchronization",
-      "meaning": "a technique using AI models that generate content step-by-step while keeping audio and visual elements aligned with each other"
-     },
-     {
-      "term": "4D scene",
-      "meaning": "a 3D environment that also changes over time (the fourth dimension), rather than staying static"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.40414",
-   "title": "Bridging Neural Representations and Symbolic Semantics in Audio Classification",
-   "authors": [
-    "Avishek Das",
-    "Pascal Hitzler"
-   ],
-   "published": "2026-10-29",
-   "category": "cs.SD",
-   "topics": [
-    "mir",
-    "rep"
-   ],
-   "summary": "Deep audio classifiers can achieve strong predictive performance, but their hidden representations remain difficult to interpret. Existing audio explainability methods often focus on input-level attribution, such as waveform segments, spectrogram regions, or acoustic features, and provide limited insight into what hidden neurons encode. Interpreting hidden neurons at the concept level can provide a more meaningful view of what an audio model learns internally. This paper investigates whether hidden neurons in audio classifiers can be associated with human-understandable symbolic acoustic concepts. A model-agnostic neurosymbolic framework is presented for analyzing the final hidden layer of audio classifiers, containing 32 neurons, through symbolic concept induction. The framework is evaluated on two audio classification settings: music genre classification using GTZAN dataset and musical instrument classification using IRMAS dataset. Results show that several hidden neurons can be associated with meaningful induced concepts, and most confirmed neuron-concept pairs are statistically supported using the Mann-Whitney U test. These findings suggest that symbolic concept induction is a promising direction for explaining latent audio representations beyond input-level attribution.",
-   "url": "https://arxiv.org/abs/2610.40414",
-   "pdf": "https://arxiv.org/pdf/2610.40414",
-   "explain": {
-    "tldr": "A method to understand what hidden neurons in audio classifiers learn by connecting them to human-readable musical concepts.",
-    "plain": "Deep learning models for audio classification work well but are like black boxes—we don't know what's happening inside. This paper proposes a way to peek inside by checking if the hidden neurons (the model's internal processing units) correspond to recognizable musical concepts like timbre or rhythm. They tested this on music genre and instrument classification tasks, and found that many neurons do indeed align with meaningful acoustic concepts that humans can understand.",
-    "why": "If you're developing music AI tools or trying to understand how models make decisions about your music, knowing what the model actually 'thinks' about—rather than just trusting its output—helps you debug problems, improve designs, and build more trustworthy systems.",
-    "terms": [
-     {
-      "term": "hidden layer",
-      "meaning": "The internal processing stage of a neural network between input and output, where the model builds up its understanding before making a decision."
-     },
-     {
-      "term": "neurosymbolic",
-      "meaning": "An approach combining neural networks (which learn patterns from data) with symbolic reasoning (which uses human-readable concepts and rules)."
-     },
-     {
-      "term": "concept induction",
-      "meaning": "Automatically discovering meaningful, interpretable ideas or categories that explain what a model has learned."
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.40303",
-   "title": "Symmetric Structure and Motivic Transformation in Melodies, Phrases, and Themes",
-   "authors": [
-    "Alfredo González-Espinoza"
-   ],
-   "published": "2026-10-29",
-   "category": "physics.soc-ph",
-   "topics": [
-    "gen"
-   ],
-   "summary": "Transposition, inversion, and retrograde are fundamental operations in music theory, from Schoenberg's twelve-tone technique to Forte's set classes and Lewin's transformational theory, yet their use in melodies has rarely been quantified. We read a melodic line through the orbits and stabilizers of its windows of $m = 3-6$ notes under the group generated by these operations and cyclic shift. The window entropy splits into an orbit entropy (motivic vocabulary) and a within-orbit entropy normalized by orbit size (deployment), and the group elements relating windows of one orbit give the motivic transformations. In 852 keyboard pieces spanning four centuries, at least 97% of melodies have lower orbit entropy than surrogates preserving their pitch content, spectrum, or one-step transitions ($m \\geq 4$). Periods differ in vocabulary and symmetry types; musical forms differ in deployment. Recurring motifs are transposed 1.6 times more often than in random permutations of their forms, and transposed by a fifth or fourth 2.8 times more often, a preference that weakens from the Baroque to the 20th century and from Bach's fugues to Shostakovich's. Folk phrases and instrumental themes are rarely symmetric (2-10%), but are 1.6-5 times more often symmetric than note rearrangements. The framework extends to any symbolic sequence with a symmetry group.",
-   "url": "https://arxiv.org/abs/2610.40303",
-   "pdf": "https://arxiv.org/pdf/2610.40303",
-   "explain": {
-    "tldr": "A mathematical framework quantifies how composers use transposition, inversion, and retrograde to organize melodic motifs across centuries of keyboard music.",
-    "plain": "Composers have long used transformations like transposition (shifting a melody up or down) and inversion (flipping it upside down) to develop musical ideas, but this has never been systematically measured. The researchers analyzed 852 keyboard pieces to see how often these transformations actually appear in melodies compared to random chance. They found that real melodies use these symmetry operations far more deliberately than would happen by accident, with preferences that shift across musical periods—for example, Bach favors transposing motifs by a fifth or fourth much more than later composers do.",
-    "why": "This research gives composers and theorists a quantitative way to understand motivic development—how themes evolve and recur in music. It could help producers and arrangers recognize and apply these principles more consciously, and might inform music analysis tools that identify when a melody is a transformed version of an earlier idea.",
-    "terms": [
-     {
-      "term": "transposition",
-      "meaning": "shifting a melody to a higher or lower pitch while keeping its shape the same"
-     },
-     {
-      "term": "inversion",
-      "meaning": "flipping a melody upside down so intervals go in the opposite direction"
-     },
-     {
-      "term": "orbit entropy",
-      "meaning": "a measure of how many different versions of a musical motif appear in a piece"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.39898",
-   "title": "Ambisonics: Introducing an Accessible, Distributed Approach",
-   "authors": [
-    "Thomas A Rushton",
-    "Romain Michon",
-    "Tanguy Risset",
-    "Clemens Wegener",
-    "Pierre Lecomte"
-   ],
-   "published": "2026-10-29",
-   "category": "cs.SD",
-   "topics": [
-    "syn",
-    "spa",
-    "hci"
-   ],
-   "summary": "This paper presents an accessible, distributed approach to higher order ambisonics using a network of low-cost microcontroller-based devices. Leveraging recent advances in embedded computing, networked audio, and precise time synchronization, the system offers an alternative to conventional centralized architectures that typically require expensive multichannel interfaces and high-performance digital signal processing hardware. The proposed architecture combines an audio plugin for soundfield design with a modular network of ambisonics processing units, which, exploiting the parallelisable nature of ambisonics decoding, are each responsible for a subset of loudspeaker outputs. Synchronization is achieved through the IEEE 1588 Precision Time Protocol, complemented by adaptive clock correction to maintain sub-microsecond alignment between devices. A third-order ambisonics implementation demonstrates the viability of the approach, with potential scalability to higher orders and larger arrays. Overall, this work contributes to the development of frugal, distributed solutions for immersive audio, expanding access to ambisonics-based systems for a wide range of applications.",
-   "url": "https://arxiv.org/abs/2610.39898",
-   "pdf": "https://arxiv.org/pdf/2610.39898",
-   "explain": {
-    "tldr": "A cheaper way to create immersive spatial audio using networked small computers instead of expensive centralized equipment.",
-    "plain": "Higher-order ambisonics is a technique for recording and playing back immersive 3D sound, but it traditionally requires expensive hardware and interfaces. This paper proposes splitting the work across multiple affordable microcontroller devices connected over a network, each handling part of the loudspeaker outputs. They keep the devices synchronized using precise timing protocols so the audio stays aligned, and demonstrate this works with third-order ambisonics, suggesting it could scale to even more complex setups.",
-    "why": "This makes immersive spatial audio production and playback more affordable and accessible to musicians, studios, and venues that couldn't previously afford traditional ambisonics systems. It could democratize 3D audio creation for music, VR, and interactive installations.",
-    "terms": [
-     {
-      "term": "Higher-order ambisonics",
-      "meaning": "A method for capturing and reproducing 3D spatial sound around a listener using multiple microphones or loudspeakers arranged in a sphere"
-     },
-     {
-      "term": "IEEE 1588 Precision Time Protocol",
-      "meaning": "A standard for synchronizing clocks across networked devices with extremely high accuracy, keeping them aligned to microsecond precision"
-     },
-     {
-      "term": "Microcontroller",
-      "meaning": "A small, low-cost computer chip designed to control devices; much cheaper and simpler than full computers"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.39566",
-   "title": "Conformal Prediction-Aware DOA Tracking",
-   "authors": [
-    "Maya Veisman Barness",
-    "Sharon Gannot",
-    "Bracha Laufer Goldshtein"
-   ],
-   "published": "2026-10-29",
-   "category": "eess.AS",
-   "topics": [
-    "syn"
-   ],
-   "summary": "We introduce an uncertainty-aware DOA-tracking framework combining deep posterior estimation, conformal-prediction calibration, and temporal smoothing. The approach enhances stability against reverberation and burst-like directional noise, yielding more reliable trajectories and greater robustness than conventional DOA-tracking methods.",
-   "url": "https://arxiv.org/abs/2610.39566",
-   "pdf": "https://arxiv.org/pdf/2610.39566",
-   "explain": {
-    "tldr": "A system that tracks where sound comes from while measuring and managing its own uncertainty.",
-    "plain": "When recording audio in rooms with echoes or sudden noise, figuring out where sound is coming from gets tricky. This paper combines three techniques: a neural network that estimates direction plus confidence levels, a calibration method that makes those confidence estimates trustworthy, and smoothing that connects estimates over time. The result tracks sound direction more reliably in messy real-world conditions than older methods.",
-    "why": "For musicians and producers, this matters for spatial audio recording, live sound reinforcement, and immersive music production—situations where you need to know reliably where sounds are coming from, especially in imperfect acoustic spaces.",
-    "terms": [
-     {
-      "term": "DOA",
-      "meaning": "Direction of Arrival—figuring out which direction a sound is coming from"
-     },
-     {
-      "term": "conformal prediction",
-      "meaning": "A technique that provides confidence bounds around predictions, with mathematical guarantees they're accurate"
-     },
-     {
-      "term": "reverberation",
-      "meaning": "Echoes and reflections that bounce around a room and muddy the original sound"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.39255",
-   "title": "A learning-based method of automatic music transcription",
-   "authors": [
-    "Phu-Anh-Tai Do",
-    "Huu-Hoang Nguyen",
-    "Duc-Hoang Nguyen",
-    "Thanh-Hai Le"
-   ],
-   "published": "2026-10-29",
-   "category": "cs.SD",
-   "topics": [
-    "gen",
-    "mir",
-    "rep"
-   ],
-   "summary": "Automatic Music Transcription (AMT) seeks to convert acoustic music recordings into symbolic musical notation, a process that remains remarkably difficult for polyphonic piano due to concurrent polyphony, harmonic partial interference, expressive timing, and severe pitch activation sparsity. In this paper, we formulate polyphonic piano transcription as a frame-level multi-label classification problem across the standard 88 piano pitches (MIDI notes 21 to 108). Raw audio waveforms are processed using the Constant-Q Transform (CQT) to construct a geometrically spaced log-frequency time-frequency representation that aligns with the chromatic musical scale across seven octaves (252 frequency bins per frame). We systematically investigate recurrent sequence models, contrasting unidirectional Long Short-Term Memory (LSTM) with Bidirectional LSTM (BiLSTM) backbones, and propose two architectural adaptations tailored to recurrent temporal representations: a modified additive attention module and a modified multihead attention mechanism equipped with hyperbolic tangent activation and head-wise summation. Furthermore, to mitigate the severe class imbalance between inactive and active notes (approximately 41:1), we evaluate Weighted Binary Cross-Entropy (WBCE) alongside standard Binary Cross-Entropy (BCE). Rigorous empirical evaluations on the MAPS and MAESTRO datasets demonstrate steady, compounding gains from bidirectionality and attention mechanisms. Our proposed Multihead Attention-BiLSTM architecture attains an F1-score of 88.20%, an accuracy of 78.90%, a precision of 0.89, and a recall of 0.86, substantially outperforming the baseline unidirectional LSTM (F1-score of 71.20%) while maintaining a compact parameter budget of 4.43M. Qualitative piano-roll visualizations confirm that our model generates faithful transcriptions even in complex harmonic passages.",
-   "url": "https://arxiv.org/abs/2610.39255",
-   "pdf": "https://arxiv.org/pdf/2610.39255",
-   "explain": {
-    "tldr": "A machine learning system that converts piano recordings into sheet music notation using neural networks with attention mechanisms.",
-    "plain": "Converting recorded piano music into written notation is hard because multiple notes play simultaneously and interfere with each other. The researchers built a system that listens to raw audio, converts it into a special frequency representation that matches how we think about musical pitch, then uses neural networks to figure out which of the 88 piano keys were pressed at each moment. They tested different network designs and found that using bidirectional processing (looking at past and future context) plus attention mechanisms (letting the model focus on important parts) worked best, achieving 88% accuracy on standard test datasets.",
-    "why": "This matters because automatic transcription could save musicians hours of manual work when learning songs by ear or archiving recordings. It could also help music producers and researchers analyze piano performances more easily, though the paper shows it works best on clean piano recordings rather than real-world messy audio.",
-    "terms": [
-     {
-      "term": "Constant-Q Transform (CQT)",
-      "meaning": "A way to convert audio into a frequency representation where the spacing between frequencies matches musical intervals, making it easier for the system to recognize pitches"
-     },
-     {
-      "term": "BiLSTM (Bidirectional LSTM)",
-      "meaning": "A neural network that processes audio sequences in both directions (forward and backward in time) to better understand context"
-     },
-     {
-      "term": "F1-score",
-      "meaning": "A measure of accuracy that balances precision (avoiding false alarms) and recall (catching all the real notes)"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2610.39185",
-   "title": "Array-Agnostic High-Order Ambisonics Encoding via Diffusion Posterior Sampling",
-   "authors": [
-    "Amit Milstein",
-    "Nir Shlezinger",
-    "Boaz Rafaely"
-   ],
-   "published": "2026-10-29",
-   "category": "eess.AS",
-   "topics": [
-    "gen",
-    "spa",
-    "rep"
-   ],
-   "summary": "Ambisonics provides a device-independent representation of three-dimensional sound fields; however, extracting these coefficients from practical microphone array recordings remains strongly dependent on array geometry, acoustic transfer functions, and spatial sampling resolution. This pipeline is typically divided into two distinct tasks: encoding, which entails reconstructing the physically resolvable spatial components, and upscaling, which requires generating higher-order coefficients. Model-based approaches often fail on irregular arrays due to ill-conditioned transfer matrices, whereas conventional neural encoders remain strictly tied to the specific acquisition setup seen during training. Furthermore, existing upscaling methods usually assume ideal low-order inputs, ignoring device-specific array artifacts. We present ADEUPS, a unified framework that couples an array-independent Ambisonic diffusion prior with an explicit physical acquisition model during inference, enabling zero-shot encoding and upscaling across diverse array configurations. We train our prior using an order-masking strategy and perform inference via score blending, which we demonstrate to be crucial for solving the underlying inverse problem. Through extensive numerical evaluations across various array geometries, we show that ADEUPS consistently outperforms task- and array-specific baselines. Finally, we conduct subjective listening tests to confirm the perceptual effectiveness of our approach.",
-   "url": "https://arxiv.org/abs/2610.39185",
-   "pdf": "https://arxiv.org/pdf/2610.39185",
-   "explain": {
-    "tldr": "A method to convert microphone array recordings into high-quality 3D spatial audio formats regardless of microphone setup.",
-    "plain": "Ambisonics is a standard way to represent 3D sound fields that works with any playback system, but extracting it from real microphone arrays is tricky because different microphone arrangements need different processing. Existing methods either fail with irregular arrays or only work with the exact setup they were trained on. This paper presents ADEUPS, which uses a machine learning approach that works with any microphone configuration without needing retraining. The method handles both extracting basic spatial information and generating higher-quality spatial details, even when the microphone array isn't ideal.",
-    "why": "This matters because it could make spatial audio recording more flexible and accessible—you could use whatever microphones you have available and still get professional-quality 3D audio, rather than being locked into specific expensive microphone arrays or complex calibration procedures.",
-    "terms": [
-     {
-      "term": "Ambisonics",
-      "meaning": "A format for recording and playing back 3D spatial sound that works independently of the speaker or microphone setup"
-     },
-     {
-      "term": "Diffusion prior",
-      "meaning": "A machine learning model trained to understand what realistic spatial audio should look like, used to guide the reconstruction process"
-     },
-     {
-      "term": "Zero-shot",
-      "meaning": "Working on new situations without any training examples of those specific situations"
      }
     ],
     "model": "anthropic/claude-haiku-4.5"
