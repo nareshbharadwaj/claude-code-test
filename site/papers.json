@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-16T02:59:16Z",
+ "updated": "2026-12-16T18:05:25Z",
  "papers": [
+  {
+   "id": "2612.25128",
+   "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
+   "authors": [
+    "Haochen Luo Qi Liu"
+   ],
+   "published": "2026-12-15",
+   "category": "cs.SD",
+   "topics": [
+    "rep"
+   ],
+   "summary": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We argue that the bottleneck is structural: audio tokens do not expose the translation symmetry of log-frequency pitch. We introduce Pitch-RoPE, a lightweight side stream that brings rotary position embeddings (RoPE) to pitch. It rotates attention by log-frequency, making intervals invariant to transposition. A third-order chroma bispectrum separates chords that share the same pairwise intervals, such as major and minor. A gate reading only the question learns by itself whether a question needs relative pitch, absolute pitch or neither, without routing labels and even for unseen phrasings. Trained on about 49k pitch items from four synthetic waveforms, Pitch-RoPE on Qwen2.5-Omni-7B raises the official PitchBench relative-pitch score from 36.3% for same-data fine-tuning to 51.9% and harmony from 23.2% to 53.5%, leads GPT-6.3 Astra by 47 to 79 points on intervals and chords, and reaches 82.9% and 83.1% on real guitar melodies and chords from MusicListenBench and 86.0% on 34 real instruments never seen in training, while preserving speech and general audio. Ablations confirm that the gain comes from the geometry itself, and the recipe transfers unchanged to other audio language models, as shown on Audio Flamingo 3 and Gemma 4. Code: https://github.com/Haochen-Luo/pitch-rope",
+   "url": "https://arxiv.org/abs/2612.25128",
+   "pdf": "https://arxiv.org/pdf/2612.25128"
+  },
+  {
+   "id": "2612.24481",
+   "title": "Cockatiel Singer: A Unified Song Foundation Model with Attention-Anchored Post-Training",
+   "authors": [
+    "Xiangyu Zhang",
+    "Xiaohuai Le",
+    "Lishi Zuo",
+    "Xiong Cai",
+    "Xinlei Niu",
+    "Daijiao Liu",
+    "Xianjun Xia",
+    "Chuanzeng Huang",
+    "Lina Yao"
+   ],
+   "published": "2026-12-15",
+   "category": "eess.AS",
+   "topics": [
+    "gen",
+    "rep"
+   ],
+   "summary": "Song generation confronts a gap between representational fidelity and autoregressive reliability. At comparable per-token capacity, higher frame rates can preserve more temporal and acoustic detail, but lengthen the prediction chain over which errors accumulate; lower rates ease modeling but can limit fidelity. This tension is acute for music, where vocals and accompaniment evolve together over minutes. Specialized predictors distribute the modeling burden, but can complicate direct transfer of a text language model's instruction-following behavior. We present Cockatiel Singer, which retains a 25-Hz mixed-music representation and one pretrained instruct backbone, addressing long-horizon generation through post-training. On-policy self-distillation offers dense token-level feedback, yet disrupts normal continuation in our music experiment. We hypothesize that its transfer to music is limited partly by representational ambiguity: similar musical content can correspond to substantially different token sequences. Perturbation probes reveal low code agreement despite high audio-embedding similarity. This motivates Attention-Anchored Policy Optimization (AAPO), which combines rewards on decoded songs with an attention anchor on context usage. The anchor allows code predictions to change while regulating how the model draws on lyrics, directions and musical history. SongEval, SongBench and Audiobox evaluations show improved generation over supervised training; under the same reward, the anchor further raises all three scores and retains more text alignment and measured model behavior than unanchored optimization.",
+   "url": "https://arxiv.org/abs/2612.24481",
+   "pdf": "https://arxiv.org/pdf/2612.24481"
+  },
+  {
+   "id": "2612.23697",
+   "title": "35 Millimeters of Music: A configurable audiovisual toolbox for teaching cochlear tonotopy and nonlinearity",
+   "authors": [
+    "Dimitra Emmanouilidou",
+    "Robert Gordon"
+   ],
+   "published": "2026-12-15",
+   "category": "cs.SD",
+   "topics": [
+    "syn"
+   ],
+   "summary": "To understand how the cochlea responds to musical notes, students must connect what they hear with where different frequencies produce the strongest response along the cochlea. 35 Millimeters of Music is a Python toolbox that lets instructors explore this relationship with students through animation and sound. A schematic spiral unfolds into a 35-mm ruler. As each note plays, the animation uses the Greenwood frequency-place function to align a piano key with its position on the ruler. Two curves illustrate how sensitivity differs for soft and loud tones. A separate sequence combines two tones with a synthesized third tone to demonstrate how to calculate the cubic distortion-product frequency. We describe how we used Matplotlib to keep the anatomy, ruler, and keyboard aligned as the view changes. Instructors can supply their own melodies, change the tuning and narration, or export individual scenes. We propose classroom activities and compare two-octave intervals in the opening of Bach's Prelude in C major. The animation illustrates cochlear responses rather than simulating their mechanics. We have not measured its effects on student learning.",
+   "url": "https://arxiv.org/abs/2612.23697",
+   "pdf": "https://arxiv.org/pdf/2612.23697"
+  },
   {
    "id": "2612.23586",
    "title": "Observation-Only Spatial Voice Conversion: Joint Source and Propagation Estimation with Graph Neural Networks for SVC",
