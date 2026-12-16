@@ -1,6 +1,168 @@
 {
- "updated": "2026-12-15T03:46:59Z",
+ "updated": "2026-12-16T02:59:16Z",
  "papers": [
+  {
+   "id": "2612.23586",
+   "title": "Observation-Only Spatial Voice Conversion: Joint Source and Propagation Estimation with Graph Neural Networks for SVC",
+   "authors": [
+    "Xiaoyang Liu",
+    "Shinnosuke Takamichi"
+   ],
+   "published": "2026-12-15",
+   "category": "cs.SD",
+   "topics": [
+    "sep",
+    "spa",
+    "rep"
+   ],
+   "summary": "Spatial voice conversion (SVC) is a task to convert only the target speaker's voice, preserving spatial information and non-target signals. In this paper, we propose graph neural network-based modeling for SVC. Conventional work introduced a blind source separation, voice conversion (VC), and remix cascade. However, it relies on a known steering vector, and deep learning approaches without it remain largely unexplored. Our method models a multi-microphone scene as a graph, with sources as nodes and propagation as edges. A graph neural network jointly infers clean-source representations and propagation descriptors from multi-channel observations alone, in a single forward pass. Experimental results indicate that, in a MUSHRA test with fixed ground-truth utterances and varying propagation, spatial consistency approaches the hidden reference at reflection coefficients r = 0.1 and 0.5 (84.0 vs. 87.5 at r = 0.1), suggesting a viable approach to SVC. At r = 0.9, it drops to 26.5, below both anchors.",
+   "url": "https://arxiv.org/abs/2612.23586",
+   "pdf": "https://arxiv.org/pdf/2612.23586"
+  },
+  {
+   "id": "2612.22854",
+   "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
+   "authors": [
+    "Changhao Pan",
+    "Xueyi Pu",
+    "Yifu Chen",
+    "Ruiqi Li",
+    "Yu Zhang",
+    "Tianxiang Li",
+    "Chun Wang",
+    "Shengpeng Ji",
+    "Zhuan Zhou",
+    "Ke Lei",
+    "Zhou Zhao"
+   ],
+   "published": "2026-12-14",
+   "category": "eess.AS",
+   "topics": [
+    "gen",
+    "mir",
+    "syn",
+    "hci"
+   ],
+   "summary": "Frontier large language models (LLMs) possess rich acoustic knowledge, yet can they truly read and write sound? We introduce AudioGram, a benchmark with 618 cases across 12 tasks in speech, general audio, and music. Through a unified text-only interface, LLMs read spectrograms and write executable programs to synthesize sound without additional training or specialized audio models at inference time. Our automated evaluation uses human-verified annotations for understanding and combines specialist audio evaluators with rubric-based judging to separately assess perceptual quality and instruction adherence. Among 23 frontier LLMs, GPT~6.3 Astra leads in both generation and understanding. We observe domain-dependent asymmetries in reading and writing sound. The vast majority of models perform better at speech synthesis than at speech transcription, while the opposite trend emerges in music. These asymmetries reveal a broader capability gap: LLMs exhibit promising acoustic modeling abilities yet struggle to recover semantic content. Further experiments reveal that specialized renderers improve acoustic quality but can compromise content fidelity. Surprisingly, higher-resolution spectrogram images underperform numerical spectrograms, while native audio improves speech perception at the expense of fine-grained acoustic sensitivity. Our findings highlight the need for more general and balanced auditory intelligence in LLMs.",
+   "url": "https://arxiv.org/abs/2612.22854",
+   "pdf": "https://arxiv.org/pdf/2612.22854"
+  },
+  {
+   "id": "2612.22696",
+   "title": "Open-Ear Active Noise Cancellation on Wireless Smart Glasses",
+   "authors": [
+    "Vishal Choudhari",
+    "Malek Itani",
+    "Elliot Metcalf",
+    "Irtaza Shahid",
+    "Jason Beissel",
+    "Shyamnath Gollakota"
+   ],
+   "published": "2026-12-14",
+   "category": "eess.SP",
+   "topics": [],
+   "summary": "We present the first wireless active noise cancellation (ANC) system for open-ear smart glasses. Our glasses cancel environmental noise at the wearer's ears while keeping the ear canal open, and run entirely on the glasses without any wired connection to external hardware. We evaluate our system live on five people in five different rooms, with noise playing in the room while the glasses play speech or music. With ANC on, the word error rate of a speech recognizer on audio played by the glasses fell from 48% to 16%, and predicted speech intelligibility and music quality improved in all 15 runs. In a listening study with 20 participants, listeners identified 72% of words with ANC on compared to 55% with ANC off, and all 20 participants preferred ANC on.",
+   "url": "https://arxiv.org/abs/2612.22696",
+   "pdf": "https://arxiv.org/pdf/2612.22696"
+  },
+  {
+   "id": "2612.22588",
+   "title": "Cinematic Source Separation with Dialogue-Driven Sidechain Ducking",
+   "authors": [
+    "Atoof Shakir",
+    "Florian Grötschla",
+    "Luca A. Lanzendörfer",
+    "Roger Wattenhofer"
+   ],
+   "published": "2026-12-14",
+   "category": "cs.SD",
+   "topics": [
+    "gen",
+    "sep"
+   ],
+   "summary": "Cinematic audio source separation, the task of extracting dialogue, music, and effects stems from film soundtracks, is a prerequisite for speech-centric post-production workflows including dubbing, accessibility captioning, and broadcast ASR, yet is limited by the lack of realistic training and evaluation data. Existing synthetic datasets sum stems linearly without production artifacts such as sidechain ducking, where music and effects are attenuated in the presence of speech to protect dialogue intelligibility. Real mixes apply this ducking on the mix bus, so the original stems no longer sum to the output mix. We present CineAudioGen, an agentic pipeline that generates four-stem cinematic training data using a Director-Critic architecture. We also release CineAudioDB, a dataset of real cinematic audio with ground-truth stems from independent filmmakers. Fine-tuning Bandit v2, MRX, and HTDemucs on our data yields considerable improvements on cinematic content compared to baselines.",
+   "url": "https://arxiv.org/abs/2612.22588",
+   "pdf": "https://arxiv.org/pdf/2612.22588"
+  },
+  {
+   "id": "2612.22501",
+   "title": "SpaceSlot: Source-Aware Perception and Language Reasoning for Dynamic Binaural Scenes",
+   "authors": [
+    "Xiang Lin",
+    "Chong Feng",
+    "Jiu Sha",
+    "Ge Shi",
+    "Hang Lin",
+    "Chunji Lv",
+    "Jiawei Chen",
+    "Shuanghong Huang",
+    "Yanghao Zhou"
+   ],
+   "published": "2026-12-14",
+   "category": "cs.SD",
+   "topics": [
+    "spa"
+   ],
+   "summary": "Recent spatial audio-language models have begun to address dynamic scenes, yet grounding language in source-level spatial structure remains difficult when multiple sources move and overlap over time. Existing datasets provide limited support for reasoning over binaural scenes with source-level trajectories over azimuth, elevation, and distance, together with concurrently moving sources. Moreover, latent scene features leave source correspondence implicit, whereas relying only on explicit predictions can discard complementary acoustic evidence. To address these limitations, we introduce BinaSpace, a rendered dataset of 333K binaural clips with source-level annotations across ten motion patterns and 610K question-answer pairs spanning single- and two-source scenes. We further propose SpaceSlot, which establishes source correspondence through competitive temporal slots and provides the language model with aligned latent evidence and explicit source predictions. SpaceSlot achieves DoA errors of 9.88 and 28.55 in single- and two-source settings, respectively, and reaches 82.25% accuracy on BinaSpace-QA, while showing competitive transfer on STAR-Bench and improved performance on small real-recording probes after lightweight calibration.",
+   "url": "https://arxiv.org/abs/2612.22501",
+   "pdf": "https://arxiv.org/pdf/2612.22501"
+  },
+  {
+   "id": "2612.22063",
+   "title": "Comparative Study and Analysis of Language-Queried Audio Source Separation Methods and Metrics",
+   "authors": [
+    "Julian Miguel von Aspern",
+    "Bruno Defraene",
+    "Anastasios Vafeiadis",
+    "Tim Fingscheidt"
+   ],
+   "published": "2026-12-14",
+   "category": "eess.AS",
+   "topics": [
+    "gen",
+    "sep",
+    "syn"
+   ],
+   "summary": "Language-queried audio source separation (LASS) enables the extraction of sound sources specified by text prompts, yet its evaluation remains fragmented across distortion-based, semantic, distributional, and learned metrics. It is unclear which metrics best align with human perception across data domains and, crucially, whether their alignment depends on the discriminative or generative nature of the separation approach. We address these questions through a comprehensive evaluation of LASS quality assessment across representatives of both separation paradigms. We benchmark a broad set of reference-based and reference-free instrumental metrics on datasets that cover synthetic data with vs. real-world data without ground-truth sources, and datasets with simple labels vs. full captions as text prompts. We additionally conduct subjective listening experiments on subsets of all domains and analyze correlations between instrumental metrics and human perception, explicitly disentangling the effects of data domain and LASS model type. Our analysis reveals that two small and low-complexity models rank best overall, and that a composite metric including both, reference-free and reference-based measures is recommended for all model paradigms as it has highest correlation with subjective results. Upon paper acceptance, we will release the per-file instrumental metrics and subjective votes collected in our listening study for further study.",
+   "url": "https://arxiv.org/abs/2612.22063",
+   "pdf": "https://arxiv.org/pdf/2612.22063"
+  },
+  {
+   "id": "2612.20587",
+   "title": "Corpus Laundering and the Limits of Post-Infringement Copyright Control",
+   "authors": [
+    "François Pachet"
+   ],
+   "published": "2026-12-13",
+   "category": "cs.CY",
+   "topics": [
+    "gen"
+   ],
+   "summary": "A developer unlawfully copies a catalogue of songs, produces different melodies from it, deletes the originals and supplies the new melodies to another developer for model training. What can the rights holder prohibit at that point? We call this transfer through a replacement corpus corpus laundering. We argue that, under Articles 10 and 11 of the EU Enforcement Directive, a court can suppress such a corpus only if it contains protected material, served principally to make infringing goods, or supports continuing or threatened infringement; unlawful derivation alone is not enough. A learning capability, considered apart from those grounds, is not itself the protected work. We introduce external indexing as a third route, alongside rearrangement and generation: a reconstruction of Yesterday selects passages from independently existing songs. Experiments preserve a specified Markov model exactly, approximate longer-context predictions in a Bach example and transfer a delayed musical relation through samples from a source-trained neural generator. The Beatles replacement still permits reconstruction of source passages; a replacement free of protected source expression is a limiting case, not an experimental finding. We trace this limit to the structure of copyright: it attaches to individual works, whereas the training value transferred is a property of the corpus. Recognising a corpus as a legal object would require defining its boundaries, holder, protected interest and reserved uses. We set out these conditions and their costs.",
+   "url": "https://arxiv.org/abs/2612.20587",
+   "pdf": "https://arxiv.org/pdf/2612.20587"
+  },
+  {
+   "id": "2612.20515",
+   "title": "Learning Spectrally Expressive Music Representations through Frequency-Dependent and Structure-Preserving Spectrogram Modeling",
+   "authors": [
+    "Fei Shi",
+    "Weiping Tu",
+    "Yuhong Yang",
+    "Huiyu Zhang",
+    "Yang Yang"
+   ],
+   "published": "2026-12-13",
+   "category": "cs.SD",
+   "topics": [
+    "gen",
+    "syn",
+    "rep"
+   ],
+   "summary": "Music representation learning is fundamental to both music compression and generation. However, existing neural representations often fail to adequately reflect the non-uniform distribution of musical information across frequency and to preserve fine-grained time-frequency structures, limiting spectral fidelity and the exploitation of spectral organization in generative modeling. We propose a music representation learning framework that learns spectrally expressive music representations through frequency-dependent and structure-preserving spectrogram modeling. Specifically, we introduce a subband representation backbone that allocates representation capacity according to the frequency-dependent characteristics of music. To preserve spectral structures, we further develop aliasing-controlled and input-adaptive sampling mechanisms that mitigate distortion caused by conventional downsampling operations. Building upon the learned tokens, we propose a generative modeling scheme structured around their intrinsic spectral dependencies. These designs constitute MuseCodec for compression and MuseGen for generation. Extensive experiments demonstrate state-of-the-art reconstruction quality, together with improved generation coherence and efficiency, highlighting the proposed framework as an effective foundation for high-fidelity music compression and generation.",
+   "url": "https://arxiv.org/abs/2612.20515",
+   "pdf": "https://arxiv.org/pdf/2612.20515"
+  },
   {
    "id": "2612.20261",
    "title": "Embedding Propagation Physics in Neural Operators for Multi-Source Sound Localization Across Microphone Arrays",
@@ -3833,201 +3995,6 @@
      {
       "term": "electrophysiological responses",
       "meaning": "electrical signals from the brain (like EEG) that show how the nervous system reacts to music"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2611.01147",
-   "title": "Rel2Traj: Inter-Source Relation-Aware Trajectory Generation for Text-To-Spatial-Audio",
-   "authors": [
-    "Yihang Bao",
-    "Lingfeng Yao",
-    "Shengyao Wang",
-    "Junpei Xun",
-    "Miao Pan",
-    "Jiang Liu"
-   ],
-   "published": "2026-10-31",
-   "category": "cs.SD",
-   "topics": [
-    "gen",
-    "spa",
-    "rep"
-   ],
-   "summary": "\"A car drives from front left to front right while a dog follows it.\" Such a description specifies no particular trajectory, yet imposes a constraint on the joint motion of both sources that must hold at every frame. Existing text-to-spatial-audio methods can position and move each sound source according to its description, but none of them ensures or verifies that such inter-source relations hold. We therefore propose Rel2Traj, which parses the description into sources, relations, and anchors, jointly generates the trajectories of all sources using a relation-conditioned diffusion model, and finally renders sounds from a pretrained text-to-audio model along these trajectories to produce binaural audio. For training and evaluation, we construct a synthetic dataset from a controlled language of source motions and inter-source relations. A single frame-wise relational geometry defines both our evaluation metric, the Relation Satisfaction Rate (RSR), and an auxiliary training loss. On motion-relation combinations held out from training, Rel2Traj maintains all relation types, whereas every baseline fails on at least one. A listening test further confirms that listeners recognize the described relations. To our knowledge, this is the first text-to-spatial-audio work to model relations among moving sources as explicit geometric constraints.",
-   "url": "https://arxiv.org/abs/2611.01147",
-   "pdf": "https://arxiv.org/pdf/2611.01147",
-   "explain": {
-    "tldr": "A system that generates spatial audio from text descriptions while maintaining relationships between moving sound sources.",
-    "plain": "When you describe spatial audio scenes with multiple moving sounds—like \"a car drives left while a dog follows\"—existing systems position each sound independently and miss the relationship between them. This paper proposes Rel2Traj, which understands these relationships as geometric constraints and generates coordinated movements for all sources together. They built a dataset to test this and found their approach successfully maintains the described relationships between sources, while other methods fail on at least some relationship types.",
-    "why": "For producers and sound designers creating immersive spatial audio, this means you could describe complex scenes with moving objects that interact spatially, and the system would respect those interactions automatically rather than requiring manual adjustment of each sound's path.",
-    "terms": [
-     {
-      "term": "diffusion model",
-      "meaning": "A machine learning approach that generates content by gradually refining random noise into structured output, guided by conditions like text descriptions"
-     },
-     {
-      "term": "binaural audio",
-      "meaning": "Spatial audio designed for headphones that creates the illusion of sounds coming from different directions around the listener"
-     },
-     {
-      "term": "inter-source relations",
-      "meaning": "The spatial and temporal relationships between multiple sound sources, like one sound following another or maintaining a specific distance"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2611.01047",
-   "title": "How Close to the Theme? Similarity-Label Conditioning for Game Music Generation",
-   "authors": [
-    "Shangxuan Luo",
-    "Zixun Guo",
-    "Jinjie Shi",
-    "Joshua Reiss"
-   ],
-   "published": "2026-10-31",
-   "category": "cs.SD",
-   "topics": [
-    "gen",
-    "rep"
-   ],
-   "summary": "Composers develop music from an original idea, controlling how similar each new section is to it, from near repetition to new material. Game music needs this often, as its material repeats over long play. Music models, however, rarely learn to control similarity from real pieces. We further train a pretrained MIDI model on section pairs from Super Mario pieces. A label states each pair's similarity, and a context vector summarises the given section, or context. For 157 test contexts, the model generates six outputs per label. Twelve measures score the outputs; one main measure each covers melody, pitch content, rhythm and note length. On average, outputs requested as similar are more similar to their context than those requested as dissimilar, and not to other pieces. All twelve measures favour them; each main measure stays significant after correction for multiple tests. On melody, the gap comes mainly from more frequent restatement of the context's melody. Against an otherwise identical model without a label, only the request for high similarity makes outputs more similar. In a listening test, ratings followed melodic overlap with the context most closely of all measures.",
-   "url": "https://arxiv.org/abs/2611.01047",
-   "pdf": "https://arxiv.org/pdf/2611.01047",
-   "explain": {
-    "tldr": "Train a music model to control how similar generated game music sections are to an original theme.",
-    "plain": "Game composers often repeat and vary a musical idea across long pieces. Most AI music models don't learn to do this deliberately. The researchers took a pretrained music model and retrained it on pairs of Super Mario music sections, labeling how similar each pair was. When they asked the model to generate music at different similarity levels, it succeeded: pieces labeled as similar actually matched the original theme better than those labeled as dissimilar, especially by repeating the original melody more often.",
-    "why": "If you're making game music or interactive music that needs to evolve while staying recognizable, this shows a way to control that balance automatically. It could help composers or tools manage repetition and variation across long play sessions.",
-    "terms": [
-     {
-      "term": "pretrained MIDI model",
-      "meaning": "A machine learning model already trained on lots of music data, ready to be adapted for a specific task"
-     },
-     {
-      "term": "context vector",
-      "meaning": "A compressed summary of a musical section that the model uses as a reference point"
-     },
-     {
-      "term": "similarity label",
-      "meaning": "A tag or number you give the model to tell it how much the new music should resemble the original"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2611.00746",
-   "title": "ResMamba: A Dual-Path Convolution-Mamba Model for Music Genre Classification",
-   "authors": [
-    "Yingyu Zhang",
-    "Pu Qu"
-   ],
-   "published": "2026-10-31",
-   "category": "cs.SD",
-   "topics": [
-    "mir",
-    "rep"
-   ],
-   "summary": "Music genre classification remains a fundamental yet challenging task in music information retrieval, requiring models that capture local time--frequency patterns and long-range temporal dependencies. To address this, we propose ResMamba, a hybrid architecture that augments a ResNet-style four-stage backbone with Mamba blocks. Building upon the selective structured state space sequence model, ResMamba first adapts the selective SSM into a 4D-compatible residual Mamba block that captures global dependencies at linear complexity. We then design the ConvMamba dual-path block, which combines this adapted Mamba branch with a parallel convolutional branch through a learned $1\\times1$ fusion, jointly modeling global sequential context and local spectro-temporal patterns. Furthermore, we adopt a multi-scale fusion head that aggregates hierarchical representations across all four stages. Experiments on the GTZAN dataset demonstrate that our full ResMamba model achieves a 5-fold cross-validation accuracy of $88.99\\% \\pm 1.58\\%$, surpassing the strongest published method in our comparison (88.64\\%). All models are trained from scratch without any pretraining, external data, or data augmentation. Beyond GTZAN, ResMamba also generalizes to the larger FMA benchmarks under the same training protocol, attaining $64.52\\% \\pm 1.88\\%$ on FMA-Small under 10-fold cross-validation --- the best published from-scratch result --- and $65.75\\%$ on FMA-Medium under the official artist-level split, surpassing the widely cited SVM baseline of Defferrard \\textit{et al.} (63\\%).",
-   "url": "https://arxiv.org/abs/2611.00746",
-   "pdf": "https://arxiv.org/pdf/2611.00746",
-   "explain": {
-    "tldr": "A hybrid neural network combining convolution and Mamba blocks classifies music genres by capturing both local and long-range patterns.",
-    "plain": "Music genre classification needs to recognize both immediate sound patterns (like a drum hit) and longer musical structures (like a song's overall flow). Most existing models struggle to do both efficiently. ResMamba combines two parallel processing paths: one using convolution for local details and one using Mamba blocks for long-range dependencies. When tested on standard music datasets, this hybrid approach achieved higher accuracy than previous methods, even without using pre-trained models or extra training data.",
-    "why": "Better genre classification helps music platforms organize libraries, recommend songs, and understand music collections. For producers and musicians, it could improve how music software tags and organizes their work automatically.",
-    "terms": [
-     {
-      "term": "Mamba blocks",
-      "meaning": "A type of neural network component designed to efficiently process long sequences by selectively focusing on important information"
-     },
-     {
-      "term": "spectro-temporal patterns",
-      "meaning": "Features that combine frequency content (what pitches are present) and time (how they change over moments)"
-     },
-     {
-      "term": "ResNet-style backbone",
-      "meaning": "A layered neural network structure that processes information through multiple stages, with shortcuts that help training"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2611.00685",
-   "title": "Text-to-music Generation via Structured Captions AND Interpretable Evaluation",
-   "authors": [
-    "Junkai Wu",
-    "Zhepei Wang",
-    "Ge Zhu",
-    "Sarah Hye-yeon Lee",
-    "Mari Ostendorf",
-    "Nicholas J. Bryan"
-   ],
-   "published": "2026-10-31",
-   "category": "cs.SD",
-   "topics": [
-    "gen",
-    "rep"
-   ],
-   "summary": "Text descriptions of music are central to the performance of text-to-music generation (TTM) methods, but creation of paired text information for music generation is relatively under explored. Here, we propose training latent diffusion/flow-based music generation models conditioned on structured captions (SCAPs) and compare with typical free-form captions via a set of controlled ablations. We compare free-form vs. structured captions, partial vs. full information coverage, and global vs. temporal text information during training, by fine-tuning different configurations of a pretrained flow-based diffusion transformer (DiT) and using a multi-stage inference-time prompt rewriter. Further, we introduce a new text-alignment evaluation protocol inspired by Davidsonian Scene Graphs (DSGs) for a fine-grained, interpretable measure of faithfulness of TTM methods. With multiple metrics, we show 1) that fine-tuning our DiT on SCAPs significantly improves text-alignment on music generation outputs while also improving quality, and 2) our proposed Music DSG metric better correlates with human preference than CLAP.",
-   "url": "https://arxiv.org/abs/2611.00685",
-   "pdf": "https://arxiv.org/pdf/2611.00685",
-   "explain": {
-    "tldr": "Using structured text descriptions improves AI music generation and introduces a better way to evaluate how well generated music matches descriptions.",
-    "plain": "Text-to-music systems generate music from written descriptions, but most research hasn't carefully studied what kind of text descriptions work best. This paper tests whether organized, structured descriptions (like listing instruments, tempo, and mood separately) work better than casual free-form text. They trained a music AI model on both types and found that structured descriptions produced better results. They also created a new evaluation method—inspired by scene graphs—that measures how faithfully the generated music matches what the text asked for, and found it predicts human preference better than existing metrics.",
-    "why": "For musicians and producers, this matters because it could make AI music generation tools more reliable and controllable. Better evaluation methods also help developers build systems that actually do what you ask them to do, rather than just sounding okay.",
-    "terms": [
-     {
-      "term": "latent diffusion/flow-based models",
-      "meaning": "AI systems that generate music by gradually refining random noise into structured sound, guided by text descriptions"
-     },
-     {
-      "term": "text-alignment",
-      "meaning": "how well the generated music actually matches what the text description asked for"
-     },
-     {
-      "term": "Davidsonian Scene Graphs",
-      "meaning": "a structured way to represent and compare the detailed elements (objects, actions, relationships) in a scene or description"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2611.00657",
-   "title": "Spatial DJ: Spatial Audio Control for Arbitrary Loudspeaker Layouts",
-   "authors": [
-    "Anastasia Geleta",
-    "Margarita Geleta"
-   ],
-   "published": "2026-10-31",
-   "category": "cs.SD",
-   "topics": [
-    "spa"
-   ],
-   "summary": "Object-based spatial audio promises render-anywhere playback, yet deploying it in a new venue still requires two tasks that are rarely addressed together: acquiring the physical loudspeaker geometry and enabling creators manipulate spatial audio while listening through the target loudspeaker system rather than a headphone proxy. We present Spatial DJ, a system for on-site loudspeaker layout acquisition and real-time spatial audio rendering and control, using head-worn AR in a coordinate frame aligned to the physical loudspeakers. In an 18-loudspeaker room, we evaluate calibration accuracy, repeatability, and control latency, and conduct an 18-participant listener study comparing diffuse and orbiting point-source rendering configurations applied to vocal and instrumental layers. Orbiting point-source conditions received higher ratings of perceived immersion, energy, and novelty than the diffuse baseline. Beyond this controlled setting, four representative deployments illustrate reuse of the same system across heterogeneous loudspeaker venues.",
-   "url": "https://arxiv.org/abs/2611.00657",
-   "pdf": "https://arxiv.org/pdf/2611.00657",
-   "explain": {
-    "tldr": "A system using AR headsets to set up spatial audio in any room and let creators control sound placement in real-time.",
-    "plain": "When you want to play spatial audio (sound moving around a room) in a new venue, you need to know where all the speakers are and be able to hear what you're creating through those actual speakers, not just headphones. Spatial DJ solves this by using AR glasses to map the speaker positions and then lets you control and hear spatial audio effects in real-time through the room's speakers. In tests, people preferred hearing sounds orbit around them rather than stay diffuse, and the system worked across different venue setups.",
-    "why": "This matters because it makes spatial audio production practical for live venues and installations. Instead of mixing in headphones and hoping it works in the actual space, you can now hear and adjust your spatial mix through the real speakers before the show.",
-    "terms": [
-     {
-      "term": "object-based spatial audio",
-      "meaning": "Audio where individual sounds (like vocals or instruments) are positioned as separate objects in 3D space, rather than being mixed into fixed stereo or surround channels"
-     },
-     {
-      "term": "AR (augmented reality)",
-      "meaning": "Technology that overlays digital information onto your view of the real world, typically through glasses or a headset"
-     },
-     {
-      "term": "diffuse rendering",
-      "meaning": "Playing sound in a way that makes it seem to come from all around equally, rather than from a specific location"
      }
     ],
     "model": "anthropic/claude-haiku-4.5"
