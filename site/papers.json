@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-16T18:05:25Z",
+ "updated": "2026-12-17T14:27:30Z",
  "papers": [
+  {
+   "id": "2612.27220",
+   "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+   "authors": [
+    "Or Tal",
+    "Yossi Adi"
+   ],
+   "published": "2026-12-16",
+   "category": "cs.SD",
+   "topics": [
+    "sep"
+   ],
+   "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation model capable of separating a given mixture to 12 instrument group tracks (stems). Expanding the task from 4 to 12 demands greater sensitivity to instrument-specific cues due to finer distinctions in the target distribution, e.g., sparsity, spectral (or timbral) entanglement, etc. DeFormer addresses these challenges by combining an architecture that extends cross-source interaction during separation with a training recipe adapted to sparse and skewed supervision. On our held-out set, DeFormer reaches 6.59 dB mean cSDR over 12 targets, 1.06 dB ahead of the closest of four baselines we retrain at the same target count. DeFormer also demonstrates a notable gap in subjective performance on both general audio quality and adjacent source bleeding, measured in a conducted human study involving domain-expert annotators with professional music production backgrounds.",
+   "url": "https://arxiv.org/abs/2612.27220",
+   "pdf": "https://arxiv.org/pdf/2612.27220"
+  },
   {
    "id": "2612.25128",
    "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
@@ -3970,86 +3986,6 @@
      {
       "term": "LoRA routing",
       "meaning": "A technique that uses lightweight adapter modules to steer a frozen pretrained model toward different tasks without retraining it"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2611.02083",
-   "title": "Count-Density Networks for Modal Plate Parameter Estimation",
-   "authors": [
-    "Rodrigo Diaz",
-    "Pablo Tablas De Paula",
-    "David Marttila",
-    "Ilias Ibnyahya",
-    "Chin-Yun Yu"
-   ],
-   "published": "2026-11-01",
-   "category": "eess.AS",
-   "topics": [
-    "gen",
-    "syn"
-   ],
-   "summary": "We describe two submissions to Task B of the 1st DAFx Parameter Estimation Challenge, which estimates an unknown number of modal frequency, decay, and gain triples from a synthetic plate-reverb impulse response. The first method combines pooled spectral features with time-domain and absolute-scale conditioning in a real-valued convolutional count-density network, while the second uses a complex-valued Transformer count-density network. Both methods jointly infer the modal count and per-mode attributes directly from the IR. On an independently generated 100-IR comparison set, the two neural estimators achieve lower overall challenge error than the evaluated classical baselines, with frequency and decay estimation substantially more accurate than gain estimation.",
-   "url": "https://arxiv.org/abs/2611.02083",
-   "pdf": "https://arxiv.org/pdf/2611.02083",
-   "explain": {
-    "tldr": "Neural networks estimate the hidden vibration modes in plate reverb from audio recordings.",
-    "plain": "Plate reverb is a classic effect that works by exciting a metal plate and recording its vibrations. These vibrations have distinct frequencies, how quickly they fade, and loudness levels—called modes. The challenge is figuring out these hidden modes from just listening to the reverb tail. The researchers built two AI systems (one using convolutional networks, one using Transformers) that can automatically detect how many modes exist and measure their properties. Both worked better than traditional methods, though they were more accurate at finding frequencies and decay rates than measuring loudness.",
-    "why": "Understanding plate reverb modes helps recreate this classic sound digitally or design better reverb plugins. Accurate parameter estimation could let producers model real plate reverbs more faithfully or help instrument makers understand how physical plates behave.",
-    "terms": [
-     {
-      "term": "modal frequency",
-      "meaning": "the pitch at which a vibrating object naturally resonates; each mode vibrates at its own frequency"
-     },
-     {
-      "term": "impulse response",
-      "meaning": "the audio captured when you excite a reverb (like hitting a plate) and record how it rings out"
-     },
-     {
-      "term": "count-density network",
-      "meaning": "a neural network designed to both count how many things exist and estimate their properties simultaneously"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2611.01843",
-   "title": "MEX: The Musical Expectation Benchmark Suite",
-   "authors": [
-    "Mathias Rose Bjare",
-    "Augustin Bouquillard",
-    "Giorgia Cantisani",
-    "Seung-Goo Kim",
-    "Stefan Lattner",
-    "Gerhard Widmer"
-   ],
-   "published": "2026-11-01",
-   "category": "cs.SD",
-   "topics": [
-    "mir"
-   ],
-   "summary": "We propose the Musical Expectation (MEX) benchmark suite for perceptually validating computational models of musical expectation, i.e., models that estimate music information dynamics (MID) measures of perceived musical expectations, such as surprisal or uncertainty from symbolic music or musical audio. MEX collects and extends tasks for evaluating such models previously proposed in music information retrieval and cognitive sciences using standard datasets, and evaluates whether: (1) proposed MID measures decrease with repetition due to in-context learning of the computational model, (2) peaks in such measures align with boundaries of music segments, (3) pitch surprisal and uncertainty estimated from audio are consistent with those modeled in event-based symbolic music, (4) proposed MID measures can predict electrophysiological responses to music. We stress that this benchmark suite does not provide an exhaustive computational characterization of music expectation. Rather, we envision this as an active, interdisciplinary initiative, with benchmarks evolving as our understanding of the underlying perceptual processes deepens. We provide open-access code https://github.com/musicperceptmodeling/mex to estimate surprisal and uncertainty from audio using baseline models, run the tasks on standard datasets, and include utilities for running the tasks with users' own data.",
-   "url": "https://arxiv.org/abs/2611.01843",
-   "pdf": "https://arxiv.org/pdf/2611.01843",
-   "explain": {
-    "tldr": "A benchmark suite to test whether computational models accurately capture how listeners perceive musical expectations.",
-    "plain": "Musicians and listeners develop expectations about what comes next in music—some moments feel surprising, others predictable. Researchers have built computational models to estimate these expectations by measuring things like surprisal (how unexpected a moment is) and uncertainty. This paper proposes MEX, a set of standardized tests to check whether these models actually work. The tests verify that models learn from repetition, detect where musical sections begin and end, and match how listeners' brains respond to music.",
-    "why": "Understanding musical expectation computationally could help producers and composers understand listener engagement, inform music generation tools, and deepen our scientific understanding of why certain musical moments feel impactful or boring.",
-    "terms": [
-     {
-      "term": "surprisal",
-      "meaning": "a measure of how unexpected or shocking a musical event feels based on what came before"
-     },
-     {
-      "term": "music information dynamics (MID)",
-      "meaning": "computational measures that track how musical properties like surprise or uncertainty change moment-to-moment through a piece"
-     },
-     {
-      "term": "electrophysiological responses",
-      "meaning": "electrical signals from the brain (like EEG) that show how the nervous system reacts to music"
      }
     ],
     "model": "anthropic/claude-haiku-4.5"
