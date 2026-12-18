@@ -1,6 +1,105 @@
 {
- "updated": "2026-12-17T14:27:30Z",
+ "updated": "2026-12-18T13:59:42Z",
  "papers": [
+  {
+   "id": "2612.28992",
+   "title": "SelFoley: Turning Audio-Conditioned Video-to-Audio Models into Text-Guided Source Selectors",
+   "authors": [
+    "HaeJun Yoo",
+    "Danni Shen",
+    "Gwangwoong Park",
+    "Doeun Jeong",
+    "Insung Lee",
+    "Taeyoung Jeong",
+    "Myoung-Wan Koo",
+    "Du-Seong Chang"
+   ],
+   "published": "2026-12-17",
+   "category": "cs.SD",
+   "topics": [
+    "gen",
+    "sep"
+   ],
+   "summary": "A silent video of a basketball game suggests several sounds. How can a generator produce the whistle without the crowd or the bouncing ball? We find that ControlFoley already makes this choice when given an isolated audio reference. Swapping the content and timbre inputs independently shows that the content input controls which source dominates. We train a 1.31M-parameter adapter, the Clean Source Isolation Operator (CSIO), to predict that input from a caption using human-audited stems from StemFoleyDB-3.3K. The generator stays frozen. At inference, SelFoley needs only a silent video and a caption, and strengthens visual guidance early in sampling to improve timing. On 113 targets in 50 natural scenes, SelFoley selects the requested source in 78.76% of cases under M2D-CLAP TargetSel, compared with 51.33% for official SelVA. On 20 separate scenes, 18 listeners rate SelFoley higher for suppressing other sounds (3.30 vs. 1.98 out of 5), but lower for synchronization and naturalness. Predicting the native reference condition also improves selection on two other frozen generators, although the extra isolation losses show a clear benefit only on ControlFoley.",
+   "url": "https://arxiv.org/abs/2612.28992",
+   "pdf": "https://arxiv.org/pdf/2612.28992"
+  },
+  {
+   "id": "2612.28653",
+   "title": "Music Emotion Recognition Using Interpretable MIDI Features: An Empirical Study of 6,000 XMIDI Files",
+   "authors": [
+    "Abiola Mayokun Aderoju",
+    "Great Linus Etim",
+    "Adekunle Oyewumi Ojewande",
+    "Mba Obasi Odim"
+   ],
+   "published": "2026-12-17",
+   "category": "cs.SD",
+   "topics": [
+    "gen",
+    "mir"
+   ],
+   "summary": "Background: Music conveys emotions such as joy, sadness and fear, and machine learning can help recognise them for music recommendation, film scoring and music generation. However, many models work on audio, where the musical cues behind a prediction are hard to identify. MIDI files record notes, timing, loudness and instruments directly, making interpretable analysis possible. This study examined whether machine learning models trained on interpretable MIDI features can distinguish 11 emotions. Methods: We randomly sampled 6,000 files from the XMIDI dataset and retained 5,951 after cleaning and de-duplication. From each piece, 63 features describing basic statistics, key, harmony, rhythm, melody and instruments were extracted. Logistic regression, random forest, LightGBM and a multilayer perceptron were compared on 893 held-out pieces. Results: LightGBM performed best, with 44.6% accuracy and a macro F1 of 0.449, against 0.134 for a genre-only baseline. Instrument and harmony features gave the largest gains. High and low arousal were separated with 82.1% accuracy, and 86.4% of macro F1 was retained on unseen genres. Conclusion: Interpretable MIDI features carry useful information about emotion, with instrumentation and harmony adding the most to basic features. Larger samples are needed to confirm these findings.",
+   "url": "https://arxiv.org/abs/2612.28653",
+   "pdf": "https://arxiv.org/pdf/2612.28653"
+  },
+  {
+   "id": "2612.28192",
+   "title": "Complete audio-to-lead-sheet transcription using modular and end-to-end approaches on the new SheetSage-A2LS dataset",
+   "authors": [
+    "Alexandre D'Hooge",
+    "Eoin Cummins",
+    "Zhongyi Huang",
+    "Benjamin Honeray Lee",
+    "Yaolong Ju"
+   ],
+   "published": "2026-12-17",
+   "category": "cs.SD",
+   "topics": [
+    "mir",
+    "syn"
+   ],
+   "summary": "Lead sheets compactly represent a song's melody, chords, and lyrics, yet no existing systems transcribe them completely. We introduce Audio-to-Lead-Sheet (A2LS) transcription, the task of transcribing melody notation, chords, and syllable-aligned lyrics from audio in a single pipeline. We also present SheetSage-A2LS, a dataset containing 5,919 popular music clips (37.5 hours) with real recordings and corresponding lead sheets. We adopt and compare two complementary A2LS paradigms: a modular pipeline combining audio-to-score transcription, lyrics transcription, forced alignment, and syllable-to-note mapping; and an end-to-end model that directly transcribes complete lead sheets. Our top model adopts the modular pipeline and achieves 19.81% total Symbol Error Rate, establishing a first benchmark for complete A2LS. Inference code and a demonstration page are publicly available.",
+   "url": "https://arxiv.org/abs/2612.28192",
+   "pdf": "https://arxiv.org/pdf/2612.28192"
+  },
+  {
+   "id": "2612.27694",
+   "title": "Stem Fission: Source Separation Using Pre-learned Embeddings",
+   "authors": [
+    "Reuben Dunn",
+    "Labinot Polisi",
+    "Zhentian Qian",
+    "Jiahui Cheng",
+    "Gene-Ping Yang"
+   ],
+   "published": "2026-12-17",
+   "category": "cs.LG",
+   "topics": [
+    "sep",
+    "rep"
+   ],
+   "summary": "Music source separation is conventionally formulated as a purely supervised learning problem, where models train on mixtures paired with ground-truth isolated stems. However, high-quality multitrack recordings with separated stems are scarce compared to the vast corpora of mixed audio available for self-supervised representation learning. We introduce Stem Fission, a music source separation architecture that conditions a separator on features extracted from a self-supervised music foundation model, PupuM2D, pre-trained on millions of songs without access to isolated stems. Stem Fission bridges the gap between stem-labeled datasets and large-scale unlabeled music. We conduct systematic, single-variable ablation studies across conditioning backbones, encoder scale, spectral front ends, band counts, transformer geometry, temporal context, and more, isolating the design choices that govern separation performance. On the standard MUSDB18-HQ four-stem benchmark, our model achieves a 14.97 dB average cSDR (15.30 vocals, 16.84 drums, 15.68 bass, 12.05 other; 14.48 dB even under the strictest joint museval protocol), establishing a new state of the art across every stem that substantially exceeds all prior published academic baselines and commercial products.",
+   "url": "https://arxiv.org/abs/2612.27694",
+   "pdf": "https://arxiv.org/pdf/2612.27694"
+  },
+  {
+   "id": "2612.27650",
+   "title": "Blind audio effects estimation with parameter-domain flow matching",
+   "authors": [
+    "Tancrède Martinez",
+    "Ben Hayes"
+   ],
+   "published": "2026-12-16",
+   "category": "cs.SD",
+   "topics": [
+    "gen",
+    "syn"
+   ],
+   "summary": "Audio effects are crucial to music production. Typically, producers work with a personal library of effects from which they construct distinct chains to achieve a desired sound. Yet most prior approaches to automatic estimation of effect parameters are incompatible with this workflow, relying instead on fixed chains, specialised differentiable implementations, or parametric proxies. In this work, we instead approach blind audio effects estimation in a manner that reflects this practice: given a fixed library of effects, we aim to select an ordered chain of effects to replicate the processing present in a target signal. Naturally, this problem is ill-posed, as the multiple possible orderings and combinations create symmetries, where many different configurations can produce the same result. We therefore adopt a generative framework based on a permutation-equivariant flow matching architecture. Across audio reconstruction metrics and a listening test, we find that our method outperforms both regression and inference-time optimisation baselines, at a fraction of the latter's inference cost and without requiring a dry reference signal.",
+   "url": "https://arxiv.org/abs/2612.27650",
+   "pdf": "https://arxiv.org/pdf/2612.27650"
+  },
   {
    "id": "2612.27220",
    "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
@@ -3720,272 +3819,6 @@
      {
       "term": "interaural differences",
       "meaning": "the subtle timing and volume differences between what each ear hears, which your brain uses to locate sounds in space"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2611.03900",
-   "title": "Clean-anchored excess-emission control for CTC adaptation under competing speech",
-   "authors": [
-    "Yuanbo Zhou",
-    "Junjie Xiong"
-   ],
-   "published": "2026-11-02",
-   "category": "cs.SD",
-   "topics": [],
-   "summary": "Competing speech can cause excess emissions in a connectionist temporal classification (CTC) recognizer. We penalize the amount by which the noisy student's expected collapsed token count exceeds a frozen teacher's count on the paired clean utterance. The one-sided objective caches one scalar per utterance and adds no inference module. With 147,456 trainable parameters in wav2vec 2.0, it improves competing-speech word error rate (WER) over matched CTC-only adaptation across three development seeds. On a locked LibriSpeech test, speech-interference WER falls from 45.198% to 44.323%, while clean WER changes by 0.004 percentage points. Unseen VCTK interferers yield a 0.307-point improvement. Ablations favor collapsed-count control over frame-mass regularization. Longer training increases the speech gain but worsens noise and music performance, identifying an insertion-deletion tradeoff rather than uniform robustness.",
-   "url": "https://arxiv.org/abs/2611.03900",
-   "pdf": "https://arxiv.org/pdf/2611.03900",
-   "explain": {
-    "tldr": "A training method that helps speech recognition handle competing voices by comparing token counts between clean and noisy versions.",
-    "plain": "When speech recognition systems try to understand someone speaking over background voices, they sometimes make extra mistakes. This paper proposes a simple fix: during training, they compare how many speech units (tokens) the system predicts for a noisy recording versus a clean version of the same speech, and penalize when the noisy version produces too many. The method improved recognition accuracy on competing speech without hurting performance on clean audio, though it revealed a tradeoff—longer training helped with competing speech but made the system slightly worse at handling noise and music.",
-    "why": "For musicians and producers working with voice recordings or building voice-controlled systems, this matters because it shows how to make speech recognition more robust to background noise and competing voices—a common real-world problem in studios, live settings, and music production workflows.",
-    "terms": [
-     {
-      "term": "CTC (Connectionist Temporal Classification)",
-      "meaning": "A neural network approach that learns to recognize sequences like speech without needing frame-by-frame labels; it outputs tokens (units of sound) that can be collapsed into final predictions."
-     },
-     {
-      "term": "collapsed token count",
-      "meaning": "The number of distinct speech units the system predicts after removing consecutive duplicates—a way to measure what the model actually 'decided' to recognize."
-     },
-     {
-      "term": "wav2vec 2.0",
-      "meaning": "A pre-trained neural network model for speech that learns from unlabeled audio; used here as the base system being improved."
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2611.03839",
-   "title": "PianoBench: Evaluating Musical Perception and Reasoning in Language Models",
-   "authors": [
-    "Louis Bradshaw",
-    "Irmak Bukey",
-    "Daniel Chenyu Lin",
-    "John Thickstun",
-    "Chris Donahue"
-   ],
-   "published": "2026-11-02",
-   "category": "cs.SD",
-   "topics": [
-    "rep"
-   ],
-   "summary": "Multimodal language models continue to improve on broad music understanding benchmarks, but which musical features can they perceive and reason about? We investigate this question by introducing PianoBench, a benchmark that tasks language models with reasoning about musical performances across congruent acoustic and symbolic input representations. PianoBench is derived from our new multimodal, training-scale dataset comprising more than 20,000 hours of interleaved transcripts of music and spoken musical commentary from instructional piano videos. Open-weight audio-language models achieve at most 52.8% accuracy on PianoBench, and at best only modestly outperform their accuracy on a no-audio control. In contrast, frontier models using chain of thought achieve up to 93.2% accuracy when provided transcripts of music as text, exposing a gap between perceiving musical features from audio and reasoning about musical events when they are given explicitly. We then test whether mid-training on interleaved musical instruction can improve question answering without chain of thought, raising Qwen 3.5 9B Base's zero-shot accuracy on PianoBench with music transcripts from 42.8% to 56.0% after instruction tuning. These experiments suggest that instructional videos may represent an overlooked source of multimodal supervision for music. Available: https://gclef-cmu.org/pianobench.",
-   "url": "https://arxiv.org/abs/2611.03839",
-   "pdf": "https://arxiv.org/pdf/2611.03839",
-   "explain": {
-    "tldr": "A benchmark tests whether AI language models can understand and reason about piano music from audio versus written descriptions.",
-    "plain": "Researchers created PianoBench, a test with over 20,000 hours of piano instruction videos to see how well AI models understand music. They found that current audio-based models struggle—getting only about 53% accuracy—but when given written descriptions of the same music, advanced models reach 93% accuracy. This gap shows that AI can reason about music when it's spelled out in text, but has trouble extracting musical information directly from audio. Training models on instructional videos improved their performance, suggesting these videos are a valuable resource for teaching AI about music.",
-    "why": "This matters because it reveals what AI systems can and can't perceive in music, which affects how useful they'll be for music production, education, and analysis tools. Understanding these limitations helps developers build better music AI that actually listens to audio rather than just reading about it.",
-    "terms": [
-     {
-      "term": "multimodal language models",
-      "meaning": "AI systems that process multiple types of input (like audio, text, and images) together to understand information"
-     },
-     {
-      "term": "chain of thought",
-      "meaning": "a technique where AI explains its reasoning step-by-step before giving a final answer, often improving accuracy"
-     },
-     {
-      "term": "symbolic representation",
-      "meaning": "music written as notation or data (like sheet music or MIDI) rather than as sound waves"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2611.03077",
-   "title": "Ananas: A Networked Audio System for Distributed Spatial Audio Applications",
-   "authors": [
-    "Thomas Rushton",
-    "Romain Michon",
-    "Tanguy Risset"
-   ],
-   "published": "2026-11-02",
-   "category": "cs.SD",
-   "topics": [
-    "syn",
-    "spa"
-   ],
-   "summary": "Spatial audio has an accessibility problem. Largescale spatial and immersive audio installations remain costly and exclusive, with high barriers to entry. We propose ''Ananas,'' a networked audio system consisting of network protocols, control software and microcontroller firmware, with the aim of rendering spatial audio applications accessible to a broad cohort of potential users. Based on a network of low-cost microcontroller development boards programmed in the Faust programming language, synchronised to nanosecond order via IEEE 1588 Precision Time Protocol, and controlled by approachable, digital audio workstation-based tooling, Ananas represents an opportunity to disrupt and democratise the spatial audio landscape. In this paper we demonstrate Ananas's protocols for audio and control data transmission and device discovery, its methods for media clock and presentation time recovery, and its applications to wave field synthesis and higher order ambisonics in a modular, scalable form.",
-   "url": "https://arxiv.org/abs/2611.03077",
-   "pdf": "https://arxiv.org/pdf/2611.03077",
-   "explain": {
-    "tldr": "Ananas is an affordable networked system for creating spatial audio using cheap microcontrollers and standard music software.",
-    "plain": "Spatial audio installations—where sound comes from multiple directions around you—are usually expensive and hard to set up. Ananas solves this by using inexpensive microcontroller boards networked together and controlled through familiar DAW software. The system keeps all the speakers perfectly synchronized and can handle different spatial audio techniques, making immersive sound accessible to more people.",
-    "why": "If you want to create immersive, multi-speaker audio experiences but can't afford expensive professional systems, Ananas could let you build spatial audio installations with affordable hardware and tools you might already know.",
-    "terms": [
-     {
-      "term": "Wave field synthesis",
-      "meaning": "A technique for recreating sound as if it's coming from specific locations by carefully controlling many speakers"
-     },
-     {
-      "term": "Higher order ambisonics",
-      "meaning": "A method for recording and playing back spatial audio that captures sound direction from all around, with more detail at higher orders"
-     },
-     {
-      "term": "IEEE 1588 Precision Time Protocol",
-      "meaning": "A network standard that synchronizes devices to extremely precise timing, ensuring speakers stay perfectly coordinated"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2611.02927",
-   "title": "A Compact Statistical View of Musical-Instrument Directivity",
-   "authors": [
-    "Gioele Greco",
-    "Mirco Pezzoli",
-    "Raffaele Malvermi",
-    "Gian Marco Ricci",
-    "Fabio Antonacci"
-   ],
-   "published": "2026-11-02",
-   "category": "eess.AS",
-   "topics": [
-    "spa",
-    "rep"
-   ],
-   "summary": "Directivity is a defining feature of musical-instrument radiation and is known to vary strongly with frequency. With the growing availability of measured directivity datasets and their use in sound-field simulation and spatial audio, there is a practical need for representations that are both compact and comparable across sources. This work addresses that need by proposing a statistically grounded description of frequency-dependent directivity that reduces complex radiation patterns to a small set of meaningful descriptors. The approach enables directivity patterns to be summarized in an interpretable way and compared consistently across frequency bands, even when the radiation is not well described by a single dominant direction. The resulting representation supports tasks such as analysis, categorization, and model building, providing a bridge between detailed measurements and higher-level descriptors useful for musical acoustics and audio rendering. Experiments on a corpus of 41 orchestral instruments show that the proposed method preserves the distance geometry well while reducing the full order-4, 30-band corpus from about 492~kB to about 100~kB in double-precision storage.",
-   "url": "https://arxiv.org/abs/2611.02927",
-   "pdf": "https://arxiv.org/pdf/2611.02927",
-   "explain": {
-    "tldr": "A method to summarize how musical instruments radiate sound in different directions across frequencies using fewer numbers.",
-    "plain": "Musical instruments don't radiate sound equally in all directions—they're louder in some directions than others, and this changes with frequency. When researchers measure these radiation patterns, they get huge datasets that are hard to work with and compare. This paper proposes a statistical way to describe these patterns using just a few meaningful numbers instead of storing all the raw data, making it easier to analyze instruments, categorize them, and use them in audio simulations.",
-    "why": "If you're working with spatial audio, virtual instruments, or trying to understand how different instruments project sound in a room, having a compact but accurate way to describe directivity helps you model and render instruments more faithfully without needing massive datasets.",
-    "terms": [
-     {
-      "term": "directivity",
-      "meaning": "how sound radiation from an instrument varies depending on the direction you listen from"
-     },
-     {
-      "term": "distance geometry",
-      "meaning": "the mathematical relationships between how different measurements relate to each other in space"
-     },
-     {
-      "term": "order-4",
-      "meaning": "a level of mathematical detail used to describe complex directional patterns"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2611.02680",
-   "title": "VioTech: Frame-Level Violin Playing Technique Detection with Multi-Scale Mixture-of-Experts",
-   "authors": [
-    "Ting-Kang Wang",
-    "Vincent K. M. Cheung",
-    "Nan-Tien Lai",
-    "Li Su"
-   ],
-   "published": "2026-11-02",
-   "category": "cs.SD",
-   "topics": [
-    "mir",
-    "hci"
-   ],
-   "summary": "Playing technique is crucial for expressive violin performance, yet few violin technique detection models exist. Current systems mainly rely on note-level pipelines that first estimate note boundaries and then classify techniques. This is especially problematic for bowed string instruments such as the violin, where soft onsets and continuous bow-string interaction render note segmentation unreliable. Here, we propose VioTech, a frame-level violin technique detection framework that predicts techniques directly at 10 ms resolution without explicit note segmentation. To handle the large temporal-scale variation among techniques, VioTech combines a frozen MERT encoder with a multi-scale Mixture-of-Experts (MoE) architecture and task-specific routing for tonal, articulation, and legato-related predictions. We also introduce VioTech120, the first manually annotated dataset of violin playing techniques constructed from real solo performance recordings, as well as an accompanying note-labeling user interface. Results demonstrate that VioTech achieved consistent improvements over prior methods and significantly enhanced cross-dataset generalization, establishing a new state-of-the-art in violin technique-aware transcription.",
-   "url": "https://arxiv.org/abs/2611.02680",
-   "pdf": "https://arxiv.org/pdf/2611.02680",
-   "explain": {
-    "tldr": "A system that detects violin playing techniques directly from audio without needing to identify individual notes first.",
-    "plain": "Violin playing techniques—like different bowing styles or articulation methods—are essential for expressive performance, but detecting them automatically is hard. Most existing systems try to find note boundaries first, then classify techniques, which doesn't work well for violin because bows create soft, continuous sounds that are hard to segment. VioTech instead analyzes the audio at very short time intervals (10 milliseconds) and predicts techniques directly, using a specialized neural network architecture designed to handle techniques that happen at different time scales. The researchers also created VioTech120, a new dataset of real violin recordings with hand-labeled techniques, and showed their system outperforms previous approaches.",
-    "why": "For musicians and producers, this could enable better automatic transcription and analysis of violin performances, capturing not just what notes were played but *how* they were played. For instrument makers or music educators, it could provide tools to analyze and give feedback on playing technique.",
-    "terms": [
-     {
-      "term": "frame-level",
-      "meaning": "analyzing audio in very short, fixed time chunks (here, 10 milliseconds each) rather than longer segments"
-     },
-     {
-      "term": "Mixture-of-Experts",
-      "meaning": "a neural network design where multiple specialized sub-networks each handle different types of patterns, and a routing system decides which to use"
-     },
-     {
-      "term": "MERT encoder",
-      "meaning": "a pre-trained neural network component that converts raw audio into a useful intermediate representation for music analysis"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2611.02408",
-   "title": "Deployment-constrained key estimation with a DSP-guided transformer reranker",
-   "authors": [
-    "Pardis Noorzad"
-   ],
-   "published": "2026-11-02",
-   "category": "cs.SD",
-   "topics": [
-    "mir",
-    "syn"
-   ],
-   "summary": "Local music applications estimate key during library import and benefit from an analyzer that is small, fast, and runs in-process. We start from a compact chroma-template key analyzer that fits this budget but lags behind learned references. Learned systems reach higher accuracy, but their installed model and runtime dependencies can occupy tens to hundreds of megabytes. We present key lime, a 21.5k-parameter DSP-guided transformer reranker with a 115 KB model artifact and a 76.7 MB installed footprint, including the extracted ONNX Runtime. It adds 0.32 ms per track to deterministic DSP scoring. Trained from labels on 4,040 FMAK tracks, with 449 tracks for validation and 1,000 disjoint FMAKv2 tracks held out for evaluation, it improves MIREX from 61.08 to 73.55 +/- 0.46 and exact accuracy from 52.30 to 67.07 +/- 0.65 over three seeds (mean +/- population SD). It approaches a same-manifest local madmom KeyCNN reference at 74.16 MIREX. A 12-parameter circular input stage matches the accuracy range of a 468-parameter linear input projection.",
-   "url": "https://arxiv.org/abs/2611.02408",
-   "pdf": "https://arxiv.org/pdf/2611.02408",
-   "explain": {
-    "tldr": "A tiny AI model that identifies musical key quickly on your computer without needing heavy software.",
-    "plain": "Music apps need to automatically detect what key a song is in when you import files, but they're limited by storage and processing power. The researchers built a small neural network that improves on traditional key-detection methods while staying lightweight enough to run locally. Their system is 115 KB and adds almost no processing time, yet it significantly improved accuracy compared to simpler methods and nearly matches larger reference systems.",
-    "why": "For musicians and producers using music software, this means faster, more accurate key detection during library imports without slowing down your computer or requiring large downloads. It's especially useful for music apps that work offline or on devices with limited resources.",
-    "terms": [
-     {
-      "term": "transformer reranker",
-      "meaning": "A neural network that takes existing predictions and improves them by learning patterns in the data"
-     },
-     {
-      "term": "chroma-template",
-      "meaning": "A traditional method that identifies key by analyzing which musical notes are present in a song"
-     },
-     {
-      "term": "MIREX",
-      "meaning": "A standard accuracy metric for music information retrieval tasks, where higher scores mean better performance"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2611.02330",
-   "title": "Spatial Transfusion: From Structured Spatial Scene Understanding to Generation and Editing",
-   "authors": [
-    "Jaeyeon Kim",
-    "Sebastian Braun",
-    "Hannes Gamper"
-   ],
-   "published": "2026-11-02",
-   "category": "cs.SD",
-   "topics": [
-    "gen",
-    "spa",
-    "hci",
-    "rep"
-   ],
-   "summary": "Spatial audio conveys not only what sounds are present, but where they originate and how they interact with the environment. Recent audio-language models increasingly understand and reason about such scenes, yet spatial audio understanding, generation, and editing remain largely separate. We present Spatial Transfusion, a unified first-order ambisonics (FOA) framework that extends a pretrained spatial audio understanding model to generation and editing through flow matching over VAE latents. We formulate editing as a structured scene transformation over a taxonomy of atomic edits. Keeping the pretrained backbone frozen, we introduce modality-based LoRA routing and a curriculum that progressively adds generation, editing, and natural-language interaction. Experiments show that Spatial Transfusion largely preserves spatial understanding while outperforming full fine-tuning in generation and editing. The resulting model supports controllable FOA generation and editing through both structured and natural-language interfaces. Audio samples are available at https://microsoft.github.io/spatial-transfusion/",
-   "url": "https://arxiv.org/abs/2611.02330",
-   "pdf": "https://arxiv.org/pdf/2611.02330",
-   "explain": {
-    "tldr": "A system that understands, generates, and edits spatial audio using a unified framework based on ambisonics.",
-    "plain": "Spatial audio tells you not just what sounds are playing, but where they're coming from in 3D space. Most AI tools handle understanding, generation, and editing as separate tasks. This paper presents a single model that does all three by building on an existing audio-understanding system and adding generation and editing capabilities. You can control the results either by describing what you want in words or by specifying exact changes to the spatial scene.",
-    "why": "For producers and sound designers, this means potential tools for creating immersive spatial mixes, repositioning sounds in 3D space, or generating spatial audio scenes from descriptions—all in one workflow rather than juggling separate systems.",
-    "terms": [
-     {
-      "term": "first-order ambisonics (FOA)",
-      "meaning": "A standard format for recording and representing 3D spatial audio that captures sound direction and space around a listener"
-     },
-     {
-      "term": "VAE latents",
-      "meaning": "Compressed numerical representations of audio learned by a neural network, used as a compact space for generation and editing"
-     },
-     {
-      "term": "LoRA routing",
-      "meaning": "A technique that uses lightweight adapter modules to steer a frozen pretrained model toward different tasks without retraining it"
      }
     ],
     "model": "anthropic/claude-haiku-4.5"
