@@ -1,6 +1,266 @@
 {
- "updated": "2026-12-21T16:56:31Z",
+ "updated": "2026-12-22T15:05:11Z",
  "papers": [
+  {
+   "id": "2612.35127",
+   "title": "Dance Like Nobody's Listening: Wrong-Music Controls for the Beat Alignment Score",
+   "authors": [
+    "Mateusz Modrzejewski",
+    "Łukasz Neumann"
+   ],
+   "published": "2026-12-21",
+   "category": "cs.SD",
+   "topics": [
+    "gen"
+   ],
+   "summary": "Beat alignment is widely used to evaluate music-to-dance generation. However, we find that high scores can be obtained from the tempo and a phase estimated from other recordings: on AIST++, a periodic motion that never receives the test music scores 2.5 times as high as recorded dances under a standard protocol. We trace this effect to a shared beat grid: another song at the same tempo scores as high as a dance's own music, and delaying each song and its dances by a different offset restores the correct music's advantage. We therefore propose two simple measures that test whether generated dances follow their input music. The first measures alignment above tempo-matched metronomes on delayed music, removing credit for shared phase. The second tests whether delaying the music shifts the generated dance's timing accordingly. We validate both measures on four released generators using AIST++ test songs and 100 external tracks. We show that our measures correctly reject the music-blind periodic motion despite its high conventional score. We find that only one of the four generators, EDGE, passes both tests: its dances align better with the music than with metronomes and adjust their timing to follow the delayed music. Together, the measures enable more robust evaluation by testing whether dances align with the input music and adjust when its timing changes.",
+   "url": "https://arxiv.org/abs/2612.35127",
+   "pdf": "https://arxiv.org/pdf/2612.35127"
+  },
+  {
+   "id": "2612.34637",
+   "title": "Pretraining-free End-to-End Blind Guitar Effect Cloning via Hyper-Networks",
+   "authors": [
+    "Reemt Hinrichs",
+    "Lando Jesse",
+    "Alexander Lange",
+    "Jörn Ostermann"
+   ],
+   "published": "2026-12-21",
+   "category": "cs.SD",
+   "topics": [
+    "gen",
+    "mir",
+    "syn",
+    "rep"
+   ],
+   "summary": "Guitar effects shape the sound of electric guitars and have played an important role in many genres of popular music. Automatically replicating such effects from reference audio could support creative music production. This work proposes hyper-networks for blind cloning of guitar effects from a reference guitar recording. The method extracts effect embeddings from a reference recording and uses them to steer neural audio-effect generators. The model components are trained jointly end-to-end without pretraining. The approach was tested with three guitar effects, namely Reverb, Delay and Distortion, and evaluated using several state-of-the-art metrics across multiple datasets as well as self-recorded guitar samples. Objective evaluations showed a superiority of hyper-conditioning over feature-wise linear modulation (FiLM). A listening test with 10 subjects showed no significant difference between the hyper-cloned guitar effects and the reference effects with a mean rating of 92.4 for the ground-truth reference effect, 91.9 for an effect-specific static neural generator, 90.3 for the hyper-conditioned and 87.5 for the FiLM-conditioned generator.",
+   "url": "https://arxiv.org/abs/2612.34637",
+   "pdf": "https://arxiv.org/pdf/2612.34637"
+  },
+  {
+   "id": "2612.34278",
+   "title": "Repulsive Guidance for Memorization Mitigation in Text-to-Music Diffusion Models",
+   "authors": [
+    "Taehyeon Kim",
+    "Hangyeol Lee",
+    "Chang Wook Ahn",
+    "Man-Je Kim"
+   ],
+   "published": "2026-12-21",
+   "category": "cs.SD",
+   "topics": [
+    "gen",
+    "syn"
+   ],
+   "summary": "Recent progress in text-to-music generation has enabled high-quality audio synthesis from natural language prompts. However, such models are at risk of unintended replication, raising concerns regarding originality and intellectual property. While training-time mitigation strategies can address this issue, they typically require retraining or curated datasets, limiting their practicality for large-scale systems. Inference-time methods provide a lightweight alternative but often involve a trade-off between fidelity and memorization risk. This work introduces repulsive guidance (RG), a systematic inference-time mitigation strategy that reduces memorization without disrupting the intended conditional guidance from the text prompt. RG operates by enforcing divergence between dual diffusion trajectories through a repulsive term applied only during early denoising steps, without reversing the conditional guidance from the prompt. Experiments on MusicBench with the Tango model demonstrate that RG offers a complementary mitigation strategy, providing new insights into balancing fidelity and memorization risk.",
+   "url": "https://arxiv.org/abs/2612.34278",
+   "pdf": "https://arxiv.org/pdf/2612.34278"
+  },
+  {
+   "id": "2612.34273",
+   "title": "MuseGran: Multi-Granularity Conditioning with Music-Aware Position Encoding for Long-Form Music Generation",
+   "authors": [
+    "Chenyu Liu",
+    "Zerui Han",
+    "Gang Li",
+    "Yifan Liao",
+    "Yadong Niu",
+    "Xingwei Sun",
+    "Jiahao Mei",
+    "Jiahao Zhou",
+    "Heinrich Dinkel",
+    "Jian Luan"
+   ],
+   "published": "2026-12-21",
+   "category": "cs.SD",
+   "topics": [
+    "gen",
+    "hci",
+    "rep"
+   ],
+   "summary": "Controllable music generation has progressed beyond global text conditioning toward fine-grained temporal control, yet unified multi-granularity control remains underexplored for long-form instrumental music. We present MuseGran, a latent diffusion Transformer that generates up to 180 s of 44.1 kHz stereo instrumental music. To make the structured control interface accessible from free-form prompts, a StructPlanner module maps natural language requests, including colloquial phrasing, to structured musical specifications. The generation framework combines three components: (1) A conditioning architecture that injects heterogeneous global, segment-level, and frame-level controls through granularity-matched pathways. (2) MusicRoPE, a hierarchical rotary position embedding that separately encodes bar, beat, and sequence positions and adds a periodic bar prior for phrase-level recurrence. (3) SegAlign, a segment-level representation alignment strategy that regularizes musicality while preserving condition semantics. Experiments on Song Describer show that explicit beat/key conditioning accounts for the primary SongEval Coherence gain (2.971 to 3.327) over the fine-tuned Stable Audio Open baseline, while MusicRoPE adds a further increment (to 3.407) and improves rhythmic naturalness in subjective evaluation; segment conditioning improves controllability (RMS$_ρ$: 0.333 to 0.711) with limited perceptual degradation. Demo page, source code, and model weights are available at https://github.com/xiaomi-research/musegran.",
+   "url": "https://arxiv.org/abs/2612.34273",
+   "pdf": "https://arxiv.org/pdf/2612.34273"
+  },
+  {
+   "id": "2612.33975",
+   "title": "File Invariance: A False-Positive Audit of AI-Music Detectors",
+   "authors": [
+    "Runbao Du"
+   ],
+   "published": "2026-12-21",
+   "category": "cs.SD",
+   "topics": [
+    "gen",
+    "hci"
+   ],
+   "summary": "As AI-generated music becomes more prevalent, detectors become more necessary for platforms to label it. These detectors have large ethical implications, as every false positive accuses a human musician of using AI. We explore what causes detectors to flag human music. We tested 21 detector models on human-made music, changing one property of a recording at a time and keeping the music the same. We found that the length or the format of a file changed the flag rate of 13 models by more than 10 points. Models that pad short inputs with zeros flagged 63% to 97% of 30 s human excerpts, compared to 2% to 31% when the excerpt was repeated. In benchmarks where short songs are AI-generated and human songs are long, padding inflates the reported detection rates. We conclude that detection can depend on the file itself, raising concerns about how detectors are benchmarked and deployed.",
+   "url": "https://arxiv.org/abs/2612.33975",
+   "pdf": "https://arxiv.org/pdf/2612.33975"
+  },
+  {
+   "id": "2612.33900",
+   "title": "The ICASSP 2027 Audio Editing Challenge: An Overview",
+   "authors": [
+    "Zhikang Niu",
+    "Wenming Tu",
+    "Ziyang Ma",
+    "Ruiyang Xu",
+    "Hankun Wang",
+    "Bohan Li",
+    "Ruiqi Yan",
+    "Zilong Zheng",
+    "Chunxiang Jin",
+    "Pengcheng Zhu",
+    "Hung-yi Lee",
+    "Jinyu Li",
+    "Carlos Busso",
+    "Kai Yu",
+    "Eng Siong Chng",
+    "Xie Chen"
+   ],
+   "published": "2026-12-21",
+   "category": "cs.SD",
+   "topics": [
+    "gen"
+   ],
+   "summary": "Recent generative audio models have made it increasingly feasible to modify audio through natural-language instructions, yet reliable general-purpose audio editing across speech, music, environmental sound, and their mixtures remains an open problem. On the public MMAE benchmark, early editing systems achieve below 5% Exact Match Rate (EMR), exposing a wide gap between generating plausible audio and faithfully executing complex instructions while preserving unedited content. To address this bottleneck, we organized the ICASSP 2027 Audio Editing Challenge across two complementary tracks: Track 1: Single Model Track, benchmarking intrinsic end-to-end editing capability on single-complexity tasks, and Track 2: Agent Track, evaluating autonomous multi-tool orchestration, planning, and iterative self-correction across all complexity levels. Evaluated on two unreleased, human-verified 500-item MMAE blind test sets, the challenge attracted 112 registered teams from 17 countries and regions, with 16 teams in Track 1 and 32 in Track 2 completing blind evaluation. Top systems substantially outperformed the official baselines, raising blind-test EMR from 7.00% to 21.67% in Track 1 and from 8.60% to 31.40% in Track 2.",
+   "url": "https://arxiv.org/abs/2612.33900",
+   "pdf": "https://arxiv.org/pdf/2612.33900"
+  },
+  {
+   "id": "2612.33478",
+   "title": "Wren: A 22k-Parameter Intelligibility Gate for Always-On Wearable Audio on a Microcontroller",
+   "authors": [
+    "Jian Tian"
+   ],
+   "published": "2026-12-20",
+   "category": "cs.SD",
+   "topics": [
+    "mir"
+   ],
+   "summary": "Always-on audio devices that feed an AI memory capture mostly silence, noise, music and speech that no recogniser can transcribe. The usual on-device filter is a voice activity detector (VAD), which asks whether someone is speaking. We ask instead whether the speech is clear enough to be worth keeping, and answer with Wren, a five-class depthwise-separable CNN with 22,149 parameters (44.5 KB as int8), trained on synthetic mixtures that are labelled automatically with a reference-based intelligibility score. The metric is the share of audio that must be kept, with a fixed +/-5 s context window, to retain a given share of the characters that a strong recogniser transcribes confidently. On 63.3 hours of continuous recordings from a watch-form-factor ESP32-S3 device lying on a desk, Wren keeps 17.0% of the audio to retain 95% of those characters and Silero VAD, which has 11 times as many learned parameters, keeps 17.6%; the difference is within sampling uncertainty. Without the window Silero needs less audio (14.4% against 16.6% at the same target) unless the Wren score is averaged over three seconds (14.4%). In 3.1 hours on one wearer's wrist both need far more (37.2% and 43.5%), and the data are too few to rank them. On the AISHELL-4 far-field meeting test set Wren is worse than Silero. On the device, Wren takes about 0.16 s per second of audio over 90.8 logged hours, and its logged scores reproduce the offline keep fractions to within 0.3 points. Recording with the radio off lengthens the battery runtime of the watch by a factor of 1.6 to 1.7, which bounds what a gate can save on this hardware by suppressing transmission.",
+   "url": "https://arxiv.org/abs/2612.33478",
+   "pdf": "https://arxiv.org/pdf/2612.33478"
+  },
+  {
+   "id": "2612.33049",
+   "title": "MUUNE: Towards Fine-Grained Full-Song Music Retrieval with Multimodal Large Language Models",
+   "authors": [
+    "Zhancheng Guo",
+    "Congren Dai",
+    "Shangda Wu",
+    "Jianhuai Hu",
+    "Jiafeng Liu",
+    "Danni Zhao",
+    "Xiaobing Li",
+    "Feng Yu",
+    "Maosong Sun"
+   ],
+   "published": "2026-12-20",
+   "category": "cs.SD",
+   "topics": [
+    "mir",
+    "rep"
+   ],
+   "summary": "Music retrieval requires correspondence between complete songs and diverse linguistic expressions, together with recognition of multiple levels of musical attributes, including style, instrumentation, vocals and music theory. Existing methods make substantial progress in short-clip alignment, but preserving full-song detail, understanding complex queries and constructing high-quality supervision remain key challenges. We present MUUNE (MUsic UNderstanding Embedding), which combines music-text data construction, music knowledge adaptation and unified representation learning with a multimodal large language model (MLLM). Audio language models and music information retrieval tools provide structured metadata for multi-view retrieval supervision and atomic counterfactual evaluation. MUUNE adapts a pretrained audio language model into a Music Reasoner and learns shared music-text representations supporting inputs of up to 300 seconds. MUUNE-EH with Music-Meta-of-Thought (MMOT) exceeds all compared baselines on all seven primary retrieval tasks, reaching 44.48% mean R@10 and 93.93% mean counterfactual accuracy, exceeding CLaMP3 by 23.30 and 15.37 percentage points, respectively. Relative to MuQ-MuLan adapted with the same contrastive data, the gains are 16.09 and 7.70 percentage points. Controlled ablations show that music knowledge adaptation and an independent embedding head improve retrieval. With the model and queries fixed, extending audio from 30 to 300 seconds improves the retrieval mean by 10.95 points. The benefit of explicit music analysis depends on the representation design.",
+   "url": "https://arxiv.org/abs/2612.33049",
+   "pdf": "https://arxiv.org/pdf/2612.33049"
+  },
+  {
+   "id": "2612.32933",
+   "title": "Reinforcement Learning for Music Generation with Pairwise Reward Modeling",
+   "authors": [
+    "Zhisheng Zheng",
+    "Zhifeng Kong",
+    "Sang-gil Lee",
+    "Mingbo Ma",
+    "Jaehyeon Kim",
+    "Arushi Goel",
+    "David Harwath",
+    "Mohammad Shoeybi",
+    "Bryan Catanzaro",
+    "Wei Ping"
+   ],
+   "published": "2026-12-20",
+   "category": "cs.SD",
+   "topics": [
+    "gen"
+   ],
+   "summary": "Reinforcement learning for text-to-music generation requires rewards that reflect both alignment with the input text and perceptual quality. We introduce DuetJudge, an on-policy reward model that learns to directly compare two instrumental pieces conditioned on the same caption, without assigning independent scalar scores to each. Given a caption and two music clips, DuetJudge predicts A, B, or Tie. It prioritizes caption alignment and uses perceptual quality to distinguish similarly aligned candidates. DuetJudge achieves 71% agreement with human preferences on our test set, outperforming all evaluated score-based baselines. To use DuetJudge as a reward model in text-to-music RL, we (i) design a reward score based on aggregated pairwise preference probabilities, and (ii) introduce classifier-free guidance (CFG)-aware policy optimization for text-to-music models trained with CFG. We test DuetJudge using multiple in-distribution and out-of-distribution text-to-music models, and find systematic improvements in both automatic metrics and human ratings. Ablation studies further favor direct pairwise rewards over a Bradley-Terry scalar baseline under the same training settings. These results confirm the effectiveness of our proposed DuetJudge, our data curation and augmentation methods, our reward model training recipes and our text-to-music RL training recipes.",
+   "url": "https://arxiv.org/abs/2612.32933",
+   "pdf": "https://arxiv.org/pdf/2612.32933"
+  },
+  {
+   "id": "2612.32652",
+   "title": "Emergence and Amplification of Motivic Recurrence in Self-Supervised Full-Length Music Generation",
+   "authors": [
+    "Yungang Yi"
+   ],
+   "published": "2026-12-19",
+   "category": "cs.LG",
+   "topics": [
+    "gen",
+    "rep"
+   ],
+   "summary": "A central question in artificial intelligence is whether higher-level capabilities can emerge from predictive learning of observable data without supervision specifying the underlying concepts or desirable outcomes. Music provides a distinctive domain for investigating this question: existing works embody the outcomes of human creativity, but their underlying compositional processes are not explicitly revealed, and musical creation admits numerous valid possibilities. Although self-supervised next-token prediction (NTP) captures local relationships between musical events, higher-level musical organization has often been modeled using explicit structural representations or additional supervision. We investigate the emergence and amplification of motivic recurrence through end-to-end NTP on full-length expressive musical performances. Counterintuitively, combining predominantly recurrent memory with a limited number of global attention layers facilitates long-range recurrence more effectively than either memory mechanism alone among the architectures evaluated. Memory interventions suggest complementary roles in retrieving and continuing musical material. We further amplify recurrence by temporally aggregating and redistributing learning signals derived from differences in the model's predictions under restricted and unrestricted attentive memory, without introducing additional musical targets or inference-time mechanisms. The proposed approach approximately doubles long-range recurrence and increases motivic return by a factor of 2.4 relative to conventional NTP training. Shuffled weights remove these improvements despite nearly identical validation prediction losses. Our findings provide evidence that higher-level musical capabilities can emerge from low-level predictive learning and be amplified through learning signals generated by the model itself.",
+   "url": "https://arxiv.org/abs/2612.32652",
+   "pdf": "https://arxiv.org/pdf/2612.32652"
+  },
+  {
+   "id": "2612.32153",
+   "title": "Optical Music Recognition of Lead Sheets Using the New SheetSage-OMR Dataset",
+   "authors": [
+    "Zhongyi Huang",
+    "Alexandre D'Hooge",
+    "Yaolong Ju"
+   ],
+   "published": "2026-12-19",
+   "category": "cs.MM",
+   "topics": [
+    "rep"
+   ],
+   "summary": "Optical Music Recognition (OMR) of lead sheets converts page images of scores that combine melody and chords into symbolic music data, making large music collections searchable, editable, playable, and usable by computational music systems. Progress on this task has been limited by the lack of lead sheet datasets. We introduce SheetSage-OMR, a large-scale dataset that pairs lead sheet images with compact symbolic transcriptions, nearly 90 times larger than JAZZMUS, the only existing lead sheet OMR dataset. We additionally construct a real-image test set of scanned and photographed lead sheet images to evaluate performance under real acquisition conditions. Beyond data scarcity, existing lead sheet OMR systems have made limited use of large-scale visual pretraining. To investigate the use of pre-trained visual encoders for lead sheet OMR, we replace the original visual encoder of an autoregressive encoder-decoder model with ConvNeXt V2-Tiny and MuSViT, both of which are fine-tuned jointly with the decoder. On SheetSage-OMR and JAZZMUS, the best-performing configuration reduces the Symbol Error Rate (SER) from 5.28 to 0.28 and from 11.90 to 7.27, respectively. Together, these results establish a new performance benchmark for lead sheet OMR. The code and dataset will be made publicly available.",
+   "url": "https://arxiv.org/abs/2612.32153",
+   "pdf": "https://arxiv.org/pdf/2612.32153"
+  },
+  {
+   "id": "2612.32131",
+   "title": "Abrupt Shifts in Loudness Highlight Key Changes, and Motivic Sequences Sustain Predictability Under Tonal Ambiguity",
+   "authors": [
+    "Chen-Gia Tsai"
+   ],
+   "published": "2026-12-19",
+   "category": "cs.SD",
+   "topics": [
+    "gen"
+   ],
+   "summary": "Predictive accounts of music cognition have largely focused on how recipients respond to surprise and uncertainty, leaving comparatively unexplored how signal producers organize information to shape predictive processing. Applying a generalized Bayesian observer to 898 movements of Western tonal music, I examined how composers coordinated dynamics and melody with two geometric features of inferred tonal states: displacement between adjacent posterior distributions over 24 candidate keys and their summed concentration, a measure of tonal clarity. Dynamic discontinuities (abrupt shifts in notated loudness) preferentially coincided with peaks in tonal-state displacement. Both increases and decreases in loudness became more likely at larger displacement peaks and were more frequent at key changes identified by expert annotators. In melody, motivic sequences (melodic patterns restated at successive pitch levels) preferentially occurred under tonal ambiguity. Across diverse observer settings and in analyses with movement fixed effects, joint models consistently linked dynamic discontinuities primarily to high displacement and motivic sequences primarily to low posterior concentration. These findings suggest two principles of cross-dimensional signal organization: dynamic discontinuity to mobilize attention in preparation for evidence of a new key, and melodic regularity to recruit short-term memory and sustain predictability without resolving tonal ambiguity. Together, these results illustrate how corpus analysis can shed light on the possible cognitive functions of compositional choices.",
+   "url": "https://arxiv.org/abs/2612.32131",
+   "pdf": "https://arxiv.org/pdf/2612.32131"
+  },
+  {
+   "id": "2612.31840",
+   "title": "InterStem: Joint Variable-Stem Modeling for Simultaneous Music Generation and Separation",
+   "authors": [
+    "Yunkee Chae",
+    "Christoph Boeddeker",
+    "Yoshiki Masuyama",
+    "Julius Richter",
+    "Gordon Wichern",
+    "Jonathan Le Roux"
+   ],
+   "published": "2026-12-19",
+   "category": "cs.SD",
+   "topics": [
+    "gen",
+    "sep"
+   ],
+   "summary": "Recent unified models for multi-track music generation and source separation typically assume a fixed, small number of stems or generate each stem sequentially with iterative conditioning updates, introducing additional computational overhead. We propose InterStem, a unified latent diffusion framework that goes beyond predefined stem sets by jointly modeling stems to support total generation, partial generation, and source separation for a variable number of stems. A single weight-shared Diffusion Transformer denoises a variable-size set of stem latents simultaneously, avoiding sequential per-stem iteration. To promote coherence across parallel stems, we introduce an Inter-Stem Transformer (IST) layer, which enables explicit information exchange across stems during denoising. Across diverse multi-track datasets, InterStem achieves superior or competitive performance with fewer parameters and lower inference compute than existing unified baselines.",
+   "url": "https://arxiv.org/abs/2612.31840",
+   "pdf": "https://arxiv.org/pdf/2612.31840"
+  },
   {
    "id": "2612.30933",
    "title": "Musical Concepts in the Latent Space of Symbolic Music LLMs",
@@ -3319,125 +3579,6 @@
      {
       "term": "typed blocks",
       "meaning": "Modular components in the editor that only connect to other blocks in compatible ways, like how audio cables only fit certain ports"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2611.09275",
-   "title": "AudioSphere: Towards Self-Supervised Spatial Audio Representation Models",
-   "authors": [
-    "Goksenin Yuksel",
-    "Marcel van Gerven",
-    "Kiki van der Heijden"
-   ],
-   "published": "2026-11-06",
-   "category": "cs.SD",
-   "topics": [
-    "spa",
-    "rep"
-   ],
-   "summary": "Recent audio embedding models learn representations that transfer across clip- and frame-level tasks, yet they operate almost exclusively on single-channel signals and are blind to spatial structure. Spatial audio models capture that structure but rely on clip-level supervision or contrastive objectives, yielding embeddings unsuitable for frame-level tasks like sound event detection and localization (SELD). We argue this dichotomy is not fundamental: patch-level spatial self-supervision can jointly learn acoustic and spatial features at both temporal granularities. We introduce AudioSphere, a multi-channel masked autoencoder trained on Ambisonics recordings that reconstructs both spectral content and directional cues via a joint spatiotemporal masking strategy that masks both time-frequency patches and intensity vectors. AudioSphere supports frame-level predictions while producing strong clip-level representations via aggregation. Alongside the model, we release RealSELD, a standardized benchmark for evaluating frozen backbones on real-world multi-channel SELD. AudioSphere enables, for the first time, SELD with a frozen self-supervised backbone, while matching or exceeding prior self-supervised audio embedding models on clip-level classification tasks spanning environmental sound, speech, and music, and on frame-level sound event detection. All code and data are available at https://github.com/labhamlet/AudioSphere and https://huggingface.co/labhamlet.",
-   "url": "https://arxiv.org/abs/2611.09275",
-   "pdf": "https://arxiv.org/pdf/2611.09275",
-   "explain": {
-    "tldr": "Self-supervised model learns spatial audio features useful for both clip-level and frame-level sound tasks.",
-    "plain": "Most audio AI models work on single-channel recordings and miss spatial information about where sounds come from. AudioSphere trains on multi-channel spatial audio (Ambisonics) by masking and reconstructing both the sound content and directional cues. This approach creates embeddings that work well for both quick classification tasks and detailed frame-by-frame sound localization, which hasn't been possible before with self-supervised models.",
-    "why": "For producers and sound designers working with spatial audio, immersive music, or spatial recording formats, this means AI tools that understand where sounds are positioned—useful for mixing, object-based audio, and automated sound localization in recordings.",
-    "terms": [
-     {
-      "term": "Ambisonics",
-      "meaning": "A multi-channel spatial audio format that captures sound direction and position, not just left-right stereo"
-     },
-     {
-      "term": "masked autoencoder",
-      "meaning": "A learning method where parts of the input are hidden, and the model learns by trying to predict what was masked"
-     },
-     {
-      "term": "SELD",
-      "meaning": "Sound Event Detection and Localization—identifying what sounds are present and where they're coming from"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2611.09140",
-   "title": "SPDMX: Large-Scale Open Stem Audio From Symbolic Music",
-   "authors": [
-    "Phillip Long",
-    "Eduardo Escoto",
-    "Julian McAuley",
-    "Zachary Novack"
-   ],
-   "published": "2026-11-06",
-   "category": "cs.SD",
-   "topics": [
-    "sep",
-    "mir",
-    "syn"
-   ],
-   "summary": "Large public datasets have driven recent progress in machine learning, from text and vision to speech and general audio. Music remains an outlier, as copyright blocks redistribution of training audio, in particular for modern tasks that need individual stems rather than mixtures. Existing multitrack resources trade off realism, scale, and licensing, as synthetic alternatives rely on proprietary VSTs or naive open rendering that yields weak stems. We introduce SPDMX, an openly-licensed stem corpus rendered from the public-domain PDMX dataset. SPDMX comprises $5{,}469$ song-hours ($2{,}734$ song-hours, or $34.8\\%$, of which are multitrack scores) at $44.1$ kHz under CC BY 4.0, with paired MIDI and identifiers that link our dataset to PDMX's original metadata. To our knowledge, SPDMX's multitrack subset constitutes the largest openly-licensed synthetic multitrack subset by song-hours. We then demo SPDMX as a dataset for both source separation and transcription, showing how its increased scale can enable better training of models on synthetic data. We release SPDMX, as well as the open creation pipeline for reuse on other symbolic music datasets.",
-   "url": "https://arxiv.org/abs/2611.09140",
-   "pdf": "https://arxiv.org/pdf/2611.09140",
-   "explain": {
-    "tldr": "A large open dataset of individual instrument tracks rendered from public-domain sheet music for training music AI models.",
-    "plain": "Most music datasets can't be shared publicly due to copyright, and many AI tasks need individual instrument tracks rather than mixed recordings. This paper creates SPDMX by converting public-domain sheet music into realistic individual stems (separate instrument recordings) using an open rendering process. They produced nearly 254,000 songs with almost 490,000 individual tracks, all freely licensed, along with the sheet music and code to recreate it.",
-    "why": "Musicians and producers can now use this data to train AI tools for tasks like isolating vocals from a mix, generating new instrument parts, or converting sheet music to audio—without legal concerns about copyright. The open pipeline also means researchers can apply the same approach to other sheet music collections.",
-    "terms": [
-     {
-      "term": "stems",
-      "meaning": "individual instrument or vocal tracks that make up a song, as opposed to a final mixed recording"
-     },
-     {
-      "term": "source separation",
-      "meaning": "the task of splitting a mixed recording into its individual instrument or vocal components"
-     },
-     {
-      "term": "MIDI",
-      "meaning": "a digital format that represents musical notes and timing, often used in sheet music and music software"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2611.08966",
-   "title": "Concordance-Optimal Continuous Music Emotion Estimation: Variance Decomposition, Dual-Branch Temporal Fusion, and Conformal Prediction Intervals",
-   "authors": [
-    "Mohammad Faraz Akhtar",
-    "Aditya Parashar",
-    "Ayush Jain",
-    "Madhur Gupta",
-    "Ritesh Kumar",
-    "Soubhik Chakraborty"
-   ],
-   "published": "2026-11-06",
-   "category": "cs.SD",
-   "topics": [
-    "mir",
-    "rep"
-   ],
-   "summary": "Continuous music emotion recognition (MER) estimates how Arousal and Valence evolve within a song, yet the field's standard metric, pooled frame-level correlation, is dominated by between-song differences and cannot distinguish a model that tracks emotional dynamics from one that only ranks songs by their average level. We decompose annotation variance into between- and within-song components and show that mean squared error (MSE) targets the former, while windowed Lin's concordance correlation coefficient (CCC = $r \\cdot C_b$) targets the latter by penalising the variance compression MSE induces. A single weight $λ$ controls the trade-off: on 1,764 DEAM songs, raising $λ$ from 0 to 1 lowers pooled Arousal $r$ from 0.843 to 0.810 while raising mean within-song $r$ from 0.204 to 0.368. Building on this objective, we present MMAS (Multimodal Music Analysis System), an open-source model that predicts Arousal and Valence every 0.5 s from raw audio. It fuses frozen MERT-v1-95M embeddings with ten symbolic features from automatic transcription through a dual-branch temporal convolutional network with cross-modal attention. Because both branches are audio-derived, one model trains jointly on DEAM and PMEmo without domain conditioning. Under song-grouped 5-fold cross-validation (2,531 songs), pooled $r$ reaches 0.801/0.685 (Arousal/Valence) on DEAM and 0.742/0.746 on PMEmo. Against a ridge baseline on identical features, within-song Arousal $r$ roughly triples (0.344 vs. 0.125; $n = 353$ songs, Wilcoxon $p = 1.7 \\times 10^{-21}$, $d = 0.56$). Complete transcription failure costs at most 0.04 pooled $r$. Split-conformal intervals attain 93.7% (Arousal) and 90.0% (Valence) marginal coverage at a 95% target, with the shortfall traced to within-song dependence. MMAS is released as a pip-installable package.",
-   "url": "https://arxiv.org/abs/2611.08966",
-   "pdf": "https://arxiv.org/pdf/2611.08966",
-   "explain": {
-    "tldr": "A system that tracks how a song's emotional energy and positivity change moment-by-moment, using a better measurement method.",
-    "plain": "Music emotion recognition usually measures how 'energetic' (Arousal) and 'positive' (Valence) a song feels overall, but this misses whether a model actually tracks emotional changes within the song or just ranks songs by their average mood. The researchers split the measurement problem into two parts: between-song differences and within-song dynamics. They built MMAS, a model that predicts Arousal and Valence every half-second from audio, combining learned audio features with musical information from automatic transcription. Testing on thousands of songs, the model tracks emotional changes three times better than simpler methods, and it works across different datasets without retraining.",
-    "why": "If you're studying how emotions evolve in your compositions or analyzing emotional arcs in music, this work matters because it measures what actually happens during a song rather than just averaging it. The open-source tool lets you see moment-by-moment emotional trajectories in any audio.",
-    "terms": [
-     {
-      "term": "Arousal and Valence",
-      "meaning": "Two dimensions of emotion: Arousal is energy level (calm to excited), Valence is positivity (sad to happy)."
-     },
-     {
-      "term": "concordance correlation coefficient (CCC)",
-      "meaning": "A measurement that checks if two things agree in both their average level and their ups and downs, not just their ranking."
-     },
-     {
-      "term": "temporal convolutional network",
-      "meaning": "A neural network architecture that processes sequences of data (like audio over time) by looking at patterns across short time windows."
      }
     ],
     "model": "anthropic/claude-haiku-4.5"
