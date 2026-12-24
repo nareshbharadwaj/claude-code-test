@@ -1,6 +1,81 @@
 {
- "updated": "2026-12-23T14:58:01Z",
+ "updated": "2026-12-24T14:54:49Z",
  "papers": [
+  {
+   "id": "2612.39052",
+   "title": "ShiKuang: Autoregressive in Time, Parallel in Polyphony",
+   "authors": [
+    "Zesheng Li",
+    "Chengchang Pan",
+    "Honggang Qi"
+   ],
+   "published": "2026-12-23",
+   "category": "cs.SD",
+   "topics": [
+    "gen",
+    "mir"
+   ],
+   "summary": "Doubling a melody in unison doubles the number of note-wise decoding steps without adding an onset. We introduce ShiKuang, which plans each onset autoregressively and generates simultaneous notes in parallel by masked diffusion. A supplied melody or bass guides the first pass, and later passes let sampled notes guide one another. Across four corpora, one pass yields 89.5 notes per second, 4.9x the throughput of REMI with higher mean histogram overlap. With the same temporal backbone, one pass improves consonance over a parallel Transformer by 9.4 percentage points for a supplied melody and 9.6 for a supplied bass. On 500 paired MidiCaps captions, one-pass Text-ShiKuang includes every requested instrument in 70.2% of arrangements, compared with 26.0% for Amadeus-S in eight passes. Code and audio demos are available at https://github.com/LIZESHENG13/ShiKuang and https://lizesheng13.github.io/ShiKuang/.",
+   "url": "https://arxiv.org/abs/2612.39052",
+   "pdf": "https://arxiv.org/pdf/2612.39052"
+  },
+  {
+   "id": "2612.38842",
+   "title": "From Audio to Editable Code: Bi-Level Neuro-Symbolic Synthesis of Audio DSP Programs",
+   "authors": [
+    "Zhengyang Ma"
+   ],
+   "published": "2026-12-23",
+   "category": "cs.SD",
+   "topics": [
+    "syn"
+   ],
+   "summary": "Reverse-engineering an unknown audio processor from active paired dry/wet recordings into standalone, real-time, editable digital signal processing (DSP) code couples discrete topology search with sensitive continuous parameters over non-differentiable execution. Fixed-rack optimizers tune only static chains, while multimodal LLMs (MLLMs) stall by listening alone (4.25 dB multi-resolution STFT after 9 rounds on a 4-task subset). We introduce a training-free bi-level neuro-symbolic framework for single-track effects and symbolic-to-audio synths: an outer LLM synthesizes signal graphs from task-agnostic probes and API lookup, while an inner compiled engine fits parameters via derivative-free search over a phase-tolerant spectral-modulation loss, returning residuals and bound flags. Across 228 InvAFx-12 runs (12 stereo effects, including pure-JS black boxes, on four disjoint songs), our method cuts GPT-6.3-Astra audio-only error by 44.0% (4.43 to 2.48 +/- 0.03 dB, p < 0.001), beats 540-eval fixed-rack CMA-ES (p = 0.027) and Coord+ES (p = 0.042) at RTF 0.047, cuts Best-of-3 std 5.0x, lets audio-blind DeepSeek-Flash beat native-audio MLLMs (p = 0.005), and transfers to polyphonic synths (InvSynth-4, 4.77 dB).",
+   "url": "https://arxiv.org/abs/2612.38842",
+   "pdf": "https://arxiv.org/pdf/2612.38842"
+  },
+  {
+   "id": "2612.38242",
+   "title": "ReSpecMo: Retrieval Spec-Motion guided for Piano Hand Motion Generation",
+   "authors": [
+    "Shiyao Wu",
+    "Zhisheng Han",
+    "John Panneerselvam",
+    "Feixiang Zhou",
+    "Long Chen",
+    "Rajeev Raman",
+    "Zheheng Jiang"
+   ],
+   "published": "2026-12-23",
+   "category": "cs.CV",
+   "topics": [
+    "gen",
+    "syn",
+    "hci",
+    "rep"
+   ],
+   "summary": "3D piano hand motion generation is crucial for AI-based piano coaching, as it provides intuitive playing guidance through realistic visualization of hand gestures and finger movements. Recent audio-to-hand motion generation methods adopt diffusion-based architectures to synthesize piano hand motions conditioned on audio inputs. However, these diffusion-based methods lack temporal guidance, often producing implausible motions and exhibiting limited generalization to acoustically uncommon inputs. To tackle this challenge, we propose ReSpecMo, a novel retrieval-augmented audio-to-motion framework that integrates retrieval guidance to improve robustness and motion generalization. The framework comprises two key components: (1) Frame-level Spec-Motion Retrieval module that learns frame-level spectrogram and motion embedding space via frame-level contrastive learning, producing temporally aligned representations and enabling cross-modal retrieval between spectrograms and motion sequences, and (2) Retrieval Spec-Motion Guided Generation module that leverages the pre-trained retrieval module to construct a spectrogram-motion database, retrieves temporally aligned spec-motion features for a given audio input via spectrogram-to-motion retrieval, and integrates the retrieved features into the motion generator to provide relevant temporal guidance. Extensive experiments demonstrate that ReSpecMo consistently outperforms existing state-of-the-art methods across multiple evaluation metrics and achieves the best performance on uncommon audio inputs.",
+   "url": "https://arxiv.org/abs/2612.38242",
+   "pdf": "https://arxiv.org/pdf/2612.38242"
+  },
+  {
+   "id": "2612.37858",
+   "title": "SIMAP: A Large-Scale Sample-Based Instrument Dataset",
+   "authors": [
+    "Haokun Tian",
+    "Stefan Lattner",
+    "Charalampos Saitis"
+   ],
+   "published": "2026-12-22",
+   "category": "cs.SD",
+   "topics": [
+    "syn",
+    "hci"
+   ],
+   "summary": "We introduce the SIMAP dataset, comprising 97,494 sample-based, MIDI-controlled instruments and labels, together with a Python synthesis interface for fast audio rendering. The instruments are sourced from the Musical Artifacts platform and processed through a series of filtering and deduplication steps. We provide train, validation, and test splits, along with three curated subsets covering General MIDI instruments, instruments with verified text labels, and world instruments, containing 4,212, 6,904, and 128 instruments, respectively. The synthesis interface supports SoundFont and SFZ formats and is efficient enough to render audio samples on-the-fly during model training. To evaluate the audio distribution offered by SIMAP, we compare samples rendered from SIMAP with those from four well-known datasets: the RWC Instruments Database, NSynth, Synth1B1, and FSD50K. By evaluating the extent to which each dataset covers the others, we find that SIMAP ranks first in its coverage of NSynth, Synth1B1, and FSD50K, and second in its coverage of the RWC Instruments Database. We further demonstrate the use of SIMAP for training models that infer instrument identity from audio. Using the same training recipe and varying only the training dataset (SIMAP or NSynth), we evaluate the resulting models on unseen data from the RWC Instruments Database using a same-instrument retrieval task. The model trained on SIMAP achieves a mAP of 20.5%, compared with 15.4% for the model trained on NSynth, demonstrating the improved generalisation enabled by SIMAP. By releasing this dataset, we hope to support not only audio machine learning but also the broader use of synthesised samples in research, such as listening studies in perceptual and cognitive experiments.",
+   "url": "https://arxiv.org/abs/2612.37858",
+   "pdf": "https://arxiv.org/pdf/2612.37858"
+  },
   {
    "id": "2612.37562",
    "title": "AnyEnhance2: Controlling Generative Freedom for Faithful and Universal Audio Restoration",
@@ -93,7 +168,7 @@
    "title": "Pretraining-free End-to-End Blind Guitar Effect Cloning via Hyper-Networks",
    "authors": [
     "Reemt Hinrichs",
-    "Lando Jesse",
+    "Lando Rossol",
     "Alexander Lange",
     "Jörn Ostermann"
    ],
@@ -3501,122 +3576,6 @@
      {
       "term": "evidence strength",
       "meaning": "how much the algorithm trusts the pitch information when deciding what key the music is in"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2611.11522",
-   "title": "Music Inpainting With Similarity-Guided Latent Diffusion",
-   "authors": [
-    "Sean Turland",
-    "Eloi Moliner",
-    "Vesa Välimäki"
-   ],
-   "published": "2026-11-08",
-   "category": "cs.SD",
-   "topics": [
-    "gen",
-    "mir",
-    "rep"
-   ],
-   "summary": "We propose a music inpainting technique combining similarity matching and a diffusion-based generative model to replace large segments of audio recordings with suitable alternatives. The proposed hybrid method, Similarity-Guided Diffusion Posterior Sampling (SimDPS), retrieves candidate replacement segments from the wider signal based on contextual similarity and uses them to guide the diffusion process toward coherent reconstructions. Being model-agnostic, the framework is compatible with any pre-trained diffusion model operating in either the waveform or latent domain. Objective evaluations demonstrate that SimDPS outperforms widely adopted RePaint and DPS methods across acoustic features and neural-embedding distance metrics. Subjective evaluations on multi-genre music datasets confirm that SimDPS enhances perceptual plausibility compared to previous diffusion-based methods and demonstrates robustness to poorly matched similarity candidates. These findings pave the way for improved music restoration and context-aware audio editing.",
-   "url": "https://arxiv.org/abs/2611.11522",
-   "pdf": "https://arxiv.org/pdf/2611.11522",
-   "explain": {
-    "tldr": "A method to fill in missing or damaged sections of music by finding similar parts and using AI to generate coherent replacements.",
-    "plain": "Sometimes recordings have damaged or unwanted sections that need to be replaced. This paper presents a technique that finds similar-sounding parts elsewhere in the same recording, then uses those as guides while an AI model generates new audio to fill the gap. Tests show it produces more natural-sounding results than previous methods, and it works even when the similar parts aren't perfect matches.",
-    "why": "This could help musicians and producers repair damaged recordings, remove mistakes or unwanted sections, or creatively edit music while keeping the surrounding context intact—all while maintaining musical coherence.",
-    "terms": [
-     {
-      "term": "diffusion model",
-      "meaning": "An AI system that generates new content by gradually refining random noise into structured audio, guided by the information you give it"
-     },
-     {
-      "term": "latent domain",
-      "meaning": "A compressed, abstract representation of audio that's easier for AI to work with than raw sound waves"
-     },
-     {
-      "term": "inpainting",
-      "meaning": "Intelligently filling in missing or masked sections of audio or images based on surrounding context"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2611.11282",
-   "title": "Real-Time Arbitrary Resampling for Phase-Continuous Microtuning in Audio Streams",
-   "authors": [
-    "Andreas Falkenberg"
-   ],
-   "published": "2026-11-08",
-   "category": "cs.SD",
-   "topics": [
-    "syn",
-    "rep"
-   ],
-   "summary": "This paper develops an output-driven resampling formulation for fine pitch adjustment of recorded signals. A fractional input-position increment combines the desired frequency ratio with independently specified input and output sample rates. Each output sample is evaluated from neighboring input samples, and gradual rate changes preserve the current input position. Musical interval mapping and direct sine synthesis are treated as distinct layers. The formulation separates tuning resolution, numerical accuracy, interpolation quality, and streaming correctness. Optional rational-factor representations use freely chosen approximation parameters; numerical illustrations do not define constants required by the algorithm. Linear interpolation provides a low-cost evaluation kernel but does not establish a universal signal-quality or frequency-accuracy guarantee.",
-   "url": "https://arxiv.org/abs/2611.11282",
-   "pdf": "https://arxiv.org/pdf/2611.11282",
-   "explain": {
-    "tldr": "A method to smoothly change pitch in real-time audio while keeping the sound phase-continuous and artifact-free.",
-    "plain": "When you want to shift the pitch of a recorded sound in real-time—like retuning a vocal or instrument to a different key—you need to resample the audio carefully. This paper presents a way to do that by calculating each new audio sample from nearby original samples, using a fractional position that combines your desired pitch shift with the input and output sample rates. The approach lets you change pitch gradually without clicks or phase jumps, and it separates concerns like tuning precision, interpolation quality, and streaming stability so you can tune each one independently.",
-    "why": "Musicians and producers working with microtuning, live pitch correction, or real-time audio effects need methods that preserve audio quality and don't introduce artifacts. This gives them a flexible framework to implement smooth pitch shifting that works in streaming contexts.",
-    "terms": [
-     {
-      "term": "resampling",
-      "meaning": "converting audio from one sample rate to another, or in this case, reading audio at a different speed to change pitch"
-     },
-     {
-      "term": "phase-continuous",
-      "meaning": "maintaining smooth, unbroken continuity in the waveform so no clicks or discontinuities appear"
-     },
-     {
-      "term": "interpolation",
-      "meaning": "estimating values between known data points; here, estimating audio samples between the original recorded ones"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2611.11137",
-   "title": "GlobalTap: Globally Diverse Beat Tracking Benchmark via Crowdsourced Tapping",
-   "authors": [
-    "William T. Botticelli-Wells",
-    "Manuel Anglada-Tort",
-    "Elif Celen",
-    "Rena Far",
-    "Harin Lee",
-    "Peter M. C. Harrison",
-    "Nori Jacoby"
-   ],
-   "published": "2026-11-08",
-   "category": "cs.SD",
-   "topics": [
-    "mir"
-   ],
-   "summary": "Existing beat-tracking benchmarks draw from a narrow range of musical cultures, predominantly Western, and are difficult to scale due to reliance on expert annotation. We address both limits with GlobalTap, a benchmark of 200 popular-music excerpts spanning 59 countries, annotated by 746 participants recruited across ten countries. The benchmark is created using a scalable online tapping pipeline that records taps via audio for high temporal precision, aggregates pooled tap times into consensus beat annotations, and computes intrinsic quality measures that flag perceptually difficult excerpts without requiring a reference. In a separate study on a different 240-excerpt validation set, tapped by an additional 733 participants, an independent group of 130 listeners rated how well the resulting beat tracks lined up with the music, and we detected no overall difference between our annotations and existing reference annotations. Crowd-derived annotations occasionally diverged from the references in phase and metrical interpretation, yet listeners did not consistently prefer the reference versions, suggesting that crowd-derived and existing reference annotations can reflect different perceptual or structural interpretations. The disagreements were often systematic rather than random, and metrical-level choices differed across the ten recruitment countries. We release GlobalTap together with open-source pipeline code as a listener-derived resource for evaluating beat-tracking systems on culturally diverse music.",
-   "url": "https://arxiv.org/abs/2611.11137",
-   "pdf": "https://arxiv.org/pdf/2611.11137",
-   "explain": {
-    "tldr": "A new beat-tracking benchmark with music from 59 countries, created by crowdsourced tapping instead of expert annotation.",
-    "plain": "Beat tracking—finding the steady pulse in music—is usually tested on datasets that focus on Western music and require music experts to mark the beat by hand. This paper creates a larger, more diverse benchmark by having regular listeners tap along to 200 songs from around the world, then combines their taps to find consensus beat positions. They validate this approach by having other listeners rate whether the crowd-derived beats sound right, and find the results are just as good as traditional expert annotations. Interestingly, people from different countries sometimes tapped different beat interpretations, suggesting there's no single \"correct\" beat.",
-    "why": "If you're building or testing beat-detection software, you need diverse training data that reflects how music is actually perceived globally, not just Western pop. This benchmark lets you evaluate whether your system works across different musical styles and cultural contexts, and the open-source tapping method means researchers can keep expanding it.",
-    "terms": [
-     {
-      "term": "beat-tracking benchmark",
-      "meaning": "a standardized collection of songs with marked beat positions, used to test how well software can find the pulse in music"
-     },
-     {
-      "term": "consensus beat annotations",
-      "meaning": "beat positions determined by combining many people's taps and finding where they mostly agree"
-     },
-     {
-      "term": "metrical interpretation",
-      "meaning": "which beat level someone perceives as the main pulse (like tapping on quarter notes versus eighth notes)"
      }
     ],
     "model": "anthropic/claude-haiku-4.5"
