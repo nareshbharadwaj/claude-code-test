@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T14:39:42Z",
+ "updated": "2026-12-28T17:55:14Z",
  "papers": [
   {
    "id": "2612.41032",
@@ -3047,79 +3047,6 @@
    "summary": "Typhoon is an audiovisual installation based on Joseph Conrad's novella, in which Captain MacWhirr steers the steamer Nan-Shan directly into and through a catastrophic storm. The novella is a study of what happens when the scale of a phenomenon exceeds the practical and conceptual frameworks available to comprehend it and of the paralysis that sometimes follows a demand for action in such overwhelming circumstances. We chose the text of Typhoon to reflect on human culture's current AI moment. We prompt a large language model, seeded with Conrad's original language, to feed endlessly on its own output, and explore when and how the text becomes increasingly alien and unwieldy as time progresses, including deviations from the narrative, digressions into the model's own instructions and thinking, and long periods of incoherent rumination. We employ methods from activation steering, including a novel adaptive steering method we introduce, to control the rhythm of the narrative and the model's digressions over long stretches of generation. The simultaneous efficacy and unpredictability of this steering showcases the tension between the perceived interpretability of AI, and the reality of a system that remains outside our comprehension and control.",
    "url": "https://arxiv.org/abs/2611.17768",
    "pdf": "https://arxiv.org/pdf/2611.17768"
-  },
-  {
-   "id": "2611.17070",
-   "title": "Evaluation of Music Version Retrieval Methods for Setlist Identification in Live Concerts",
-   "authors": [
-    "Andres Ferraro",
-    "Albin Correya"
-   ],
-   "published": "2026-11-12",
-   "category": "cs.IR",
-   "topics": [
-    "rep"
-   ],
-   "summary": "Automatic setlist identification aims to identify the songs performed in live concert recordings by matching noisy and variable-quality audio against a database of reference tracks. This task presents challenges beyond conventional music version identification, including substantial arrangement differences, background noise, and the need to process continuous recordings efficiently at large scale. In this work, we evaluate modern music version retrieval methods for setlist identification using the ASID benchmark, comparing the established Re-MOVE system with CLEWS and NAVE, an internal neural audio version embedding model. Our results show that NAVE and CLEWS substantially outperform Re-MOVE. Notably, NAVE uses 256-dimensional embeddings, compared with 1024 dimensions for CLEWS, providing a four-fold reduction in embedding storage while achieving better retrieval performance. We further evaluate music/non-music gating and find modest improvements in detection and temporal coverage, while qualitative analysis suggests that such preprocessing can improve recognition boundaries beyond what the standard ASID metrics capture. Overall, the results demonstrate that segment-level audio embeddings provide a strong basis for scalable setlist identification and that compact representations can achieve strong accuracy under realistic live-concert conditions at much lower storage and serving cost.",
-   "url": "https://arxiv.org/abs/2611.17070",
-   "pdf": "https://arxiv.org/pdf/2611.17070",
-   "explain": {
-    "tldr": "Researchers compare methods for automatically identifying which songs were played at live concerts from noisy recordings.",
-    "plain": "When you record a live concert, identifying which songs were actually performed is tricky—the audio is noisy, arrangements differ from studio versions, and you need to search through huge databases quickly. The researchers tested three different systems that try to match live concert audio against reference recordings, using a standard benchmark dataset. They found that newer neural network-based methods (CLEWS and NAVE) work much better than an older system, and NAVE does this while using a much more compact digital representation of the audio, which saves storage space and computing power.",
-    "why": "This matters for concert documentation, streaming services that want to tag live performances, and anyone building tools to automatically catalog concert recordings. It shows that modern AI methods can handle the messy reality of live audio better than older approaches.",
-    "terms": [
-     {
-      "term": "audio embeddings",
-      "meaning": "A compact numerical representation of audio that captures its essential characteristics, used for fast comparison and searching"
-     },
-     {
-      "term": "music version retrieval",
-      "meaning": "Finding a specific recording of a song (like a live version) by matching it against a database of known recordings"
-     },
-     {
-      "term": "music/non-music gating",
-      "meaning": "A preprocessing step that filters out non-musical sounds (like crowd noise or talking) before trying to identify songs"
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
-  },
-  {
-   "id": "2611.16718",
-   "title": "MusicRWKV: A Multimodal RWKV Framework for Music Representation Learning",
-   "authors": [
-    "Terry Tan"
-   ],
-   "published": "2026-11-12",
-   "category": "cs.SD",
-   "topics": [
-    "mir",
-    "syn",
-    "rep"
-   ],
-   "summary": "Recent music foundation models have achieved remarkable progress in music representation learning, yet most existing approaches rely on Transformer architectures whose quadratic attention complexity introduces substantial computational and memory overhead when modeling long-duration music recordings. In this work, we propose MusicRWKV, a multimodal music representation learning framework built upon the RWKV architecture. MusicRWKV jointly models waveform, spectrogram, and metadata information within a unified self-supervised learning framework. To improve efficiency for long musical sequences, we introduce an invertible compression module that reduces sequence length while preserving reconstruction capability. A FiLM-based conditioning strategy is employed to facilitate modality-aware representation learning without introducing expensive cross-attention operations. We further investigate the integration of Soft ROSA as a differentiable retrieval mechanism for neural-symbolic interaction. Experimental evaluation across a diverse collection of Music Information Retrieval (MIR) benchmarks demonstrates that the proposed RWKV-based architecture can be effectively adapted to heterogeneous music understanding tasks. A controlled pretraining ablation shows that Soft ROSA improves validation performance, while layer-wise telemetry analysis reveals a progressive transition from distributed retrieval to selective retrieval in deeper network layers. These results suggest that RWKV provides a promising architectural alternative to Transformer-based models for multimodal music understanding.",
-   "url": "https://arxiv.org/abs/2611.16718",
-   "pdf": "https://arxiv.org/pdf/2611.16718",
-   "explain": {
-    "tldr": "A music AI model using RWKV architecture that processes audio and metadata efficiently for music understanding tasks.",
-    "plain": "Most music AI models use Transformers, which become slow and memory-hungry with long recordings. This paper proposes MusicRWKV, which uses a different architecture (RWKV) designed to handle longer sequences more efficiently. The model learns from waveforms, spectrograms, and metadata together, and includes a compression technique to further reduce computational load. Tests on music information retrieval tasks show the approach works well and suggests RWKV could be a practical alternative to Transformer-based music models.",
-    "why": "If this approach scales better to long recordings, it could make music AI tools faster and more accessible for producers and musicians working with full-length tracks, potentially enabling real-time or lower-latency music analysis and generation.",
-    "terms": [
-     {
-      "term": "RWKV architecture",
-      "meaning": "A neural network design that processes sequences more efficiently than Transformers by using a different attention mechanism that doesn't have quadratic complexity."
-     },
-     {
-      "term": "Spectrogram",
-      "meaning": "A visual representation of audio showing which frequencies are present over time, commonly used in music AI instead of raw waveforms."
-     },
-     {
-      "term": "Self-supervised learning",
-      "meaning": "Training an AI model on unlabeled data by having it predict parts of the data from other parts, without needing manual annotations."
-     }
-    ],
-    "model": "anthropic/claude-haiku-4.5"
-   }
   }
  ]
 }
