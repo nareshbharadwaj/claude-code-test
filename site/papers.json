@@ -1,6 +1,89 @@
 {
- "updated": "2026-12-28T17:55:14Z",
+ "updated": "2026-12-29T15:51:03Z",
  "papers": [
+  {
+   "id": "2612.45054",
+   "title": "Checkpoint Selection and Adaptation Dynamics in Singing Voice Conversion Banks",
+   "authors": [
+    "Shinan Liu",
+    "Fangqing Wan",
+    "Yuming Zhang",
+    "Qing Ling"
+   ],
+   "published": "2026-12-28",
+   "category": "eess.AS",
+   "topics": [],
+   "summary": "For a bank of singing voice converters, choosing among checkpoints saved by epoch 200 improved predicted singing quality more than extending training to epoch 500 and keeping the final model. We evaluated 22 checkpoints for each of 138 singers, selecting on development recordings and testing on performances by other singers. Among the original 96 singers, the mean SingMOS-Pro gain over epoch 200 was 0.007 points for the final model, 0.057 for selection among the first ten checkpoints and 0.081 for selection among all 22. Full search also improved SingMOS-Pro for 36 of 42 additional singers. In the original group, requiring the selected checkpoint to preserve the epoch-200 similarity to the target on development recordings reduced mean gains in SingMOS-Pro and predicted PESQ. Yet the number of singers who improved on both quality measures and target similarity rose from 38 to 49. With a fixed budget of trial conversions, screening checkpoints and retesting the finalists improved mean SingMOS-Pro over uniform testing. We also tested whether a checkpoint selected for one singer could serve as a starting point for another. After adaptation on 30 seconds of target vocals, mean SingMOS-Pro was higher with the selected checkpoints than with the same donors' epoch-200 models. At 40 updates in a separate 16-singer experiment, both quality predictors favored 30 over 900 seconds of audio on average under all four starting policies.",
+   "url": "https://arxiv.org/abs/2612.45054",
+   "pdf": "https://arxiv.org/pdf/2612.45054"
+  },
+  {
+   "id": "2612.45053",
+   "title": "Separating Singer Initialization from Voice Matching in Few-Shot Singing Voice Conversion",
+   "authors": [
+    "Shinan Liu",
+    "Xing Wan",
+    "Ruibing Huang",
+    "Tianyu Ni",
+    "Qing Ling"
+   ],
+   "published": "2026-12-28",
+   "category": "eess.AS",
+   "topics": [],
+   "summary": "In few-shot singing voice conversion, how much does matching voices add to the benefit of starting from a model trained on another singer? We studied 137 target singers using RVC v2. With 30 seconds of target vocals, adaptation from the closest available donor outscored generic initialization on SingMOS-Pro for 87 of 96 bank singers. It surpassed 200 epochs of training on the target's full collection for only 22. To isolate the effect of pairing, we adapted each of six eligible donors to each of 24 targets. Relative to generic initialization, the expected gain was 0.110 points under uniform sampling and 0.119 when donors were weighted by how often retrieval selected them. With those frequencies fixed, assigning each target its closest donor changed mean SingMOS-Pro by less than 0.001 points (descriptive 95% interval -0.034 to 0.036) but increased mean similarity on the retrieval encoder. Among 75 bank singers outside this experiment, a speech-trained PESQ estimator favored generic adaptation over full training for 67 singers, compared with four for SingMOS-Pro. For 41 singers outside the bank, we used the closest voice to identify a donor group. After five updates, the group's best model on development recordings outscored the closest voice by 0.216 SingMOS-Pro points on average.",
+   "url": "https://arxiv.org/abs/2612.45053",
+   "pdf": "https://arxiv.org/pdf/2612.45053"
+  },
+  {
+   "id": "2612.44666",
+   "title": "Noise-Robust N-way K-shot Acoustic Event Classification with Multi-Condition Support Set and Shot Repetition",
+   "authors": [
+    "Julian Miguel von Aspern",
+    "Bruno Defraene",
+    "Anastasios Vafeiadis",
+    "Tim Fingscheidt"
+   ],
+   "published": "2026-12-28",
+   "category": "eess.AS",
+   "topics": [],
+   "summary": "In few-shot learning, including N-way K-shot classification, there is limited research regarding acoustic event classification under realistic background noise conditions. In this paper, we propose two shot augmentation techniques towards noise-robust few-shot classification, along with a framework and a useful measure to quantify the performance of classification systems on N-way K-shot classification tasks under various noisy conditions. First, we apply multi-condition training to the support set by mixing shots with noise at signal-to-noise ratios (SNRs) drawn from a sampling distribution, of which we systematically compare 12. Second, we present a shot repetition strategy to further increase noise variance in the support set, without needing more clean shots. We extensively evaluate SNR sampling strategies using six N-way K-shot classification systems and perform ablations, including two signal datasets, noise domain mismatch (cross-noise) experiments, and shot repetition ablations on the strongest system. We find that one sampling strategy is consistently at or near the best for all six systems and both signal datasets within our evaluated SNR range. Further, we demonstrate that using shot repetition in addition to SNR sampling can yield better performance while simultaneously requiring even fewer unique shots than just using SNR sampling.",
+   "url": "https://arxiv.org/abs/2612.44666",
+   "pdf": "https://arxiv.org/pdf/2612.44666"
+  },
+  {
+   "id": "2612.42539",
+   "title": "LTX2.5-SVS: Toward Streaming Joint Singing and Video Generation",
+   "authors": [
+    "Gaobin Yang",
+    "YingJie Sun",
+    "Zhihao Lai"
+   ],
+   "published": "2026-12-26",
+   "category": "cs.SD",
+   "topics": [
+    "gen",
+    "syn"
+   ],
+   "summary": "We present LTX2.5-SVS, to our knowledge the first model that jointly generates singing voice and video, and does so as a streaming generator. Our system is built from a bidirectional 22B audio-video diffusion foundation through a three-stage pipeline: (1) singing-voice synthesis (SVS) capability training on the bidirectional foundation, injecting lyric, melody, and singer-timbre conditioning; (2) block-causal adaptation, which converts the bidirectional model into a dual-stream, block-causal generator trained by teacher forcing with closed-loop error recycling; and (3) distribution-matching distillation (DMD) with self-forcing that compresses the block-causal generator to few denoising steps per block while preserving singing-driven lip sync. Trained on short (~5 s) clips, the block-causal generator produces minute- level audio-video, several times its training horizon, in a single autoregressive rollout. We evaluate the generated singing voice and video separately.",
+   "url": "https://arxiv.org/abs/2612.42539",
+   "pdf": "https://arxiv.org/pdf/2612.42539"
+  },
+  {
+   "id": "2612.41971",
+   "title": "PMA: Tool-Augmented Programmatic Music Production with a General-Purpose LLM Agent",
+   "authors": [
+    "Ziyang WU"
+   ],
+   "published": "2026-12-25",
+   "category": "cs.SD",
+   "topics": [
+    "gen",
+    "rep"
+   ],
+   "summary": "Can a general-purpose large language model (LLM) agent, without music-specific fine-tuning or rendered-audio feedback, turn a short text brief into a mixed instrumental track and an editable music project? We present the Programmatic Music Agent (PMA), which couples an off-the-shelf LLM with 24 music-production tools exposed through the Model Context Protocol, an editable symbolic project representation, and a deterministic renderer. The agent composes, arranges, selects and designs sounds, applies effects, configures routing and automation, and mixes. To our knowledge, PMA is the first general-purpose LLM agent to autonomously complete the full instrumental production chain and deliver both a mixed stereo track and a fully editable project. We compare PMA with three text-to-music systems and one text-to-MIDI baseline on 20 briefs spanning five styles. PMA ranks second by mean score on its four core metrics: SongEval Musicality, AudioBox Content Enjoyment, AudioBox Production Quality, and CLAP similarity. It significantly outperforms ACE-Step 1.5 XL with a 4B language model on Musicality (3.00 vs. 2.71) and Production Quality (8.00 vs. 7.79). Against the strongest baseline, ACE Music V1, we detect no significant difference in Production Quality or CLAP similarity, but PMA scores lower on Musicality and Content Enjoyment. PMA also passes the most heuristic structural checks (14 of 23). These results suggest that tool-augmented general-purpose agents are a viable, inspectable route to instrumental music production.",
+   "url": "https://arxiv.org/abs/2612.41971",
+   "pdf": "https://arxiv.org/pdf/2612.41971"
+  },
   {
    "id": "2612.41032",
    "title": "Human vs. AI: Do Automated Audio Aesthetic Scores By Meta Audiobox Overlap with Human Perceived Music Complexity? A Study of Popular Drum Patterns",
@@ -490,7 +573,7 @@
    "authors": [
     "Federico Simonetta",
     "J. J. Morgado-Vega",
-    "Esteban \\maketitle"
+    "Esteban Feuerstein"
    ],
    "published": "2026-12-18",
    "category": "cs.SD",
@@ -2992,61 +3075,6 @@
    "summary": "A voice agent that negotiates by phone must answer quickly, understand spoken amounts and cope with a caller who talks over it. We compared three architectures for such an agent, negotiating freight rates in Spanish: two cascades (speech recognition, language model and speech synthesis) orchestrated by Pipecat and by LiveKit Agents, and GPT-Live, an OpenAI speech model that listens and speaks without separate stages. A program played the carrier with the same 47 recordings of one speaker for all agents, without the telephone network, in 77 calls per architecture over five negotiation scenarios, and measured latency on the listener's side with a validated instrument. Median latency to the content response was 2,616.0 ms (Pipecat), 3,090.0 ms (LiveKit) and 2,444.8 ms (GPT-Live); the confidence interval of GPT-Live's 171.2 ms advantage over Pipecat includes zero. According to its own timestamps, GPT-Live began to answer 800 ms after the end of the line, close to the 0.8 s published by OpenAI; most of the remaining wait, about 1,367 ms and nearly constant, is the audio's round trip through OpenAI's service. A tool call added 0.9-1.1 s in every architecture, more than any difference between them, and the frameworks' self-reported latency fell short of the listener's wait by 9% (Pipecat) and 22% (LiveKit). Word error rates were low (6.03, 4.93 and 1.47%), but the error on amounts was 13.01% and 12.61% in the cascades, against 2.86% in GPT-Live. With default settings, Pipecat and LiveKit stopped at almost every backchannel and often took it as the carrier's answer: an \"ok\" spoken over the agent ended in a registered agreement in 3 of 15 Pipecat calls, 2 of 15 LiveKit calls and no GPT-Live call (descriptive counts, not tested). Latency should therefore be measured on the listener's side, and a cascade needs safeguards for spoken amounts and backchannels.",
    "url": "https://arxiv.org/abs/2611.19118",
    "pdf": "https://arxiv.org/pdf/2611.19118"
-  },
-  {
-   "id": "2612.06339",
-   "title": "Diffugue: Discrete Diffusion Language Modeling for Symbolic Music Representation and Generation",
-   "authors": [
-    "Langchu Huang",
-    "Yang Xu"
-   ],
-   "published": "2026-11-13",
-   "category": "cs.SD",
-   "topics": [
-    "gen",
-    "rep"
-   ],
-   "summary": "Symbolic music is organized through rich interactions across time and voices, making score generation fundamentally dependent on surrounding musical context. This setting is well suited to discrete diffusion language models, whose bidirectional attention and flexible generation order allow arbitrary score regions to be reconstructed from preserved context. We introduce Diffugue, a family of discrete diffusion language models for symbolic music, built on an interleaved ABC representation, a structure-aware BPE tokenizer, and bidirectional masked pre-training over 2.5B tokens. To exploit the parallelism of diffusion while preserving local musical dependencies, we further propose bar-hop decoding, which coordinates parallel updates along voice-measure structure. Experiments show that Diffugue is particularly effective for voice infilling, where the generated material can exploit both surrounding temporal context and preserved voices, while bar-hop substantially reduces inference latency without sacrificing generation quality. Frozen-backbone probing further shows that the generative diffusion objective yields transferable musical representations. Together, these results suggest a natural alignment between discrete diffusion and the structured, editable nature of symbolic music.",
-   "url": "https://arxiv.org/abs/2612.06339",
-   "pdf": "https://arxiv.org/pdf/2612.06339"
-  },
-  {
-   "id": "2611.18112",
-   "title": "Any Channel Count, One Token Stream: Incorporating Spatial Audio Understanding and Reasoning into Large Audio-Language Models",
-   "authors": [
-    "Yuhuan You",
-    "Wenxiang Guo",
-    "Zhifang Guo",
-    "Yuxuan Wang",
-    "Jin Xu"
-   ],
-   "published": "2026-11-13",
-   "category": "cs.SD",
-   "topics": [
-    "spa",
-    "rep"
-   ],
-   "summary": "Audio phase relations encode source locations, yet existing large audio-language models (LALM) reduce audio to single-channel content to stabilise general audio understanding, leaving spatial information for direction, distance, and source-relation questions unused. We present SpheraAudio, which accepts recordings with any channel count -- mono, stereo, First-Order Ambisonics (FOA), or higher -- and maps them into a single token stream. A spatial encoder turns complex multichannel spectra into spatial tokens interleaved with audio tokens at corresponding temporal positions. Spatial Multimodal RoPE (SMRoPE) makes each token's modality identity and temporal slot visible to rotary attention without altering the language model's original RoPE. Training runs in three stages -- spatial-encoder pretraining, projector alignment, and joint supervised-and-reinforcement learning -- progressing from geometric supervision to language-based spatial decisions, with answers trained as explicit spatial chain-of-thought: step-by-step geometric reasoning over the heard scene. Current benchmarks tie questions to a fixed channel-count format and score answers without spatial reasoning evidence. We introduce SpheraQA, which spans mono, stereo, and FOA recordings and organises questions hierarchically from single-attribute perception through cross-source relations to multi-step reasoning, scored programmatically against simulated scene geometry and real-recording annotations with step-by-step solution references. Across SpheraQA and public spatial-audio benchmarks, SpheraAudio sets a new performance standard for spatial audio understanding. It supports high-precision localisation, tracking, and reasoning over static and moving sound sources while preserving strong general-audio capabilities. We will release code, SpheraQA, and evaluation metrics to support reproducibility.",
-   "url": "https://arxiv.org/abs/2611.18112",
-   "pdf": "https://arxiv.org/pdf/2611.18112"
-  },
-  {
-   "id": "2611.17768",
-   "title": "Activation Steering the Nan-Shan in Typhoon",
-   "authors": [
-    "Megan Wei",
-    "Damon Pham",
-    "John Cayley",
-    "Ellie Pavlick"
-   ],
-   "published": "2026-11-13",
-   "category": "cs.CL",
-   "topics": [
-    "gen"
-   ],
-   "summary": "Typhoon is an audiovisual installation based on Joseph Conrad's novella, in which Captain MacWhirr steers the steamer Nan-Shan directly into and through a catastrophic storm. The novella is a study of what happens when the scale of a phenomenon exceeds the practical and conceptual frameworks available to comprehend it and of the paralysis that sometimes follows a demand for action in such overwhelming circumstances. We chose the text of Typhoon to reflect on human culture's current AI moment. We prompt a large language model, seeded with Conrad's original language, to feed endlessly on its own output, and explore when and how the text becomes increasingly alien and unwieldy as time progresses, including deviations from the narrative, digressions into the model's own instructions and thinking, and long periods of incoherent rumination. We employ methods from activation steering, including a novel adaptive steering method we introduce, to control the rhythm of the narrative and the model's digressions over long stretches of generation. The simultaneous efficacy and unpredictability of this steering showcases the tension between the perceived interpretability of AI, and the reality of a system that remains outside our comprehension and control.",
-   "url": "https://arxiv.org/abs/2611.17768",
-   "pdf": "https://arxiv.org/pdf/2611.17768"
   }
  ]
 }
