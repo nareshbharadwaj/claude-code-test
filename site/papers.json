@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-30T15:17:26Z",
+ "updated": "2026-12-31T15:26:13Z",
  "papers": [
+  {
+   "id": "2612.48515",
+   "title": "GroovaMusic: An End-to-End Music Generation Agent Built Around a Stable Autoregressive Text-to-Music Model with Continuous Representations",
+   "authors": [
+    "Zhiyu Cui",
+    "Guobin Ma",
+    "Yiyuan Peng",
+    "Ruian Tie",
+    "Lifang Wang",
+    "Xinda Wu",
+    "Haoyu Wang",
+    "Fangqing Teng",
+    "Huan Wang",
+    "Guochen Yu",
+    "Yuan Zhou",
+    "Jinjie Gu",
+    "Wei Cai",
+    "Xie Chen",
+    "Shuai Wang",
+    "Lei Xie",
+    "Pengcheng Zhu"
+   ],
+   "published": "2026-12-30",
+   "category": "eess.AS",
+   "topics": [
+    "gen",
+    "rep"
+   ],
+   "summary": "In this report, we introduce GroovaMusic, an end-to-end music generation agent comprising two components: Composer and Producer. Composer, an automated inference harness, converts multimodal user requests into model-specific style prompts and structured lyrics, and optionally generates, verifies, and corrects ABC scores for melodic refinement. Producer is an autoregressive text-to-music model that uses continuous music representations to avoid quantization-induced loss of fine-grained acoustic details. Autoregression can promote long-term musical coherence and naturally support streaming inference, potentially reducing time to first audio. However, predicting continuous representations autoregressively can lead to error accumulation, progressively degrading generation quality and even causing collapse in the latter half of a piece. This issue is particularly acute in music generation, as models must capture complex acoustic structures and long-range dependencies across multiple timescales. To address this challenge, we combine a semantically rich music representation, supervision and perturbation techniques during pre-training, ABC-based chain-of-thought reasoning, and multiple rounds of reinforcement learning. Experiments demonstrate that these strategies improve optimization stability and mitigate generation collapse. GroovaMusic also achieves strong performance on several objective metrics and receives favorable subjective ratings from our in-house experts.",
+   "url": "https://arxiv.org/abs/2612.48515",
+   "pdf": "https://arxiv.org/pdf/2612.48515"
+  },
   {
    "id": "2612.47179",
    "title": "Stability at the free-space limit of FDTD schemes for the wave equation on arbitrary staircased domains",
@@ -212,7 +244,7 @@
    "topics": [
     "gen"
    ],
-   "summary": "We present ACE Music v1 Flash, a text-to-song model that (1) stays small enough for consumer devices without giving up model depth, and (2) streams audio long before the full song is generated. To achieve (1), we use a looped Transformer that, given a user prompt, writes a song plan, an optional ABC score (melody and chords in text notation) and 25 Hz semantic music tokens. By reusing its eight middle layers, a Transformer with only 1.95B parameters executes 32 layers per token at its default depth, and training over a learned distribution of loop counts lets one checkpoint run at one, two or three loops. To our knowledge, this is the first looped Transformer for song generation. For (2), a flow-matching diffusion Transformer trained only on whole songs renders overlapping windows of the token stream as it arrives, and a speculative drafter shortens the wait for the first window. On WildSongBench, ACE Music v1 Flash outperforms the strongest open baseline in song quality, and it begins streaming audio within about seven seconds of a request on consumer hardware such as an RTX 3080 Ti or an M5 Max laptop. The code, the model weights and the demo are available at https://acemusic.ai/acemusic-v1-flash/.",
+   "summary": "We present ACE Music v1 Flash, a text-to-song model that (1) stays small enough for consumer devices without giving up model depth, and (2) streams audio long before the full song is generated. To achieve (1), we use a looped Transformer that, given a user prompt, writes a song plan, an optional ABC score (melody and chords in text notation) and 25 Hz semantic music tokens. By reusing its eight middle layers, a Transformer with only 1.95B parameters executes 32 layers per token at its default depth, and training over a learned distribution of loop counts lets one checkpoint run at one, two or three loops. To our knowledge, this is the first looped Transformer for song generation. For (2), a flow-matching diffusion Transformer trained only on whole songs renders overlapping windows of the token stream as it arrives, and a speculative drafter shortens the wait for the first window. Across two benchmarks, ACE Music v1 Flash outperforms YuE2, the strongest open baseline, overall: of 18 paired comparisons, it is significantly ahead on six, level on nine and behind on three. On an H100 its first audio is ready about eight times sooner. Without score planning, it starts streaming within about seven seconds of a request on consumer hardware such as an RTX 3080 Ti or an M5 Max laptop. The code, the model weights and the demo are available at https://acemusic.ai/acemusic-v1-flash/.",
    "url": "https://arxiv.org/abs/2612.40640",
    "pdf": "https://arxiv.org/pdf/2612.40640"
   },
