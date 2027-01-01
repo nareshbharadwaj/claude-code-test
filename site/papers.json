@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-31T15:26:13Z",
+ "updated": "2027-01-01T15:53:44Z",
  "papers": [
+  {
+   "id": "2612.50561",
+   "title": "sori-metrics: dependency-free Rust implementations of the 2f model, ViSQOL v3 (audio mode) and Total NMR for objective music quality assessment",
+   "authors": [
+    "Heejin Park"
+   ],
+   "published": "2026-12-30",
+   "category": "cs.SD",
+   "topics": [
+    "rep"
+   ],
+   "summary": "Objective audio quality metrics sit inside the development loop of audio codecs, where every change is scored on a test set and paired differences of a few tenths of a point decide what is kept. Their reference implementations are Python or C++ tools that run as separate programs. We present sori-metrics, a Rust library with no dependencies and no unsafe code that computes three such metrics for music: the 2f model, which predicts a MUSHRA score from two model output variables of the ITU-R BS.1387 (PEAQ) ear model; a ViSQOL v3 audio-mode compatible MOS-LQO; and the BS.1387 noise-to-mask ratio Total NMR. It also provides the BSS Eval v4 image criteria and SI-SDR. The implementations were written from the published descriptions; choices the texts leave open were fixed by comparing outputs, not code, with the reference tools. On 23 public music items, 2f agrees with seabass-2f to a median of 0.011 MUSHRA points on 92 MP3 pairs (64-128 kbit/s) and 0.007 on 368 MP3, AAC and Opus pairs. ViSQOL agrees with visqol-python to a median of 0.0054 MOS on the same 368 pairs (Pearson 0.99983) and with Google's official C++ program to 0.0054 on 184 pairs (largest 0.053); visqol-python matches that program to within 0.005, and seven paired codec comparisons reach the same conclusions as with visqol-python. Against GstPEAQ on 152 pairs, Total NMR agrees to a median of 0.003 dB (largest 0.014 dB) and 2f to 0.003 MUSHRA points. Inputs are read in 10-second pieces, so a 3.5-minute stereo pair is scored in 18 MiB (2f) and 53 MiB (ViSQOL), and the library compiles to WebAssembly. A 3-minute pair takes 2.7 s (2f) and 7.9 s (ViSQOL) on one core.",
+   "url": "https://arxiv.org/abs/2612.50561",
+   "pdf": "https://arxiv.org/pdf/2612.50561"
+  },
+  {
+   "id": "2612.49265",
+   "title": "code-vad: Explainable Pure-Code Streaming Voice Activity Detection in 18 KiB of C99",
+   "authors": [
+    "Jiasheng Zhuang",
+    "Yuan-Hang Zhang",
+    "Xinghan Chen"
+   ],
+   "published": "2026-12-30",
+   "category": "cs.SD",
+   "topics": [
+    "mir"
+   ],
+   "summary": "Modern streaming voice activity detectors (VADs) rely on opaque neural networks and external runtimes, making decisions hard to audit or explain. We present code-vad, a pure-code, fully inspectable 16 kHz streaming conversational VAD achieving state-of-the-art competitive accuracy at under 1% of Silero v5's ONNX weight size--and using that readability to explain how streaming VAD works. In 1,532 lines of standalone C99 with no neural network, runtime, or per-frame heap allocation, the stripped library is 17.9 KiB (18.3 kB)--0.79% of Silero v5's 2.22 MiB ONNX weights (0.05% deployed), 17.1x smaller than TEN VAD's core library (90.3x deployed), and 2.8x smaller than WebRTC VAD--running causally on 10 ms frames at 0.00125 pure-C RTF (801x real-time on one core). All learned state reduces to 857 closed-form Gaussian parameters (772 INT8 + 85 FP32 entries with 51 scales; 1.29 KiB, 0.06% of Silero v5's weights): a 13-class regularized QDA scorer in an 8D Fisher subspace with whitened pitch-motion, 8-harmonic phase-vocoder, and minimum-statistics noise cues in a two-state HMM. On the frozen dev split (vs. untuned baselines, with disclosed dev selection exposure; sealed holdout pending), code-vad reaches 0.0777 FA@5% miss--far below TEN VAD (0.2508) and WebRTC modes 1/2 (0.5624/0.4991 fixed-point FA)--competitive with Silero v5 on FA@5% (0.0887) and ROC-AUC (0.9764 vs. 0.9684), while cutting FA@1% over 2x (0.2407 vs. 0.5127), singing FA@5% 2.7x (0.0812 vs. 0.2210), and onset/offset lags (70/60 vs. 90/100 ms). With 2,244-clip external ablations, we explain streaming VAD via acoustic invariances, fast/slow timescale decoupling, and multi-modal geometry (13 spherical Gaussians recover 72.5% of the LDA-to-QDA gain), causally debug a clean-voice failure (15.3% to 100.0%), and pinpoint where neural models still lead (real-world AUC 0.850 vs. 0.902; babble 0.724 vs. 0.779).",
+   "url": "https://arxiv.org/abs/2612.49265",
+   "pdf": "https://arxiv.org/pdf/2612.49265"
+  },
   {
    "id": "2612.48515",
    "title": "GroovaMusic: An End-to-End Music Generation Agent Built Around a Stable Autoregressive Text-to-Music Model with Continuous Representations",
@@ -3097,47 +3129,6 @@
    "summary": "Our aim is to advance the understanding of genuine audio-visual coordination in joint text-to-audio-video (T2AV) generation, with particular emphasis on semantic consistency. Evaluating audio-visual consistency in T2AV generation is nontrivial, as detailed text prompts obscure whether such consistency stems from genuine cross-modal coordination or merely from independent text following. To isolate the former, we introduce intrinsic jointness: the ability of audio and video to produce the same realization for details left underspecified by the prompt. Using semantically underspecified prompts (e.g., \"musical instrument playing\" rather than \"electric guitar playing\"), we investigate four recent models and reveal their limited intrinsic jointness. To address this limitation, we propose JointREPA, a simple representation alignment-based post-training method to facilitate cross-modal coordination. Since existing benchmarks use semantically detailed prompts, we introduce UNSAIDBench, a benchmark designed to evaluate intrinsic jointness under semantic underspecification. Experiments across two distinct models and three benchmarks, including UNSAIDBench, demonstrate that JointREPA consistently improves semantic consistency.",
    "url": "https://arxiv.org/abs/2611.22857",
    "pdf": "https://arxiv.org/pdf/2611.22857"
-  },
-  {
-   "id": "2611.21809",
-   "title": "Evaluating the Evaluation of Music Generation Models with Generative Psychometrics",
-   "authors": [
-    "João Carlos Santana Silveira",
-    "Caio Von Rondow Morais",
-    "Frederico Pedrosa",
-    "Lucas N. Ferreira"
-   ],
-   "published": "2026-11-16",
-   "category": "cs.SD",
-   "topics": [
-    "gen",
-    "rep"
-   ],
-   "summary": "Subjective user studies are one of the major methods for evaluating music generation models. However, subjective evaluation protocols vary widely and are rarely specified in enough detail to be reproduced, hindering comparison across studies. In this paper, we map subjective evaluation methods in ISMIR music generation papers from 2020-2025 and apply generative psychometrics to assess the stability of their items. We extract 284 items from the papers' methodological descriptions, using an LLM and manual validation to standardize them. We represent these items as contextual embeddings and apply Unique Variable Analysis to remove redundant, locally dependent items and Bootstrap Exploratory Graph Analysis to estimate their latent dimensions. Results show the network converges onto a taxonomy of six stable quality dimensions: Rhythm, Melody, Audio, Composition, Structure, and Lyrics, pointing to a unified methodology for conducting user studies to evaluate music generation models.",
-   "url": "https://arxiv.org/abs/2611.21809",
-   "pdf": "https://arxiv.org/pdf/2611.21809"
-  },
-  {
-   "id": "2611.21083",
-   "title": "Think2Listen: Evidence-Centric Learning For Agentic Audio Understanding With LALMS",
-   "authors": [
-    "Jin Wang",
-    "Liang Lin",
-    "Kaiwen Luo",
-    "Weiliu Wang",
-    "Yuxuan Li",
-    "Zengxin Han",
-    "Gan Zhang",
-    "Jingtong Wu",
-    "Yufei Guo",
-    "Kun Wang"
-   ],
-   "published": "2026-11-16",
-   "category": "cs.SD",
-   "topics": [],
-   "summary": "Recent advances in large audio-language models (LALMs) have broadened audio understanding across speech, sound, and music, with tool-based agents further supporting these tasks by invoking predefined audio tools. However, a persistent gap remains between perceiving acoustic content and using it as evidence for reasoning: recognizing what is audible does not ensure that a model can identify which cues resolve an uncertain decision. To bridge this gap, we propose Think2Listen, an evidence-centric learning framework for agentic audio understanding. Guided by evidence before commitment, Think2Listen couples iterative reasoning with a targeted LALM interaction to actively seek acoustic cues that distinguish competing hypotheses and revise candidate judgments based on the observations returned. It learns what to ask, how to use evidence, and when to stop, using observation-induced changes in candidate-state to inform training credit. Extensive evaluations on two benchmarks spanning seven audio categories demonstrate that Think2Listen achieves (I) enhanced multi-step audio reasoning, with gains in overall accuracy of 5.08%--17.67% over competing audio agents; and (II) improved audio understanding and reasoning across speech, sound, and music, boosting overall accuracy by 2.29%--13.10% over the corresponding baselines. The source code is available at https://github.com/JinWang79/Think2Listen.",
-   "url": "https://arxiv.org/abs/2611.21083",
-   "pdf": "https://arxiv.org/pdf/2611.21083"
   }
  ]
 }
