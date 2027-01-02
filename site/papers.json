@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:53:44Z",
+ "updated": "2027-01-02T14:38:34Z",
  "papers": [
   {
    "id": "2612.50561",
@@ -3093,42 +3093,6 @@
    "summary": "Audio artificial intelligence (AI) now recognizes speech, sounds, and music remarkably well, yet voice agents still act when they should not: they execute commands addressed to others, act on misheard content, and commit before the user finishes speaking. This position article argues that the bottleneck in agentic audio AI has shifted from recognition to decision-making. We propose a reference architecture with an explicit decision layer, separate from perception and reasoning, that chooses whether to act, wait, ask, or remain silent from evidence on addressedness, speaker identity, content confidence, tool reliability, utterance completeness, and action risk. We motivate the design through six recurring decision failures and a decision-theoretic argument that transcript confidence alone is insufficient to justify an action. We implement the layer with fuzzy inference, evolutionary optimization, and sequential decision-making, and evaluate it through simulations, ablations, and recorded audio, including egocentric recordings. Addressedness and speaker evidence matter most, risk-aware gating suppresses costly errors, and well-tuned policies perform similarly, with fuzzy gates more robust to overconfident addressedness estimates. On recorded audio, explicit gating cuts executed side talk from 41\\% to 7--10\\% while serving 83--85\\% of valid requests under successful clarification, outperforming prompting-based baselines. These results support explicit action gating as an architectural requirement for reliable voice agents.",
    "url": "https://arxiv.org/abs/2611.23847",
    "pdf": "https://arxiv.org/pdf/2611.23847"
-  },
-  {
-   "id": "2611.28094",
-   "title": "LightOnOCR for AMNLT: Reading Chant Notation and Lyrics in One Pass, from Single Staves to Whole Pages",
-   "authors": [
-    "Robert Klugseder"
-   ],
-   "published": "2026-11-17",
-   "category": "cs.CV",
-   "topics": [
-    "mir"
-   ],
-   "summary": "Aligned music notation and lyrics transcription (AMNLT) asks for the notes of a chant, its sung text and the assignment of syllables to notes in one output. Fuentes-Martínez et al., who defined the task, found that the one vision-language model they tested fell far behind specialised recognisers. We fine-tune LightOnOCR-3-1B, a page OCR model with one billion parameters, end to end, vision encoder included, to write a staff as a GABC string whose letters denote staff positions. Trained on the published AMNLT training split alone, it more than halves the best published aligned music and lyrics error rate (AMLER) on Solesmes, the one directly comparable dataset (9.9 against 21.0 %); on Einsiedeln and Salzinnes, measured in a different encoding, its figures are also lower. The benchmark does not measure generalisation to unseen manuscripts: while the pitch error on AMNLT validation stays between 1.7 and 1.9 %, on 200 staves from five unseen manuscripts it falls from 24.9 to 1.3 % as we add chant aligned through CantusDB, Transkribus ground truth and silver staves kept only where two readers agree. Trained also on multi-staff images, it reads whole pages without staff detection (pitch error 3.3 to 3.8 % on validation and test pages, 1.9 % on pages of unseen manuscripts). Remaining errors include Gothic F clefs read as C clefs, notes dropped with abbreviated or illegible text and lower accuracy on pages with small notation. Controlled ablations are needed to explain the gains.",
-   "url": "https://arxiv.org/abs/2611.28094",
-   "pdf": "https://arxiv.org/pdf/2611.28094"
-  },
-  {
-   "id": "2611.22857",
-   "title": "Beyond Co-Generation: Rethinking Jointness in Joint Audio-Video Generation",
-   "authors": [
-    "Jihoo Jung",
-    "Ji-Hoon Kim",
-    "Suyeon Lee",
-    "Gia Thinh Pham",
-    "Joon Son Chung"
-   ],
-   "published": "2026-11-17",
-   "category": "cs.CV",
-   "topics": [
-    "gen",
-    "sep",
-    "rep"
-   ],
-   "summary": "Our aim is to advance the understanding of genuine audio-visual coordination in joint text-to-audio-video (T2AV) generation, with particular emphasis on semantic consistency. Evaluating audio-visual consistency in T2AV generation is nontrivial, as detailed text prompts obscure whether such consistency stems from genuine cross-modal coordination or merely from independent text following. To isolate the former, we introduce intrinsic jointness: the ability of audio and video to produce the same realization for details left underspecified by the prompt. Using semantically underspecified prompts (e.g., \"musical instrument playing\" rather than \"electric guitar playing\"), we investigate four recent models and reveal their limited intrinsic jointness. To address this limitation, we propose JointREPA, a simple representation alignment-based post-training method to facilitate cross-modal coordination. Since existing benchmarks use semantically detailed prompts, we introduce UNSAIDBench, a benchmark designed to evaluate intrinsic jointness under semantic underspecification. Experiments across two distinct models and three benchmarks, including UNSAIDBench, demonstrate that JointREPA consistently improves semantic consistency.",
-   "url": "https://arxiv.org/abs/2611.22857",
-   "pdf": "https://arxiv.org/pdf/2611.22857"
   }
  ]
 }
